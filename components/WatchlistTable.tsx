@@ -19,27 +19,25 @@ type HeaderProps = {
   className?: string;
 };
 
-/** Clickable and keyboard-operable column header. */
+/**
+ * Sortable column header. The button inside keeps the `<th>` a real column
+ * header, so screen readers announce the column and its `aria-sort` state;
+ * `role="button"` on the cell would hide both.
+ */
 function SortableHeader({ label, column, sort, onSort, className = "" }: HeaderProps) {
   const active = sort.key === column;
   const ariaSort = active ? (sort.direction === "asc" ? "ascending" : "descending") : "none";
 
   return (
-    <th
-      className={`sortable ${className}`.trim()}
-      onClick={() => onSort(column)}
-      onKeyDown={(event) => {
-        if (event.key === "Enter" || event.key === " ") {
-          event.preventDefault();
-          onSort(column);
-        }
-      }}
-      tabIndex={0}
-      role="button"
-      aria-sort={ariaSort}
-    >
-      {label}
-      {active && <span className="sort-arrow">{sort.direction === "asc" ? "▲" : "▼"}</span>}
+    <th scope="col" className={`sortable ${className}`.trim()} aria-sort={ariaSort}>
+      <button type="button" className="sort-button" onClick={() => onSort(column)}>
+        {label}
+        {active && (
+          <span className="sort-arrow" aria-hidden="true">
+            {sort.direction === "asc" ? "▲" : "▼"}
+          </span>
+        )}
+      </button>
     </th>
   );
 }
@@ -53,9 +51,9 @@ export default function WatchlistTable({ rows, sort, onSort }: Props) {
             <tr>
               <SortableHeader label="#" column="rank" sort={sort} onSort={onSort} />
               <SortableHeader label="Unternehmen" column="name" sort={sort} onSort={onSort} />
-              <th className="hide-md">Börse</th>
+              <th scope="col" className="hide-md">Börse</th>
               <SortableHeader label="Land" column="country" sort={sort} onSort={onSort} className="hide-md" />
-              <th className="hide-md">Sektor</th>
+              <th scope="col" className="hide-md">Sektor</th>
               <SortableHeader label="Marktkap." column="marketCapUsd" sort={sort} onSort={onSort} className="num" />
               <SortableHeader label="Kurs" column="price" sort={sort} onSort={onSort} className="num" />
               <SortableHeader label="1 Tag" column="changePct" sort={sort} onSort={onSort} className="num" />
@@ -66,7 +64,7 @@ export default function WatchlistTable({ rows, sort, onSort }: Props) {
                 onSort={onSort}
                 className="num hide-md"
               />
-              <th className="center hide-md">1 Jahr</th>
+              <th scope="col" className="center hide-md">1 Jahr</th>
             </tr>
           </thead>
           <tbody>
