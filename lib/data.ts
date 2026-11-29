@@ -42,7 +42,16 @@ async function loadFromRepository<T>(file: string): Promise<T | null> {
 
 export async function loadSnapshot(): Promise<Snapshot> {
   const snapshot = await loadFromRepository<Snapshot>("watchlist.json");
-  if (!snapshot || !Array.isArray(snapshot.companies) || snapshot.companies.length === 0) {
+  // A truncated or half-written file must not take the page down: without
+  // criteria and stats the homepage would throw instead of showing the last good
+  // build.
+  if (
+    !snapshot ||
+    !Array.isArray(snapshot.companies) ||
+    snapshot.companies.length === 0 ||
+    !snapshot.criteria ||
+    !snapshot.stats
+  ) {
     return bundledSnapshot;
   }
   return snapshot;
