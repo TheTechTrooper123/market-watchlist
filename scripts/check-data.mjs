@@ -6,6 +6,8 @@
 import { readFileSync } from "node:fs";
 
 import { HISTORY_SHARDS, historyShard } from "../lib/historyShards.mjs";
+import { VENUE_CURRENCIES } from "./lib/config.mjs";
+import { splitCurrency } from "./lib/currency.mjs";
 
 const MIN_COMPANIES = 300;
 const MIN_SERIES = 300;
@@ -64,10 +66,25 @@ if (snapshot.criteria?.venues !== snapshot.venues?.length) {
 }
 
 const symbols = new Set();
-for (const company of companies) {
+for (const [index, company] of companies.entries()) {
   if (!company.symbol || typeof company.symbol !== "string") {
     fail("watchlist.json: Unternehmen ohne Symbol");
     continue;
+  }
+  if (company.rank !== index + 1) {
+    fail(`${company.symbol}: Rang ${company.rank} statt ${index + 1}`);
+  }
+  if (index > 0 && companies[index - 1].marketCapUsd < company.marketCapUsd) {
+    fail(`${company.symbol}: nicht absteigend nach Marktkapitalisierung sortiert`);
+  }
+  const allowedCurrencies = VENUE_CURRENCIES[company.exchangeCode];
+  if (
+    allowedCurrencies &&
+    !allowedCurrencies.includes(splitCurrency(company.currency ?? "USD").code)
+  ) {
+    fail(
+      `${company.symbol}: ${company.currency} ist keine Handelswährung von ${company.exchangeCode}`,
+    );
   }
   if (symbols.has(company.symbol)) {
     fail(`watchlist.json: Symbol ${company.symbol} doppelt`);
@@ -79,8 +96,12 @@ for (const company of companies) {
   if (!Number.isFinite(company.marketCapUsd) || company.marketCapUsd <= 0) {
     fail(`${company.symbol}: ungültige Marktkapitalisierung`);
   }
-  if (!Array.isArray(company.spark) || company.spark.length < 2) {
-    fail(`${company.symbol}: keine Sparkline-Daten`);
+  if (
+    !Array.isArray(company.spark) ||
+    company.spark.length < 2 ||
+    !company.spark.every((value) => Number.isFinite(value) && value > 0)
+  ) {
+    fail(`${company.symbol}: keine brauchbaren Sparkline-Daten`);
   }
 }
 

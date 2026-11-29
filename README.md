@@ -332,7 +332,7 @@ Aktualisierungsintervall.
 nur wenige Golf-Börsen; einzelne Kurse können daher neuer sein und tragen ihr eigenes
 Datum in `priceAsOf`.
 
-`data/history/<0–7>.json` — acht Dateien zu je rund 200–300 KB. `historyShard(symbol)`
+`data/history/<0–7>.json` — acht Dateien zu je 170–280 KB. `historyShard(symbol)`
 in `lib/historyShards.mjs` bestimmt, in welcher Datei eine Reihe liegt; so bleibt jede
 Datei unter dem 2-MB-Limit des Next-Daten-Caches.
 
