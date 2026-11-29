@@ -1,7 +1,15 @@
 import snapshotJson from "@/data/watchlist.json";
-import historyJson from "@/data/history.json";
+import shard0 from "@/data/history/0.json";
+import shard1 from "@/data/history/1.json";
+import shard2 from "@/data/history/2.json";
+import shard3 from "@/data/history/3.json";
+import shard4 from "@/data/history/4.json";
+import shard5 from "@/data/history/5.json";
+import shard6 from "@/data/history/6.json";
+import shard7 from "@/data/history/7.json";
+import { historyShard } from "@/lib/historyShards.mjs";
 import { RAW_DATA_BASE, REVALIDATE_SECONDS } from "@/lib/site";
-import type { Company, History, Snapshot } from "@/lib/types";
+import type { Company, History, PriceSeries, Snapshot } from "@/lib/types";
 
 /**
  * The daily screener commits fresh JSON to the repository, so the page reads it
@@ -9,7 +17,16 @@ import type { Company, History, Snapshot } from "@/lib/types";
  * are the fallback when the repository is unreachable.
  */
 const bundledSnapshot = snapshotJson as unknown as Snapshot;
-const bundledHistory = historyJson as unknown as History;
+const bundledHistoryShards = [
+  shard0,
+  shard1,
+  shard2,
+  shard3,
+  shard4,
+  shard5,
+  shard6,
+  shard7,
+] as unknown as History[];
 
 async function loadFromRepository<T>(file: string): Promise<T | null> {
   try {
@@ -31,10 +48,15 @@ export async function loadSnapshot(): Promise<Snapshot> {
   return snapshot;
 }
 
-export async function loadHistory(): Promise<History> {
-  const history = await loadFromRepository<History>("history.json");
-  if (!history?.series) return bundledHistory;
-  return history;
+/**
+ * Monthly series of one symbol. Only its shard is loaded, so a detail page fetches
+ * a few hundred KB instead of the whole history — and stays below the 2 MB limit
+ * of the Next data cache. Falls back to the shard bundled at build time.
+ */
+export async function loadSeries(symbol: string): Promise<PriceSeries | undefined> {
+  const index = historyShard(symbol);
+  const shard = await loadFromRepository<History>(`history/${index}.json`);
+  return shard?.series?.[symbol] ?? bundledHistoryShards[index]?.series?.[symbol];
 }
 
 /** Companies of the build-time snapshot: static params and the 404 page need them. */

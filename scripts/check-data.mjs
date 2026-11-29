@@ -5,6 +5,8 @@
  */
 import { readFileSync } from "node:fs";
 
+import { HISTORY_SHARDS, historyShard } from "../lib/historyShards.mjs";
+
 const MIN_COMPANIES = 300;
 const MIN_SERIES = 300;
 const MIN_CANDLES = 60;
@@ -22,9 +24,25 @@ function readData(file) {
 }
 
 const snapshot = readData("watchlist.json");
-const history = readData("history.json");
 const companies = snapshot.companies ?? [];
-const series = history.series ?? {};
+
+/** Merges the shard files back into one map; remembers the file of each symbol. */
+function readSeries() {
+  const series = {};
+  const shardOf = new Map();
+
+  for (let index = 0; index < HISTORY_SHARDS; index++) {
+    const shard = readData(`history/${index}.json`);
+    for (const [symbol, values] of Object.entries(shard.series ?? {})) {
+      series[symbol] = values;
+      shardOf.set(symbol, index);
+    }
+  }
+
+  return { series, shardOf };
+}
+
+const { series, shardOf } = readSeries();
 
 if (!snapshot.generatedAt) fail("watchlist.json: generatedAt fehlt");
 if (!snapshot.asOf) fail("watchlist.json: asOf fehlt");
@@ -32,7 +50,7 @@ if (companies.length < MIN_COMPANIES) {
   fail(`watchlist.json: nur ${companies.length} Unternehmen (min. ${MIN_COMPANIES})`);
 }
 if (Object.keys(series).length < MIN_SERIES) {
-  fail(`history.json: nur ${Object.keys(series).length} Reihen (min. ${MIN_SERIES})`);
+  fail(`data/history: nur ${Object.keys(series).length} Reihen (min. ${MIN_SERIES})`);
 }
 
 const symbols = new Set();
@@ -58,6 +76,9 @@ for (const [symbol, values] of Object.entries(series)) {
   if (!symbols.has(symbol)) {
     fail(`${symbol}: Kursreihe ohne Unternehmen`);
     continue;
+  }
+  if (shardOf.get(symbol) !== historyShard(symbol)) {
+    fail(`${symbol}: liegt in Datei ${shardOf.get(symbol)}.json statt ${historyShard(symbol)}.json`);
   }
   const { t, o, h, l, c } = values ?? {};
   if (![t, o, h, l, c].every(Array.isArray)) {

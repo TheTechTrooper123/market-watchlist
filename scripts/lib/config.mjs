@@ -33,7 +33,9 @@ export const YAHOO = {
 /** Where the screener writes its output, relative to the project root. */
 export const OUTPUT_PATHS = {
   snapshot: ["data", "watchlist.json"],
-  history: ["data", "history.json"],
+  historyDir: ["data", "history"],
+  /** Single file written by older versions; removed after the switch to shards. */
+  legacyHistory: ["data", "history.json"],
 };
 
 /** Currencies the watchlist may contain, plus USD as the base. */

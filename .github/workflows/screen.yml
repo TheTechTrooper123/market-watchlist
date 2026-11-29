@@ -37,7 +37,7 @@ jobs:
         run: |
           set -euo pipefail
           companies=$(jq '.companies | length' data/watchlist.json)
-          series=$(jq '.series | length' data/history.json)
+          series=$(jq -s '[.[].series | length] | add' data/history/*.json)
           generated=$(jq -r '.generatedAt' data/watchlist.json)
           echo "Unternehmen: $companies"
           echo "Kursreihen: $series"

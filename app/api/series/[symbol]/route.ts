@@ -1,12 +1,6 @@
 import { NextResponse } from "next/server";
-import snapshotJson from "@/data/watchlist.json";
+import { loadSnapshot } from "@/lib/data";
 import type { PriceSeries } from "@/lib/types";
-
-const WATCHLIST = new Set(
-  (snapshotJson as unknown as { companies: { symbol: string }[] }).companies.map(
-    (company) => company.symbol,
-  ),
-);
 
 const USER_AGENT =
   "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36";
@@ -99,7 +93,10 @@ export async function GET(
   { params }: { params: Promise<{ symbol: string }> },
 ) {
   const { symbol } = await params;
-  if (!WATCHLIST.has(symbol)) {
+  // The live snapshot, not the build-time copy: companies that entered the list
+  // with today's screener already have a detail page and need their series too.
+  const snapshot = await loadSnapshot();
+  if (!snapshot.companies.some((company) => company.symbol === symbol)) {
     return NextResponse.json({ error: "Unbekanntes Symbol." }, { status: 404 });
   }
 

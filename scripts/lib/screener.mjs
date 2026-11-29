@@ -25,6 +25,7 @@ import {
   VENUE_MCAP_CURRENCY,
   homeMarkets,
 } from "./config.mjs";
+import { HISTORY_SHARDS, historyShard } from "../../lib/historyShards.mjs";
 import { mapWithLimit } from "./concurrency.mjs";
 import { loadFxRates, splitCurrency } from "./currency.mjs";
 import { isNonCommonStock, normalizeName, shareClassRank } from "./shares.mjs";
@@ -430,7 +431,31 @@ async function writeJson(segments, payload, spacing = 0) {
 const relativePath = (file) => path.relative(process.cwd(), file);
 
 /**
- * Runs the whole screen and writes `data/watchlist.json` and `data/history.json`.
+ * Writes the monthly series in shards: eight small files instead of one large
+ * one, so a detail page loads a few hundred KB and Next can cache the fetch.
+ * The monolithic `history.json` of older versions is removed.
+ */
+async function writeHistoryShards(series, generatedAt) {
+  const buckets = Array.from({ length: HISTORY_SHARDS }, () => ({}));
+  for (const [symbol, values] of Object.entries(series)) {
+    buckets[historyShard(symbol)][symbol] = values;
+  }
+
+  const files = [];
+  for (let index = 0; index < HISTORY_SHARDS; index++) {
+    files.push(
+      await writeJson([...OUTPUT_PATHS.historyDir, `${index}.json`], {
+        generatedAt,
+        series: buckets[index],
+      }),
+    );
+  }
+  await fs.rm(path.join(process.cwd(), ...OUTPUT_PATHS.legacyHistory), { force: true });
+  return files;
+}
+
+/**
+ * Runs the whole screen and writes `data/watchlist.json` and the history shards.
  * @param {{ client: import("./yahoo.mjs").YahooClient, log?: typeof console.log }} options
  */
 export async function runScreener({ client, log = (...args) => console.log(...args) }) {
@@ -497,13 +522,12 @@ export async function runScreener({ client, log = (...args) => console.log(...ar
     lastQuoteTime,
   );
 
-  const historyFile = await writeJson(OUTPUT_PATHS.history, {
-    generatedAt: snapshot.generatedAt,
-    series,
-  });
+  const historyFiles = await writeHistoryShards(series, snapshot.generatedAt);
   const snapshotFile = await writeJson(OUTPUT_PATHS.snapshot, snapshot, 1);
 
-  log(`wrote ${relativePath(historyFile)}: ${Object.keys(series).length} Kursreihen`);
+  log(
+    `wrote ${relativePath(historyFiles[0])} … (${historyFiles.length} Dateien): ${Object.keys(series).length} Kursreihen`,
+  );
   log(
     `wrote ${relativePath(snapshotFile)}: ${companies.length} companies in ${(
       (Date.now() - startedAt) / 1000

@@ -5,7 +5,7 @@ import CompanyFacts from "@/components/CompanyFacts";
 import PriceChart from "@/components/PriceChart";
 import Topbar from "@/components/Topbar";
 import { buildCompanyFacts } from "@/lib/companyView";
-import { bundledCompanies, loadHistory, loadSnapshot } from "@/lib/data";
+import { bundledCompanies, loadSeries, loadSnapshot } from "@/lib/data";
 import { changeTone, formatDate, formatPct, formatPrice } from "@/lib/format";
 import { yahooQuoteUrl } from "@/lib/site";
 
@@ -40,12 +40,11 @@ export default async function CompanyPage({
   params: Promise<{ symbol: string }>;
 }) {
   const { symbol } = await params;
-  const [snapshot, history] = await Promise.all([loadSnapshot(), loadHistory()]);
+  const [snapshot, series] = await Promise.all([loadSnapshot(), loadSeries(symbol)]);
 
   const company = snapshot.companies.find((entry) => entry.symbol === symbol);
   if (!company) notFound();
 
-  const series = history.series[symbol];
   const facts = buildCompanyFacts(company, snapshot.companies.length, series);
 
   return (

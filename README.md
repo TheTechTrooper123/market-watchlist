@@ -137,6 +137,7 @@ components/
   Hero.tsx, SummaryStats.tsx, StaleNotice.tsx, CompanyFacts.tsx, Topbar.tsx
 lib/
   data.ts             Momentaufnahme und Kursreihen laden (ISR, Fallback: gebündelte JSON)
+  historyShards.mjs   Aufteilung der Kursreihen auf acht Dateien (Screener und Seite)
   watchlist.ts        Reine Filter- und Sortierlogik der Tabelle
   companyView.ts      Kennzahlen der Detailseite
   freshness.ts        Alter der Daten in Handelstagen
@@ -155,7 +156,7 @@ scripts/
   lib/concurrency.mjs Begrenzte Parallelität
 data/
   watchlist.json      Momentaufnahme (Unternehmen, Kennzahlen, Statistik)
-  history.json        Monatsreihen der letzten zehn Jahre je Symbol
+  history/            Monatsreihen der letzten zehn Jahre, auf acht Dateien verteilt
 .github/workflows/
   screen.yml          Cron: werktags 22:30 UTC
   deploy.yml          Manuelles Fallback-Deployment
@@ -173,10 +174,10 @@ Bezeichner sind sprechend und Funktionen bleiben kurz.
 
 1. `screen.yml` startet `node scripts/screen.mjs` (rund eine Minute, ~3.000 Requests
    gegen Yahoo Finance), prüft die Ergebnisgröße und committet `data/` zurück ins Repo.
-2. Die Seite liest `data/watchlist.json` und `data/history.json` zur **Laufzeit** über
-   `raw.githubusercontent.com` (`lib/data.ts`, Revalidierung alle 900 s). Neue Daten
-   erscheinen dadurch ohne Deployment. Schlägt der Abruf fehl, greift die im Build
-   gebündelte Kopie.
+2. Die Seite liest `data/watchlist.json` und die Kursreihen-Datei ihres Symbols unter
+   `data/history/` zur **Laufzeit** über `raw.githubusercontent.com` (`lib/data.ts`,
+   Revalidierung alle 900 s). Neue Daten erscheinen dadurch ohne Deployment. Schlägt
+   der Abruf fehl, greift die im Build gebündelte Kopie.
 3. Code-Änderungen auf `main` deployt Vercel selbst über die Git-Integration des
    Projekts; `deploy.yml` bleibt als manuell auslösbare Rückfallebene.
 
@@ -297,6 +298,7 @@ Stellschrauben in `scripts/screen.mjs`:
 | `VENUE_MCAP_CURRENCY` | Börsen, die Marktkapitalisierung in Haupt- und Kurse in Nebeneinheiten melden |
 | `VENUE_CURRENCIES` | Handelswährung der heimischen Linie je Börse (filtert Fremdwährungs-Zweitnotierungen) |
 | `MIN_FALLBACK_TURNOVER_RATIO` | Mindestumschlag einer Auslandsnotierung, wenn keine Heimatlinie vorliegt |
+| `HISTORY_SHARDS` | Anzahl der Kursreihen-Dateien (`lib/historyShards.mjs`, von Screener und Seite genutzt) |
 
 In `lib/site.ts` legt `RAW_DATA_BASE` fest, woher die Laufzeitdaten kommen;
 `revalidate: 900` in `app/page.tsx` und `app/u/[symbol]/page.tsx` bestimmt das
@@ -326,11 +328,13 @@ Aktualisierungsintervall.
 }
 ```
 
-`data/history.json`
+`data/history/<0–7>.json` — acht Dateien zu je rund 200–300 KB. `historyShard(symbol)`
+in `lib/historyShards.mjs` bestimmt, in welcher Datei eine Reihe liegt; so bleibt jede
+Datei unter dem 2-MB-Limit des Next-Daten-Caches.
 
 ```jsonc
 {
-  "generatedAt": "2026-11-26T20:38:11.052Z",
+  "generatedAt": "2026-11-29T14:50:37.183Z",
   "series": { "AAPL": { "t": [1480550400], "o": [0], "h": [0], "l": [0], "c": [0] } }
 }
 ```
@@ -339,8 +343,8 @@ Aktualisierungsintervall.
 `l` und `c` Eröffnungs-, Höchst-, Tiefst- und Schlusskurs in Börsenwährung. Der
 laufende Monat ist zu einer Kerze zusammengefasst.
 
-Wochen- und Tagesansicht liegen bewusst nicht in dieser Datei: Wochenkerzen würden sie
-auf rund 16 MB aufblähen. Stattdessen liefert `app/api/series/[symbol]/route.ts` die
+Wochen- und Tagesansicht liegen bewusst nicht in diesen Dateien: Wochenkerzen würden
+sie auf rund 16 MB aufblähen. Stattdessen liefert `app/api/series/[symbol]/route.ts` die
 feineren Reihen bei Bedarf von Yahoo – zehn Jahre wöchentlich (eine Stunde gecacht)
 oder ein Jahr täglich (15 Minuten gecacht). Die Monatsansicht bleibt der sofort
 verfügbare Fallback.
