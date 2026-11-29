@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T10:38:55.144Z",
+ "generatedAt": "2026-11-29T10:53:11.690Z",
  "asOf": "2026-11-29",
  "venues": [
   {
@@ -14873,10 +14873,10 @@
    "country": "Saudi Arabia",
    "sector": "Financial Services",
    "industry": "Banks - Regional",
-   "marketCapUsd": 97735558772,
-   "price": 60.9,
+   "marketCapUsd": 97575603549,
+   "price": 61,
    "currency": "SAR",
-   "changePct": 0.66,
+   "changePct": 0.83,
    "priceAsOf": "2026-11-29",
    "listingSince": "2010-03-03",
    "yearsHistory": 16.7,
@@ -14934,7 +14934,7 @@
     63.95,
     61.1,
     60.5,
-    60.9
+    61
    ],
    "rank": 202
   },
@@ -25531,10 +25531,10 @@
    "country": "Saudi Arabia",
    "sector": "Basic Materials",
    "industry": "Other Industrial Metals & Mining",
-   "marketCapUsd": 59402573611,
-   "price": 57.25,
+   "marketCapUsd": 59247335801,
+   "price": 57.15,
    "currency": "SAR",
-   "changePct": 2.78,
+   "changePct": 2.6,
    "priceAsOf": "2026-11-29",
    "listingSince": "2010-03-03",
    "yearsHistory": 16.7,
@@ -25592,7 +25592,7 @@
     58.55,
     54.2,
     55.7,
-    57.25
+    57.15
    ],
    "rank": 348
   },
@@ -27940,7 +27940,7 @@
    "country": "Saudi Arabia",
    "sector": "Communication Services",
    "industry": "Telecom Services",
-   "marketCapUsd": 54111362302,
+   "marketCapUsd": 54137941426,
    "price": 40.72,
    "currency": "SAR",
    "changePct": 0.34,

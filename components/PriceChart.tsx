@@ -1,17 +1,22 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import {
   AreaSeries,
+  CandlestickSeries,
   ColorType,
   createChart,
+  type IChartApi,
+  type ISeriesApi,
   type UTCTimestamp,
 } from "lightweight-charts";
 import { formatPrice } from "@/lib/format";
 import type { PriceSeries } from "@/lib/types";
 
+type Mode = "candles" | "area";
+
 type Props = {
-  /** Monthly closes with their Unix timestamps. */
+  /** Monthly OHLC candles with their Unix timestamps. */
   series: PriceSeries;
   currency: string;
 };
@@ -24,6 +29,10 @@ function withAlpha(color: string, alpha: string) {
 /** Client-side interactive chart; the page itself stays server-rendered. */
 export default function PriceChart({ series, currency }: Props) {
   const containerRef = useRef<HTMLDivElement>(null);
+  const chartRef = useRef<IChartApi | null>(null);
+  const areaRef = useRef<ISeriesApi<"Area"> | null>(null);
+  const candleRef = useRef<ISeriesApi<"Candlestick"> | null>(null);
+  const [mode, setMode] = useState<Mode>("candles");
 
   useEffect(() => {
     const container = containerRef.current;
@@ -62,6 +71,27 @@ export default function PriceChart({ series, currency }: Props) {
         priceFormatter: (price: number) => formatPrice(price, currency),
       },
     });
+    chartRef.current = chart;
+
+    const candles = chart.addSeries(CandlestickSeries, {
+      upColor: up,
+      downColor: down,
+      borderUpColor: up,
+      borderDownColor: down,
+      wickUpColor: up,
+      wickDownColor: down,
+      priceLineVisible: false,
+    });
+    candles.setData(
+      series.t.map((time, index) => ({
+        time: time as UTCTimestamp,
+        open: series.o[index],
+        high: series.h[index],
+        low: series.l[index],
+        close: series.c[index],
+      })),
+    );
+    candleRef.current = candles;
 
     const area = chart.addSeries(AreaSeries, {
       lineColor: line,
@@ -69,26 +99,60 @@ export default function PriceChart({ series, currency }: Props) {
       bottomColor: withAlpha(line, "00"),
       lineWidth: 2,
       priceLineVisible: false,
+      visible: false,
     });
-
     area.setData(
       series.t.map((time, index) => ({
         time: time as UTCTimestamp,
         value: series.c[index],
       })),
     );
+    areaRef.current = area;
+
     chart.timeScale().fitContent();
 
-    return () => chart.remove();
+    return () => {
+      chart.remove();
+      chartRef.current = null;
+      candleRef.current = null;
+      areaRef.current = null;
+    };
   }, [series, currency]);
+
+  useEffect(() => {
+    areaRef.current?.applyOptions({ visible: mode === "area" });
+    candleRef.current?.applyOptions({ visible: mode === "candles" });
+  }, [mode]);
 
   return (
     <div className="chart">
+      <div className="chart-toolbar">
+        <div className="chart-toggle" role="group" aria-label="Darstellung">
+          <button
+            type="button"
+            aria-pressed={mode === "candles"}
+            onClick={() => setMode("candles")}
+          >
+            Kerzen
+          </button>
+          <button
+            type="button"
+            aria-pressed={mode === "area"}
+            onClick={() => setMode("area")}
+          >
+            Fläche
+          </button>
+        </div>
+      </div>
       <div
         ref={containerRef}
         className="chart-canvas"
         role="img"
-        aria-label="Kursverlauf der letzten zehn Jahre"
+        aria-label={
+          mode === "candles"
+            ? "Monatskerzen der letzten zehn Jahre"
+            : "Kursverlauf der letzten zehn Jahre als Fläche"
+        }
       />
       <p className="chart-credit">
         Diagramm:{" "}

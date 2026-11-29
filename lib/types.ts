@@ -36,9 +36,12 @@ export type Snapshot = {
   companies: Company[];
 };
 
-/** Monthly closes of one company: Unix timestamps and values in listing currency. */
+/** Monthly candles of one company: Unix timestamps and OHLC in listing currency. */
 export type PriceSeries = {
   t: number[];
+  o: number[];
+  h: number[];
+  l: number[];
   c: number[];
 };
 

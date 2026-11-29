@@ -244,22 +244,73 @@ async function loadHistories(client, picked) {
   });
 }
 
-/** Monthly closes for the detail page, or null when the series is too short. */
+const monthFormatters = new Map();
+
+/** Calendar month of a bar in the exchange's timezone (UTC as fallback). */
+function exchangeMonth(timestamp, timeZone) {
+  let formatter = monthFormatters.get(timeZone);
+  if (!formatter) {
+    formatter = new Intl.DateTimeFormat("en-US", {
+      timeZone,
+      year: "numeric",
+      month: "2-digit",
+    });
+    monthFormatters.set(timeZone, formatter);
+  }
+  const parts = formatter.formatToParts(new Date(timestamp * 1000));
+  return {
+    year: Number(parts.find((part) => part.type === "year")?.value),
+    month: Number(parts.find((part) => part.type === "month")?.value),
+  };
+}
+
+/**
+ * Monthly candles for the detail page, or null when the series is too short.
+ * Yahoo adds a second, partial bar for the running month, so bars are merged
+ * per exchange month; timestamps are normalised to the UTC month start.
+ */
 function buildMonthlySeries(decadeChart) {
   const timestamps = decadeChart?.timestamp ?? [];
-  const closes = decadeChart?.indicators?.quote?.[0]?.close ?? [];
-  const points = [];
+  const quote = decadeChart?.indicators?.quote?.[0] ?? {};
+  const opens = quote.open ?? [];
+  const highs = quote.high ?? [];
+  const lows = quote.low ?? [];
+  const closes = quote.close ?? [];
+  const timeZone = decadeChart?.meta?.exchangeTimezoneName ?? "UTC";
+  const months = new Map();
 
   for (let index = 0; index < closes.length; index++) {
-    if (typeof closes[index] === "number" && timestamps[index]) {
-      points.push([timestamps[index], closes[index]]);
+    const close = closes[index];
+    if (typeof close !== "number" || !timestamps[index]) continue;
+
+    const open = typeof opens[index] === "number" ? opens[index] : close;
+    const high = typeof highs[index] === "number" ? highs[index] : close;
+    const low = typeof lows[index] === "number" ? lows[index] : close;
+    const { year, month } = exchangeMonth(timestamps[index], timeZone);
+    const key = `${year}-${month}`;
+    const candle = months.get(key);
+
+    if (candle) {
+      candle.h = Math.max(candle.h, high);
+      candle.l = Math.min(candle.l, low);
+      candle.c = close;
+    } else {
+      months.set(key, { year, month, o: open, h: high, l: low, c: close });
     }
   }
+
+  const points = [...months.values()];
   if (points.length < MIN_MONTHLY_CLOSES) return null;
 
+  const round = (value) => Number(value.toFixed(2));
   return {
-    t: points.map(([timestamp]) => timestamp),
-    c: points.map(([, close]) => Number(close.toFixed(2))),
+    t: points.map(({ year, month }) => Date.UTC(year, month - 1, 1) / 1000),
+    o: points.map(({ o }) => round(o)),
+    // Rounding each value on its own could push the high below the close, so
+    // clamp high/low around the rounded open and close.
+    h: points.map(({ o, h, c }) => Math.max(round(h), round(o), round(c))),
+    l: points.map(({ o, l, c }) => Math.min(round(l), round(o), round(c))),
+    c: points.map(({ c }) => round(c)),
   };
 }
 

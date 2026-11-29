@@ -89,7 +89,7 @@ components/
   WatchlistToolbar.tsx Suche, Filter, Trefferzähler
   WatchlistTable.tsx  Tabelle mit sortierbaren Spalten
   Sparkline.tsx       Trendlinie je Tabellenzeile
-  PriceChart.tsx      10-Jahres-Liniendiagramm als SVG (ohne Chart-Bibliothek)
+  PriceChart.tsx      10-Jahres-Chart: Monatskerzen, umschaltbar auf Fläche
   Hero.tsx, SummaryStats.tsx, StaleNotice.tsx, CompanyFacts.tsx, Topbar.tsx
 lib/
   data.ts             Momentaufnahme und Kursreihen laden (ISR, Fallback: gebündelte JSON)
@@ -283,12 +283,13 @@ Aktualisierungsintervall.
 ```jsonc
 {
   "generatedAt": "2026-11-26T20:38:11.052Z",
-  "series": { "AAPL": { "t": [1480550400, 1483228800], "c": [0, 0] } }
+  "series": { "AAPL": { "t": [1480550400], "o": [0], "h": [0], "l": [0], "c": [0] } }
 }
 ```
 
-`t` sind die Zeitstempel der Monatsschlusskurse (Unix-Sekunden), `c` die Kurse in
-Börsenwährung.
+`t` sind die Zeitstempel der Monatskerzen (Unix-Sekunden, Monatsanfang UTC), `o`, `h`,
+`l` und `c` Eröffnungs-, Höchst-, Tiefst- und Schlusskurs in Börsenwährung. Der
+laufende Monat ist zu einer Kerze zusammengefasst.
 
 ## Aktueller Datenstand
 
@@ -318,8 +319,8 @@ stehen auf der Startseite.
   keine Garantie auf Vollständigkeit oder Richtigkeit. Der Screener läuft deshalb mit
   Plausibilitätsprüfung, Zeitlimit und Fehlermeldung. Kennzahlen sind Momentaufnahmen
   des letzten Handelstags.
-- **Historie:** Monatsschlusskurse der letzten zehn Jahre, keine Dividenden- oder
-  Splittanpassung über Yahoo hinaus.
+- **Historie:** Monatskerzen (Open/High/Low/Close) der letzten zehn Jahre, keine
+  Dividenden- oder Splittanpassung über Yahoo hinaus.
 - **Keine Anlageberatung.** Alle Angaben ohne Gewähr; Nutzung auf eigene Gefahr.
 
 ## Fehlerbehebung
