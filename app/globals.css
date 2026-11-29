@@ -548,11 +548,25 @@ thead th {
 }
 
 thead th.sortable {
-  cursor: pointer;
+  padding: 0;
 }
 
 thead th.sortable:hover {
   color: var(--text);
+}
+
+/* Fills the header cell so the whole label area stays clickable. */
+.sort-button {
+  width: 100%;
+  padding: 11px 12px;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  text-align: inherit;
+  cursor: pointer;
 }
 
 th.num,
@@ -665,6 +679,8 @@ td {
 
 .spark {
   display: block;
+  /* The end dot sits on the right edge and would be clipped otherwise. */
+  overflow: visible;
 }
 
 .years {

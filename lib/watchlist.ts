@@ -101,5 +101,8 @@ export function filterAndSortCompanies(
 
 /** True when any filter is set, so the reset button can be shown. */
 export function hasActiveFilters(filters: WatchlistFilters): boolean {
-  return Boolean(filters.query || filters.venue || filters.country || filters.sector);
+  // A query of only spaces filters nothing, so it must not show the reset button.
+  return Boolean(
+    filters.query.trim() || filters.venue || filters.country || filters.sector,
+  );
 }

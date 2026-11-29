@@ -52,6 +52,16 @@ if (companies.length < MIN_COMPANIES) {
 if (Object.keys(series).length < MIN_SERIES) {
   fail(`data/history: nur ${Object.keys(series).length} Reihen (min. ${MIN_SERIES})`);
 }
+if (snapshot.stats?.companies !== companies.length) {
+  fail(
+    `watchlist.json: stats.companies ${snapshot.stats?.companies} ≠ ${companies.length} Unternehmen`,
+  );
+}
+if (snapshot.criteria?.venues !== snapshot.venues?.length) {
+  fail(
+    `watchlist.json: criteria.venues ${snapshot.criteria?.venues} ≠ ${snapshot.venues?.length} Börsen`,
+  );
+}
 
 const symbols = new Set();
 for (const company of companies) {
@@ -69,6 +79,33 @@ for (const company of companies) {
   if (!Number.isFinite(company.marketCapUsd) || company.marketCapUsd <= 0) {
     fail(`${company.symbol}: ungültige Marktkapitalisierung`);
   }
+  if (!Array.isArray(company.spark) || company.spark.length < 2) {
+    fail(`${company.symbol}: keine Sparkline-Daten`);
+  }
+}
+
+/**
+ * The snapshot date must be the session most quotes belong to; otherwise a
+ * handful of Sunday quotes from Gulf exchanges would date the whole list.
+ */
+function dominantQuoteDate() {
+  const dates = new Map();
+  for (const company of companies) {
+    if (!company.priceAsOf) continue;
+    dates.set(company.priceAsOf, (dates.get(company.priceAsOf) ?? 0) + 1);
+  }
+
+  let best = null;
+  for (const [date, count] of dates) {
+    const bestCount = best === null ? -1 : dates.get(best);
+    if (count > bestCount || (count === bestCount && date > best)) best = date;
+  }
+  return best;
+}
+
+const expectedAsOf = dominantQuoteDate();
+if (expectedAsOf && snapshot.asOf !== expectedAsOf) {
+  fail(`watchlist.json: asOf ${snapshot.asOf}, häufigster Kursstand ist ${expectedAsOf}`);
 }
 
 let candleCount = 0;

@@ -311,7 +311,7 @@ Aktualisierungsintervall.
 ```jsonc
 {
   "generatedAt": "2026-11-29T14:50:37.183Z",
-  "asOf": "2026-11-29",
+  "asOf": "2026-11-27",
   "venues": [{ "code": "NMS", "name": "Nasdaq Global Select", "country": "United States" }],
   "criteria": { "minMarketCapUsd": 50000000000, "minHistoryYears": 10, "venues": 38 },
   "stats": { "companies": 424, "listingsScanned": 8938, "companiesBeforeHistoryFilter": 475, "dropped": {} },
@@ -327,6 +327,10 @@ Aktualisierungsintervall.
   ]
 }
 ```
+
+`asOf` ist der Handelstag, zu dem die meisten Kurse gehören. Am Wochenende handeln
+nur wenige Golf-Börsen; einzelne Kurse können daher neuer sein und tragen ihr eigenes
+Datum in `priceAsOf`.
 
 `data/history/<0–7>.json` — acht Dateien zu je rund 200–300 KB. `historyShard(symbol)`
 in `lib/historyShards.mjs` bestimmt, in welcher Datei eine Reihe liegt; so bleibt jede
@@ -351,7 +355,7 @@ verfügbare Fallback.
 
 ## Aktueller Datenstand
 
-Letzter Screener-Lauf: **29. November 2026, 14:50 UTC** (Stand der Kurse: 29. November
+Letzter Screener-Lauf: **29. November 2026, 14:50 UTC** (Stand der Kurse: 27. November
 2026).
 
 | Kennzahl | Wert |

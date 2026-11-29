@@ -399,14 +399,26 @@ function buildCompany(listing, history, now) {
   };
 }
 
-function buildSnapshot(companies, stats, lastQuoteTime) {
+/**
+ * Session date most listings belong to. On a weekend or holiday only a few
+ * exchanges trade, so the newest quote would date the whole snapshot by an
+ * outlier session — four Gulf listings on a Sunday while every US price is
+ * from Friday. Ties go to the newer date.
+ */
+function dominantQuoteDate(quoteDates) {
+  let best = null;
+  for (const [date, count] of quoteDates) {
+    const bestCount = best === null ? -1 : quoteDates.get(best);
+    if (count > bestCount || (count === bestCount && date > best)) best = date;
+  }
+  return best;
+}
+
+function buildSnapshot(companies, stats, asOfDate) {
   const generatedAt = new Date().toISOString();
-  // The snapshot stands as of the last session that actually traded, not the
-  // moment the screener ran: a weekend or pre-market run must not date today's
-  // prices as if they were today's.
-  const asOf = lastQuoteTime
-    ? new Date(lastQuoteTime * 1000).toISOString().slice(0, 10)
-    : generatedAt.slice(0, 10);
+  // The snapshot stands as of the session most quotes belong to, not the moment
+  // the screener ran and not the newest outlier quote.
+  const asOf = asOfDate ?? generatedAt.slice(0, 10);
   return {
     generatedAt,
     asOf,
@@ -494,7 +506,8 @@ export async function runScreener({ client, log = (...args) => console.log(...ar
 
   const series = {};
   const companies = [];
-  let lastQuoteTime = 0;
+  /** How many companies each quote date carries, to date the snapshot by its bulk. */
+  const quoteDates = new Map();
 
   for (const result of results) {
     if (!result.company) {
@@ -502,7 +515,10 @@ export async function runScreener({ client, log = (...args) => console.log(...ar
       continue;
     }
     if (result.series) series[result.company.symbol] = result.series;
-    if (result.quoteTime) lastQuoteTime = Math.max(lastQuoteTime, result.quoteTime);
+    if (result.quoteTime) {
+      const date = new Date(result.quoteTime * 1000).toISOString().slice(0, 10);
+      quoteDates.set(date, (quoteDates.get(date) ?? 0) + 1);
+    }
     companies.push(result.company);
   }
 
@@ -519,7 +535,7 @@ export async function runScreener({ client, log = (...args) => console.log(...ar
       companiesBeforeHistoryFilter: ranked.length,
       dropped: drops.counts,
     },
-    lastQuoteTime,
+    dominantQuoteDate(quoteDates),
   );
 
   const historyFiles = await writeHistoryShards(series, snapshot.generatedAt);
@@ -529,7 +545,7 @@ export async function runScreener({ client, log = (...args) => console.log(...ar
     `wrote ${relativePath(historyFiles[0])} … (${historyFiles.length} Dateien): ${Object.keys(series).length} Kursreihen`,
   );
   log(
-    `wrote ${relativePath(snapshotFile)}: ${companies.length} companies in ${(
+    `wrote ${relativePath(snapshotFile)}: ${companies.length} companies, Stand ${snapshot.asOf}, in ${(
       (Date.now() - startedAt) / 1000
     ).toFixed(0)}s`,
   );

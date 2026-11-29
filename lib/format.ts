@@ -5,7 +5,9 @@ export function formatInteger(value: number) {
 }
 
 export function formatMarketCap(usd: number) {
-  if (usd >= 1e12) return `${(usd / 1e12).toFixed(2).replace(".", ",")} Bio. $`;
+  // From 999.5bn on, rounding in billions would print "1.000 Mrd. $"; the
+  // trillion form is the honest label for those values.
+  if (usd >= 999.5e9) return `${(usd / 1e12).toFixed(2).replace(".", ",")} Bio. $`;
   return `${nf.format(Math.round(usd / 1e9))} Mrd. $`;
 }
 
