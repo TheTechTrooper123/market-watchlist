@@ -283,11 +283,12 @@ Aktualisierungsintervall.
 ```jsonc
 {
   "generatedAt": "2026-11-26T20:38:11.052Z",
-  "series": { "AAPL": { "s": "2016-11-01", "c": [0, 0] } }
+  "series": { "AAPL": { "t": [1480550400, 1483228800], "c": [0, 0] } }
 }
 ```
 
-`s` ist der erste Monat der Reihe, `c` die Monatsschlusskurse in Börsenwährung.
+`t` sind die Zeitstempel der Monatsschlusskurse (Unix-Sekunden), `c` die Kurse in
+Börsenwährung.
 
 ## Aktueller Datenstand
 

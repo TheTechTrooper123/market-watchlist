@@ -606,50 +606,29 @@ td {
   color: var(--muted-2);
 }
 
-.chart-body {
-  display: flex;
-  gap: 10px;
-}
-
-.chart-plot {
-  position: relative;
-  flex: 1 1 auto;
-  height: 320px;
-  min-width: 0;
-}
-
-.chart-svg {
+.chart-canvas {
   width: 100%;
-  height: 100%;
-  display: block;
-  overflow: visible;
+  height: 320px;
 }
 
-.chart-axis-y {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  align-items: flex-end;
-  width: 78px;
-  flex: 0 0 78px;
+.chart-credit {
+  margin: 8px 0 0;
   font-family: var(--mono);
   font-size: 10px;
   color: var(--muted-2);
-  font-variant-numeric: tabular-nums;
-  white-space: nowrap;
+  text-align: right;
 }
 
-.chart-axis-y span {
-  line-height: 1;
+.chart-credit a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }
 
-.chart-axis-x {
-  display: flex;
-  justify-content: space-between;
-  margin: 6px 88px 0 0;
-  font-family: var(--mono);
-  font-size: 10px;
-  color: var(--muted-2);
+@media (max-width: 700px) {
+  .chart-canvas {
+    height: 240px;
+  }
 }
 
 .chart-empty {

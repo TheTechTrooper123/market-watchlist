@@ -1,111 +1,102 @@
+"use client";
+
+import { useEffect, useRef } from "react";
+import {
+  AreaSeries,
+  ColorType,
+  createChart,
+  type UTCTimestamp,
+} from "lightweight-charts";
+import { formatPrice } from "@/lib/format";
+import type { PriceSeries } from "@/lib/types";
+
 type Props = {
-  /** Monthly closes in listing currency. */
-  data: number[];
-  /** First month of the series, ISO date. */
-  start: string;
+  /** Monthly closes with their Unix timestamps. */
+  series: PriceSeries;
   currency: string;
 };
 
-const WIDTH = 1000;
-const HEIGHT = 320;
-const PADDING = 8;
-
-function formatAxisValue(value: number, currency: string) {
-  const digits = value >= 1000 ? 0 : value >= 10 ? 2 : 3;
-  return `${value.toLocaleString("de-DE", {
-    minimumFractionDigits: digits,
-    maximumFractionDigits: digits,
-  })} ${currency}`;
+/** Hex colours can be extended with an alpha suffix; other formats are kept. */
+function withAlpha(color: string, alpha: string) {
+  return /^#[0-9a-f]{6}$/i.test(color) ? `${color}${alpha}` : color;
 }
 
-/** Year labels for the x axis, without duplicates for short series. */
-function yearLabels(startIso: string, pointCount: number): number[] {
-  const startYear = Number(startIso.slice(0, 4)) || new Date().getFullYear() - 10;
-  const endYear = startYear + Math.round((pointCount - 1) / 12);
-  const labels = Array.from({ length: 6 }, (_, index) =>
-    Math.round(startYear + ((endYear - startYear) * index) / 5),
-  );
-  return labels.filter((year, index) => labels.indexOf(year) === index);
-}
+/** Client-side interactive chart; the page itself stays server-rendered. */
+export default function PriceChart({ series, currency }: Props) {
+  const containerRef = useRef<HTMLDivElement>(null);
 
-/** Server-rendered SVG: no chart library, no client JavaScript. */
-export default function PriceChart({ data, start, currency }: Props) {
-  if (!data || data.length < 2) {
-    return <div className="chart-empty">Kein Kursverlauf verfügbar.</div>;
-  }
+  useEffect(() => {
+    const container = containerRef.current;
+    if (!container || series.c.length < 2) return;
 
-  const min = Math.min(...data);
-  const max = Math.max(...data);
-  const span = max - min || 1;
-  const stepX = WIDTH / (data.length - 1);
+    const styles = getComputedStyle(container);
+    const color = (name: string, fallback: string) =>
+      styles.getPropertyValue(name).trim() || fallback;
+    const up = color("--up", "#3fb950");
+    const down = color("--down", "#f2555a");
+    const border = color("--border", "#1d2b38");
+    const muted = color("--muted", "#8494a4");
+    const rising = series.c[series.c.length - 1] >= series.c[0];
+    const line = rising ? up : down;
 
-  const x = (index: number) => index * stepX;
-  const y = (value: number) =>
-    HEIGHT - PADDING - ((value - min) / span) * (HEIGHT - 2 * PADDING);
+    const chart = createChart(container, {
+      autoSize: true,
+      layout: {
+        background: { type: ColorType.Solid, color: "transparent" },
+        textColor: muted,
+        fontFamily: styles.fontFamily || "ui-sans-serif, system-ui, sans-serif",
+        attributionLogo: true,
+      },
+      grid: {
+        vertLines: { color: border },
+        horzLines: { color: border },
+      },
+      rightPriceScale: { borderColor: border },
+      timeScale: { borderColor: border, rightOffset: 2 },
+      crosshair: {
+        horzLine: { labelBackgroundColor: line },
+        vertLine: { labelBackgroundColor: line },
+      },
+      localization: {
+        locale: "de-DE",
+        priceFormatter: (price: number) => formatPrice(price, currency),
+      },
+    });
 
-  const line = data.map((value, index) => `${x(index).toFixed(1)},${y(value).toFixed(1)}`).join(" ");
-  const area = `${x(0).toFixed(1)},${HEIGHT} ${line} ${x(data.length - 1).toFixed(1)},${HEIGHT}`;
-  const stroke = data[data.length - 1] >= data[0] ? "var(--up)" : "var(--down)";
-  const gridValues = [max, min + span / 2, min];
-  const years = yearLabels(start, data.length);
+    const area = chart.addSeries(AreaSeries, {
+      lineColor: line,
+      topColor: withAlpha(line, "33"),
+      bottomColor: withAlpha(line, "00"),
+      lineWidth: 2,
+      priceLineVisible: false,
+    });
+
+    area.setData(
+      series.t.map((time, index) => ({
+        time: time as UTCTimestamp,
+        value: series.c[index],
+      })),
+    );
+    chart.timeScale().fitContent();
+
+    return () => chart.remove();
+  }, [series, currency]);
 
   return (
     <div className="chart">
-      <div className="chart-body">
-        <div className="chart-plot">
-          <svg
-            className="chart-svg"
-            viewBox={`0 0 ${WIDTH} ${HEIGHT}`}
-            preserveAspectRatio="none"
-            role="img"
-            aria-label="Kursverlauf der letzten zehn Jahre"
-          >
-            <defs>
-              <linearGradient id="fill" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stopColor={stroke} stopOpacity="0.22" />
-                <stop offset="100%" stopColor={stroke} stopOpacity="0" />
-              </linearGradient>
-            </defs>
-
-            {gridValues.map((value) => (
-              <line
-                key={value}
-                x1="0"
-                x2={WIDTH}
-                y1={y(value)}
-                y2={y(value)}
-                stroke="var(--border)"
-                strokeWidth="1"
-                vectorEffect="non-scaling-stroke"
-                strokeDasharray={value === gridValues[1] ? "3 4" : undefined}
-              />
-            ))}
-
-            <polygon points={area} fill="url(#fill)" />
-            <polyline
-              points={line}
-              fill="none"
-              stroke={stroke}
-              strokeWidth="1.8"
-              strokeLinejoin="round"
-              strokeLinecap="round"
-              vectorEffect="non-scaling-stroke"
-            />
-          </svg>
-        </div>
-
-        <div className="chart-axis-y">
-          {gridValues.map((value) => (
-            <span key={value}>{formatAxisValue(value, currency)}</span>
-          ))}
-        </div>
-      </div>
-
-      <div className="chart-axis-x">
-        {years.map((year) => (
-          <span key={year}>{year}</span>
-        ))}
-      </div>
+      <div
+        ref={containerRef}
+        className="chart-canvas"
+        role="img"
+        aria-label="Kursverlauf der letzten zehn Jahre"
+      />
+      <p className="chart-credit">
+        Diagramm:{" "}
+        <a href="https://www.tradingview.com/" target="_blank" rel="noopener noreferrer">
+          Lightweight Charts™
+        </a>{" "}
+        © TradingView, Inc. · Kurse: Yahoo Finance
+      </p>
     </div>
   );
 }

@@ -258,7 +258,7 @@ function buildMonthlySeries(decadeChart) {
   if (points.length < MIN_MONTHLY_CLOSES) return null;
 
   return {
-    s: new Date(points[0][0] * 1000).toISOString().slice(0, 10),
+    t: points.map(([timestamp]) => timestamp),
     c: points.map(([, close]) => Number(close.toFixed(2))),
   };
 }
