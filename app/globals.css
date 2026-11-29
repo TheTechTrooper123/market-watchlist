@@ -280,6 +280,17 @@ body {
   line-height: 1.3;
 }
 
+.discount-name a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.discount-name a:hover {
+  text-decoration: underline;
+  text-decoration-color: var(--border);
+  text-underline-offset: 2px;
+}
+
 .discount-meta {
   margin-top: 3px;
   font-size: 11px;
@@ -327,10 +338,17 @@ body {
   color: var(--muted);
 }
 
-.discount-card-foot a {
+.discount-links {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 10px;
   margin-left: auto;
+}
+
+.discount-card-foot a {
   color: var(--accent);
   text-decoration: none;
+  white-space: nowrap;
 }
 
 .discount-card-foot a:hover {

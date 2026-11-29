@@ -19,7 +19,7 @@ export default async function Page() {
     <main className="wrap">
       <Topbar asOf={asOf} generatedAt={generatedAt} />
 
-      <Discounts />
+      <Discounts symbols={companies.map((company) => company.symbol)} />
 
       {isStale && <StaleNotice date={formatDate(asOf)} tradingDays={tradingDays} />}
 

@@ -1,3 +1,4 @@
+import Link from "next/link";
 import {
   DISCOUNTS_SITE,
   discountQuoteUrl,
@@ -36,11 +37,16 @@ function riskLabel(risk: string | null) {
   return labels[risk.toLowerCase()] ?? `Insolvenzrisiko: ${risk}`;
 }
 
-function DiscountCard({ item }: { item: Discount }) {
+function companyPath(symbol: string) {
+  return `/u/${encodeURIComponent(symbol)}`;
+}
+
+function DiscountCard({ item, inWatchlist }: { item: Discount; inWatchlist: boolean }) {
   const below = percentBelowLine(item);
   const conclusion = conclusionLabel(item.conclusion);
   const risk = riskLabel(item.bankruptcy_risk);
   const notes = [conclusion, risk].filter(Boolean).join(" · ");
+  const quoteUrl = discountQuoteUrl(item.yahoo_symbol, item.security_id);
 
   return (
     <article className="discount-card">
@@ -60,13 +66,22 @@ function DiscountCard({ item }: { item: Discount }) {
       <div>
         <a
           className="discount-symbol"
-          href={discountQuoteUrl(item.yahoo_symbol)}
+          href={quoteUrl}
           target="_blank"
           rel="noopener noreferrer"
+          title="Auf dem Stock Screener öffnen"
         >
           {item.yahoo_symbol}
         </a>
-        <h3 className="discount-name">{item.name}</h3>
+        <h3 className="discount-name">
+          {inWatchlist ? (
+            <Link href={companyPath(item.yahoo_symbol)} title="In der Watchlist öffnen">
+              {item.name}
+            </Link>
+          ) : (
+            item.name
+          )}
+        </h3>
         <div className="discount-meta">
           {item.exchange_name} · {item.country} · Schluss {formatDate(item.session_date ?? "")}
         </div>
@@ -92,23 +107,31 @@ function DiscountCard({ item }: { item: Discount }) {
       <div className="discount-card-foot">
         <span>seit {formatDate(item.since_date ?? "")}</span>
         {item.reached_line4 ? <span>−4 erreicht</span> : null}
-        {item.report_id ? (
-          <a
-            href={discountReportUrl(item.report_id)}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Analyse ↗
+        <span className="discount-links">
+          {inWatchlist ? <Link href={companyPath(item.yahoo_symbol)}>Details →</Link> : null}
+          <a href={quoteUrl} target="_blank" rel="noopener noreferrer">
+            Quotes ↗
           </a>
-        ) : null}
+          {item.report_id ? (
+            <a
+              href={discountReportUrl(item.report_id)}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Analyse ↗
+            </a>
+          ) : null}
+        </span>
       </div>
     </article>
   );
 }
 
-export default async function Discounts() {
+export default async function Discounts({ symbols = [] }: { symbols?: string[] }) {
   const discounts = await loadDiscounts();
   if (!discounts) return null;
+
+  const watchlist = new Set(symbols);
 
   const { items, total, scan } = discounts;
   const scanParts = [
@@ -142,7 +165,11 @@ export default async function Discounts() {
       {items.length > 0 ? (
         <div className="discounts-grid">
           {items.map((item) => (
-            <DiscountCard key={`${item.yahoo_symbol}-${item.rank}`} item={item} />
+            <DiscountCard
+              key={`${item.yahoo_symbol}-${item.rank}`}
+              item={item}
+              inWatchlist={watchlist.has(item.yahoo_symbol)}
+            />
           ))}
         </div>
       ) : (

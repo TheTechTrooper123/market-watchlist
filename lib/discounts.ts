@@ -10,6 +10,7 @@ const MAX_DISCOUNTS = 6;
 
 export type Discount = {
   rank: number;
+  security_id: string | null;
   yahoo_symbol: string;
   name: string;
   exchange_name: string;
@@ -112,8 +113,11 @@ export async function loadDiscounts(): Promise<DiscountsResult | null> {
   }
 }
 
-export function discountQuoteUrl(symbol: string) {
-  return `${DISCOUNTS_SITE}/quotes?symbol=${encodeURIComponent(symbol)}`;
+/** Quote page of one discount at the external screener (`symbol`, plus `sid` when known). */
+export function discountQuoteUrl(symbol: string, securityId?: string | null) {
+  const query = new URLSearchParams({ symbol });
+  if (securityId) query.set("sid", securityId);
+  return `${DISCOUNTS_SITE}/quotes?${query.toString()}`;
 }
 
 export function discountReportUrl(reportId: string) {
