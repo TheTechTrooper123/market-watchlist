@@ -1,3 +1,4 @@
+import Discounts from "@/components/Discounts";
 import Hero from "@/components/Hero";
 import StaleNotice from "@/components/StaleNotice";
 import SummaryStats from "@/components/SummaryStats";
@@ -17,6 +18,8 @@ export default async function Page() {
   return (
     <main className="wrap">
       <Topbar asOf={asOf} generatedAt={generatedAt} />
+
+      <Discounts />
 
       {isStale && <StaleNotice date={formatDate(asOf)} tradingDays={tradingDays} />}
 

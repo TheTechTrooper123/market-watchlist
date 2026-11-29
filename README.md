@@ -33,12 +33,19 @@ Heimatbörse, reine Stammaktien und mindestens zehn Jahre Kurshistorie — das e
 
 | Ansicht | Inhalt |
 | --- | --- |
-| Startseite `/` | Kennzahlen (Unternehmen, Börsen, Länder), vollständige Tabelle mit Suche, Filter nach Land/Börse/Sektor, Sortierung nach Marktkapitalisierung, Kurs, Tagesänderung, Historie und Rang, Sparkline je Zeile |
+| Startseite `/` | „Today's Discounts“ des externen Stock Screeners, Kennzahlen (Unternehmen, Börsen, Länder), vollständige Tabelle mit Suche, Filter nach Land/Börse/Sektor, Sortierung nach Marktkapitalisierung, Kurs, Tagesänderung, Historie und Rang, Sparkline je Zeile |
 | Detailseite `/u/<symbol>` | Kennzahlen (Marktkapitalisierung, Kurs, erste Notierung, Kurshistorie, Börse, Land, Sektor, Branche, Rang, 10-Jahres-Entwicklung) und Kursverlauf als interaktives Chart (Monats-, Wochen- oder Tageskerzen, alternativ Fläche) |
 
 Die Oberfläche ist deutsch, Preise erscheinen in der jeweiligen Landeswährung,
 Marktkapitalisierungen immer in USD. Beide Seiten werden statisch vorgerendert und
 alle 15 Minuten revalidiert.
+
+**Today's Discounts:** Ganz oben lädt die Startseite die Treffer des externen
+[Stock Screeners](https://stock-screener.avramovioan.workers.dev/) über dessen
+öffentlichen, schreibgeschützten Supabase-Endpunkt. Angezeigt werden Kurs,
+−3-/−4-Linie, Abstand, Einstufung und Link zur Analyse; die Seite revalidiert alle
+15 Minuten. Ist die Quelle nicht erreichbar, wird der Block ausgeblendet, ohne die
+übrige Seite zu stören.
 
 **Veraltungshinweis:** Ist der Datenstand älter als zwei Handelstage, zeigt die
 Startseite über dem Hero einen Hinweis mit Datum, Anzahl der Handelstage und einem
@@ -86,6 +93,7 @@ app/
   not-found.tsx       Deutsche 404-Seite
   layout.tsx, globals.css
 components/
+  Discounts.tsx       Heutige Discounts des externen Stock Screeners
   Watchlist.tsx       Container: hält Filter- und Sortierzustand
   WatchlistToolbar.tsx Suche, Filter, Trefferzähler
   WatchlistTable.tsx  Tabelle mit sortierbaren Spalten
@@ -98,6 +106,7 @@ lib/
   companyView.ts      Kennzahlen der Detailseite
   freshness.ts        Alter der Daten in Handelstagen
   format.ts           Zahlen-, Kurs- und Datumsformatierung (de-DE)
+  discounts.ts        Abruf der Discounts über den öffentlichen Lese-Endpunkt
   site.ts             Links, Datenendpunkt, Revalidierungsintervall
   types.ts            Typen für Snapshot und Kursreihen
 scripts/
