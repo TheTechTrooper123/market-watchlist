@@ -1,7 +1,8 @@
 /**
  * The daily screening pipeline: read every venue, keep common shares of
- * companies worth at least USD 50bn, follow each company on its home venue and
- * require ten years of price history. Writes the snapshot and the monthly series.
+ * companies worth at least USD 50bn, follow each company on one primary listing
+ * and require ten years of price history. Writes the snapshot and the monthly
+ * series.
  */
 
 import fs from "node:fs/promises";
@@ -12,6 +13,7 @@ import {
   HISTORY_CONCURRENCY,
   MAX_PLAUSIBLE_MARKET_CAP_USD,
   MAX_QUOTES_PER_VENUE,
+  MIN_FALLBACK_TURNOVER_RATIO,
   MIN_HISTORY_YEARS,
   MIN_MARKET_CAP_USD,
   OUTPUT_PATHS,
@@ -19,9 +21,9 @@ import {
   SCREEN_THRESHOLD_RATIO,
   VENUE_BY_CODE,
   VENUES,
+  VENUE_CURRENCIES,
   VENUE_MCAP_CURRENCY,
   homeMarkets,
-  isForeignOnlyMarket,
 } from "./config.mjs";
 import { mapWithLimit } from "./concurrency.mjs";
 import { loadFxRates, splitCurrency } from "./currency.mjs";
@@ -34,6 +36,7 @@ const DROP_REASONS = {
   implausible: "unplausible Kursdaten",
   notCommonStock: "keine Stammaktie (Fonds, Vorzüge, Anleihe, ADR)",
   noName: "ohne Firmennamen",
+  foreignCurrency: "Zweitnotierung in fremder Handelswährung",
   foreignListingOnly: "nur Zweitnotierung / Hinterlegungsschein",
   noHistory: "keine Kurshistorie",
   shortHistory: `unter ${MIN_HISTORY_YEARS} Jahren Historie`,
@@ -99,11 +102,28 @@ async function collectListings(client, fxRates, log) {
   return listings;
 }
 
+/** Average daily dollar turnover of a listing; 0 when the quote lacks volume. */
+function averageTurnoverUsd(quote, fxRates) {
+  const { code, factor } = splitCurrency(quote.currency ?? "USD");
+  const rate = fxRates[code];
+  const price = quote.regularMarketPrice;
+  const volume = quote.averageDailyVolume3Month ?? quote.regularMarketVolume;
+  if (!rate || !(price > 0) || !(volume > 0)) return 0;
+  return (volume * price * rate) / factor;
+}
+
 /** Converts market caps to USD and drops everything that is not a common share. */
 function toCandidates(listings, fxRates, drops) {
   const candidates = [];
 
   for (const quote of listings) {
+    const allowed = VENUE_CURRENCIES[quote.__venue] ?? [];
+    const quoteCurrency = splitCurrency(quote.currency ?? "USD").code;
+    if (allowed.length > 0 && !allowed.includes(quoteCurrency)) {
+      drops.add(DROP_REASONS.foreignCurrency);
+      continue;
+    }
+
     const { code } = splitCurrency(quote.__mcapCcy ?? "USD");
     const rate = fxRates[code];
     if (!rate || !quote.marketCap) {
@@ -140,6 +160,7 @@ function toCandidates(listings, fxRates, drops) {
       price: quote.regularMarketPrice ?? null,
       changePct: quote.regularMarketChangePercent ?? null,
       classRank: shareClassRank(quote),
+      turnoverUsd: averageTurnoverUsd(quote, fxRates),
     });
   }
 
@@ -184,9 +205,16 @@ async function resolveProfiles(client, candidates, log) {
   return profiles;
 }
 
-/** Picks one listing per company: the largest common share on its home venue. */
-function pickHomeListings(groups, profiles, drops) {
-  const picked = [];
+/**
+ * Orders the listings of every company: the home-market lines first, then by
+ * liquidity. The home filter keeps depositary receipts out whenever the
+ * ordinary share is on a scanned venue; the liquidity order picks the line the
+ * market actually trades (Berkshire B over A, the liquid duplicate line).
+ * Companies whose ordinary share is only listed abroad (Chubb, Linde) fall back
+ * to their most liquid listing instead of disappearing.
+ */
+function rankCompanyListings(groups, profiles, drops) {
+  const ranked = [];
 
   for (const listings of groups.values()) {
     const scored = listings.map((listing) => {
@@ -203,45 +231,42 @@ function pickHomeListings(groups, profiles, drops) {
       };
     });
 
-    const byClassAndSize = scored.sort(
-      (a, b) => b.classRank - a.classRank || b.marketCapUsd - a.marketCapUsd,
+    const home = scored.filter((listing) => listing.isHome);
+    // Without a home line, only listings that really trade can stand in: a
+    // cross-listing with a handful of shares a day is not a primary listing.
+    const traded = scored.filter(
+      (listing) => listing.turnoverUsd >= listing.marketCapUsd * MIN_FALLBACK_TURNOVER_RATIO,
     );
-    const homeListings = byClassAndSize.filter((listing) => listing.isHome);
-    const largest = byClassAndSize[0];
-
-    if (homeListings.length) {
-      picked.push(homeListings[0]);
+    const pool = home.length > 0 ? home : traded;
+    if (pool.length === 0) {
+      drops.add(DROP_REASONS.foreignListingOnly);
       continue;
     }
-    if (largest.country == null) {
-      // Domicile unknown (profile unavailable) and no rival listing to compare
-      // against: the venue we see is the only home this company has in scope.
-      picked.push(largest);
-      continue;
-    }
-    if (isForeignOnlyMarket(largest.country)) {
-      // Domiciled outside every scanned market: its only home in scope.
-      picked.push(largest);
-      continue;
-    }
-
-    drops.add(DROP_REASONS.foreignListingOnly);
+    pool.sort(
+      (a, b) =>
+        b.turnoverUsd - a.turnoverUsd ||
+        b.classRank - a.classRank ||
+        b.marketCapUsd - a.marketCapUsd,
+    );
+    ranked.push(pool);
   }
 
-  return picked;
+  return ranked;
 }
 
-/** One year of weekly closes plus ten years of monthly closes per company. */
-async function loadHistories(client, picked) {
-  return mapWithLimit(picked, HISTORY_CONCURRENCY, async (company) => {
+/** One year of weekly closes plus ten years of monthly closes for a listing. */
+async function loadHistory(client, symbol) {
+  try {
     const [yearChart, decadeChart] = await Promise.all([
-      client.chart(company.symbol, "1y", "1wk"),
-      client.chart(company.symbol, "10y", "1mo"),
+      client.chart(symbol, "1y", "1wk"),
+      client.chart(symbol, "10y", "1mo"),
     ]);
     const year = yearChart?.chart?.result?.[0];
-    if (!year?.meta) throw new Error("no chart");
+    if (!year?.meta) return null;
     return { year, decade: decadeChart?.chart?.result?.[0] ?? null };
-  });
+  } catch {
+    return null;
+  }
 }
 
 const monthFormatters = new Map();
@@ -314,12 +339,11 @@ function buildMonthlySeries(decadeChart) {
   };
 }
 
-/** Turns one listing plus its charts into a watchlist entry, or drops it. */
-function buildCompany(listing, history, now, drops) {
+/** Turns one listing plus its charts into a watchlist entry, or a drop reason. */
+function buildCompany(listing, history, now) {
   const chart = history?.year;
   if (!chart?.meta) {
-    drops.add(DROP_REASONS.noHistory);
-    return null;
+    return { reason: DROP_REASONS.noHistory };
   }
 
   const meta = chart.meta;
@@ -328,16 +352,14 @@ function buildCompany(listing, history, now, drops) {
     ? (now - firstTradeDate.getTime()) / (DAYS_PER_YEAR * MILLISECONDS_PER_DAY)
     : 0;
   if (years < MIN_HISTORY_YEARS) {
-    drops.add(DROP_REASONS.shortHistory);
-    return null;
+    return { reason: DROP_REASONS.shortHistory };
   }
 
   const closes = (chart.indicators?.quote?.[0]?.close ?? []).filter(
     (value) => typeof value === "number",
   );
   if (closes.length < MIN_WEEKLY_CLOSES) {
-    drops.add(DROP_REASONS.fewPrices);
-    return null;
+    return { reason: DROP_REASONS.fewPrices };
   }
 
   const price = meta.regularMarketPrice ?? closes[closes.length - 1];
@@ -428,22 +450,36 @@ export async function runScreener({ client, log = (...args) => console.log(...ar
   log(`${groups.size} distinct companies`);
 
   const profiles = await resolveProfiles(client, candidates, log);
-  const picked = pickHomeListings(groups, profiles, drops);
-  log(`${picked.length} companies on their home venue`);
+  const ranked = rankCompanyListings(groups, profiles, drops);
+  log(`${ranked.length} companies with a primary listing`);
 
-  const histories = await loadHistories(client, picked);
   const now = Date.now();
+  // Walk each company's listings in order until one has ten years of history:
+  // a young duplicate line (China Mobile's A-share from 2022) costs the
+  // company nothing because the next line is tried.
+  const results = await mapWithLimit(ranked, HISTORY_CONCURRENCY, async (listings) => {
+    let reason = DROP_REASONS.noHistory;
+    for (const listing of listings) {
+      const built = buildCompany(listing, await loadHistory(client, listing.symbol), now);
+      if (built.company) return built;
+      reason = built.reason;
+    }
+    return { reason };
+  });
+
   const series = {};
   const companies = [];
   let lastQuoteTime = 0;
 
-  picked.forEach((listing, index) => {
-    const built = buildCompany(listing, histories[index], now, drops);
-    if (!built) return;
-    if (built.series) series[listing.symbol] = built.series;
-    if (built.quoteTime) lastQuoteTime = Math.max(lastQuoteTime, built.quoteTime);
-    companies.push(built.company);
-  });
+  for (const result of results) {
+    if (!result.company) {
+      drops.add(result.reason ?? DROP_REASONS.noHistory);
+      continue;
+    }
+    if (result.series) series[result.company.symbol] = result.series;
+    if (result.quoteTime) lastQuoteTime = Math.max(lastQuoteTime, result.quoteTime);
+    companies.push(result.company);
+  }
 
   companies.sort((a, b) => b.marketCapUsd - a.marketCapUsd);
   companies.forEach((company, index) => {
@@ -455,7 +491,7 @@ export async function runScreener({ client, log = (...args) => console.log(...ar
     {
       companies: companies.length,
       listingsScanned: listings.length,
-      companiesBeforeHistoryFilter: picked.length,
+      companiesBeforeHistoryFilter: ranked.length,
       dropped: drops.counts,
     },
     lastQuoteTime,

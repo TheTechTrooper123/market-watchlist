@@ -47,6 +47,7 @@ export const FX_CURRENCIES = [
 export const VENUES = [
   { code: "NMS", name: "Nasdaq Global Select", country: "United States" },
   { code: "NYQ", name: "New York Stock Exchange", country: "United States" },
+  { code: "NGM", name: "Nasdaq Global Market", country: "United States" },
   { code: "TOR", name: "Toronto Stock Exchange", country: "Canada" },
   { code: "LSE", name: "London Stock Exchange", country: "United Kingdom" },
   { code: "GER", name: "XETRA", country: "Germany" },
@@ -68,8 +69,11 @@ export const VENUES = [
   { code: "SHZ", name: "Shenzhen Stock Exchange", country: "China" },
   { code: "HKG", name: "Hong Kong Stock Exchange", country: "Hong Kong" },
   { code: "KSC", name: "Korea Exchange (KOSPI)", country: "South Korea" },
+  { code: "KOE", name: "KOSDAQ", country: "South Korea" },
   { code: "TAI", name: "Taiwan Stock Exchange", country: "Taiwan" },
+  { code: "TWO", name: "Taipei Exchange", country: "Taiwan" },
   { code: "NSI", name: "National Stock Exchange of India", country: "India" },
+  { code: "BSE", name: "BSE Ltd.", country: "India" },
   { code: "ASX", name: "Australian Securities Exchange", country: "Australia" },
   { code: "SES", name: "Singapore Exchange", country: "Singapore" },
   { code: "KLS", name: "Bursa Malaysia", country: "Malaysia" },
@@ -83,9 +87,6 @@ export const VENUES = [
 
 export const VENUE_BY_CODE = new Map(VENUES.map((venue) => [venue.code, venue]));
 export const VENUE_COUNTRIES = new Set(VENUES.map((venue) => venue.country));
-
-/** Venues that report market caps in the major and prices in the minor unit. */
-export const VENUE_MCAP_CURRENCY = { LSE: "GBP", JNB: "ZAR", TLV: "ILS" };
 
 /**
  * Where a company is at home. A company is followed on a venue only if that
@@ -116,10 +117,30 @@ export function homeMarkets(country) {
   return HOME_MARKETS[country] ?? [country];
 }
 
+/** Venues that report market caps in the major and prices in the minor unit. */
+export const VENUE_MCAP_CURRENCY = { LSE: "GBP", JNB: "ZAR", TLV: "ILS" };
+
 /**
- * True when a domicile has no venue in the scan, so its only home in scope is
- * the foreign listing we happen to see.
+ * Currency of each venue's domestic line. A line quoted in another currency is
+ * a cross-listing (LSE international order book, foreign lines on Xetra): it
+ * duplicates the home listing and often carries a market cap in a third
+ * currency. Minor units (GBp, ZAc, ILA) map to their major unit before the check.
  */
-export function isForeignOnlyMarket(country) {
-  return !homeMarkets(country).some((home) => VENUE_COUNTRIES.has(home));
-}
+export const VENUE_CURRENCIES = {
+  NMS: ["USD"], NYQ: ["USD"], NGM: ["USD"],
+  TOR: ["CAD"], LSE: ["GBP"], GER: ["EUR"], PAR: ["EUR"], AMS: ["EUR"],
+  BRU: ["EUR"], EBS: ["CHF"], MCE: ["EUR"], MIL: ["EUR"], VIE: ["EUR"],
+  STO: ["SEK"], CPH: ["DKK"], OSL: ["NOK"], HEL: ["EUR"], WSE: ["PLN"],
+  IST: ["TRY"], JPX: ["JPY"], SHH: ["CNY"], SHZ: ["CNY"], HKG: ["HKD"],
+  KSC: ["KRW"], KOE: ["KRW"], TAI: ["TWD"], TWO: ["TWD"], NSI: ["INR"],
+  BSE: ["INR"], ASX: ["AUD"], SES: ["SGD"], KLS: ["MYR"], JKT: ["IDR"],
+  SAO: ["BRL"], MEX: ["MXN"], JNB: ["ZAR"], TLV: ["ILS"], SAU: ["SAR"],
+};
+
+/**
+ * Minimum daily turnover relative to market cap of a fallback listing. Lines
+ * that barely trade (0.001 % of their market cap per day) are administrative
+ * cross-listings, not the company's primary listing.
+ */
+export const MIN_FALLBACK_TURNOVER_RATIO = 1e-4;
+

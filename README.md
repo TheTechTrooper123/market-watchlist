@@ -8,16 +8,16 @@ Täglich aktualisierte Watchlist der weltweit größten börsennotierten Unterne
 **Live:** https://market-watchlist.ddnsfree.com
 **Vercel-Adresse:** https://market-watchlist-beryl.vercel.app
 
-Jeden Handelstag liest der Screener **34 Börsen** aus und behält alle Unternehmen ab
-**50 Mrd. USD** Marktkapitalisierung. Voraussetzung sind eine Notierung an der
-Heimatbörse, reine Stammaktien und mindestens zehn Jahre Kurshistorie — das ergibt
-**rund 400 Gesellschaften** aus 27 Ländern.
+Jeden Handelstag liest der Screener **38 Börsen** aus und behält alle Unternehmen ab
+**50 Mrd. USD** Marktkapitalisierung. Voraussetzung sind reine Stammaktien, genau eine
+Notierung je Gesellschaft (die liquideste an ihrer Heimatbörse) und mindestens zehn
+Jahre Kurshistorie — das ergibt **über 420 Gesellschaften** aus 28 Ländern.
 
 ## Inhalt
 
 - [Was die Seite zeigt](#was-die-seite-zeigt)
 - [Kriterien](#kriterien)
-- [Heimatbörse, Stammaktien, Dubletten](#heimatbörse-stammaktien-dubletten)
+- [Primäre Notierung, Stammaktien, Dubletten](#primäre-notierung-stammaktien-dubletten)
 - [Architektur](#architektur)
 - [Automatisierung](#automatisierung)
 - [Fehlermeldungen](#fehlermeldungen)
@@ -58,30 +58,65 @@ unberücksichtigt).
 | Regel | Umsetzung |
 | --- | --- |
 | Marktkapitalisierung ≥ 50 Mrd. USD | Marktkapitalisierung je Notierung, mit tagesaktuellem Wechselkurs in USD umgerechnet |
-| ~25 Börsen | 34 Cash-Equity-Plätze in Nordamerika, Europa, Asien-Pazifik, Naher Osten, Lateinamerika und Afrika (`VENUES` in `scripts/screen.mjs`) |
-| Ein Unternehmen = eine Notierung | Jede Gesellschaft wird an ihrer **Heimatbörse** geführt; Zweitnotierungen (z. B. Apple in Xetra, Toronto oder Mexiko) fallen weg |
+| ~25 Börsen | 38 Cash-Equity-Plätze in Nordamerika, Europa, Asien-Pazifik, Naher Osten, Lateinamerika und Afrika (`VENUES` in `scripts/lib/config.mjs`) |
+| Ein Unternehmen = eine Notierung | Jede Gesellschaft wird an ihrer **Heimatbörse** geführt, dort an der liquidesten Linie; fehlt sie, an ihrer primären Auslandsnotierung. Zweitnotierungen und Dubletten fallen weg |
 | Nur Stammaktien | Hinterlegungsscheine (ADR/ADS/GDR), Fonds, ETFs, Vorzugsaktien, Anleihen und Zertifikate werden aussortiert |
 | ≥ 10 Jahre Kurshistorie | Ersthandelsdatum der Notierung muss mindestens zehn Jahre zurückliegen |
 | Plausible Kurse | Marktkapitalisierungen über 25 Billionen USD gelten als fehlerhafte Kursdaten und werden verworfen |
 
-## Heimatbörse, Stammaktien, Dubletten
+## Primäre Notierung, Stammaktien, Dubletten
 
-Der Screener zieht je Notierung den **Sitz des Emittenten** (`assetProfile.country`)
-und vergleicht ihn mit dem Land der Börse. Eine Notierung zählt nur, wenn ihre Börse
-im Heimatmarkt des Emittenten liegt. Damit verschwinden beide Problemfälle
-automatisch:
+Der Screener zieht je Notierung den **Sitz des Emittenten** (`assetProfile.country`),
+das Land der Börse, die Handelswährung und das Ordervolumen. Daraus entsteht genau ein
+Eintrag je Gesellschaft:
 
-- **Zweitnotierungen** — Apple in Xetra oder Mexiko: Emittent USA, Börse
-  Deutschland/Mexiko → verworfen.
-- **Hinterlegungsscheine** — `TSM` (NYSE) ist ein ADR, `2330.TW` die Stammaktie;
-  `AZN` (NYSE) ist ein ADR, `AZN.L` die Stammaktie. Behalten wird jeweils die
-  Heimatbörse.
+- **Heimatbörse zuerst** — Notierungen im Heimatmarkt des Emittenten (inklusive der
+  Gruppen in `HOME_MARKETS`, etwa Bermuda → USA/Großbritannien/Hongkong/Kanada)
+  werden bevorzugt. Damit fallen Zweitnotierungen (Apple in Xetra) und
+  Hinterlegungsscheine (`TSM` an der NYSE gegenüber `2330.TW`, `AZN` gegenüber
+  `AZN.L`) weg, sobald die Stammaktie an einer ausgelesenen Börse liegt.
+- **Liquideste Linie gewinnt** — innerhalb der Heimatbörsen entscheidet der
+  durchschnittliche Tagesumsatz in USD, nicht die Marktkapitalisierung. Das wählt
+  Berkshire B statt A, die H-Aktie der China Construction Bank statt der A-Aktie und
+  die echte Linie statt einer Dublette (`NOVN.SW` statt `NOVNEE.SW`, `Z74.SI` statt
+  `Z77.SI`, `DGE.L` statt `DGED.L`).
+- **Kein Heimatlisting? Dann die Auslandsnotierung** — Linde, Chubb, Medtronic und
+  Seagate sind im Ausland domiziliert, werden aber in New York gehandelt. Statt sie zu
+  verwerfen, greift die liquideste Notierung – aber nur, wenn sie wirklich handelt
+  (mindestens 0,01 % der Marktkapitalisierung pro Tag). Reine Verwaltungslinien wie die
+  Xetra-Notiz von General Electric fallen damit weg.
+- **Fremdwährung = Zweitnotierung** — jede Börse hat eine Heimatwährung
+  (`VENUE_CURRENCIES`). Ein LSE- oder Xetra-Symbol, das in USD oder JPY notiert
+  (International Order Book, Fremdlinien), wird verworfen: Es dupliziert die
+  Heimatnotierung und trägt oft eine Marktkapitalisierung in dritter Währung.
+- **Historie mit Rückfall** — erfüllt die beste Linie die zehn Jahre nicht, wird die
+  nächste probiert. China Mobile kommt so über die H-Aktie (2000) statt über die
+  A-Aktie (2022) in die Liste, Novartis und ABB über die Stamm- statt die
+  Hinterlegungslinie.
 - **Mehrere Aktiengattungen** (Alphabet A/C, Samsung Stamm/Vorzug, Petrobras ON/PN)
-  werden über den normalisierten Firmennamen zu einem Unternehmen zusammengefasst;
-  die Stammaktie gewinnt.
-- **Sonderfälle mit Sitz außerhalb der ausgelesenen Märkte** (Bermuda, Cayman, Jersey,
-  Luxemburg …) werden über eine Heimatmarkt-Gruppe zugeordnet (siehe `HOME_MARKETS`
-  in `scripts/screen.mjs`).
+  laufen über den normalisierten Firmennamen zusammen; Vorzüge und
+  Hinterlegungsscheine werden vorher aussortiert.
+
+### Vorbild: der externe Stock Screener
+
+Die Regeln stammen aus dem Aufbau des [Stock
+Screeners](https://stock-screener.avramovioan.workers.dev/). Dessen öffentliche,
+schreibgeschützte Supabase-Tabellen zeigen die Pipeline:
+
+| Tabelle | Inhalt |
+| --- | --- |
+| `exchanges` | 38 Börsen mit Land, Zeitzone, Handelswährung, `venue_class` (primär/zweitär/OTC) und `screener_enabled` |
+| `securities` | eine Zeile je Notierung mit `yahoo_symbol`, `isin`, `quote_type`, `is_canonical`, `role` (`canonical`, `adr`, `foreign_listing`, `share_class`, `secondary_venue`) und `avg_usd_volume_30d` |
+| `companies` | Emittent je Gesellschaft mit `canonical_security_id`, Land, Sektor und `exclusion_reason` (`no_primary_listing`, `not_a_share`) |
+| `universe_snapshots` | nächtlicher Lauf: `rank`, `market_cap_usd`, `is_top10`, `close`, `session_date`, `applicable_line` |
+
+Der Lauf wählt je Gesellschaft eine kanonische Stammaktie, verwirft ADRs und
+Zweitnotierungen, nimmt alles ab 50 Mrd. USD und sortiert absteigend nach
+Marktkapitalisierung — diese Rangfolge zeigt die Seite. Unser Screener bildet die
+Auswahl mit den Merkmalen nach, die Yahoo liefert (Land, Börse, Währung, Volumen,
+Historie), und liest dabei mehr Börsen aus: 38 statt 25. Übrig bleiben Unterschiede
+bei einzelnen Linien desselben Unternehmens (China Life A statt H, Samsung Stamm statt
+Vorzug) sowie Unternehmen, die dort schlicht fehlen (Nestlé, Disney, Pfizer).
 
 ## Architektur
 
@@ -112,9 +147,9 @@ lib/
 scripts/
   screen.mjs          Einstiegspunkt des Screeners
   check-data.mjs      Prüft Snapshot und Kursreihen vor dem Commit
-  lib/config.mjs      Schwellen, Börsen, Heimatmärkte, Ausgabepfade
+  lib/config.mjs      Schwellen, Börsen, Handelswährungen, Heimatmärkte, Ausgabepfade
   lib/yahoo.mjs       Yahoo-Client: Cookie/Crumb, Retries, vier Endpunkte
-  lib/screener.mjs    Pipeline: einlesen, filtern, Heimatbörse, Historie, schreiben
+  lib/screener.mjs    Pipeline: einlesen, filtern, primäre Notierung, Historie, schreiben
   lib/shares.mjs      Stammaktien- und Namensregeln
   lib/currency.mjs    Währungsumrechnung
   lib/concurrency.mjs Begrenzte Parallelität
@@ -136,8 +171,8 @@ Bezeichner sind sprechend und Funktionen bleiben kurz.
 
 **Datenfluss**
 
-1. `screen.yml` startet `node scripts/screen.mjs` (rund 50 s, ~3.000 Requests gegen
-   Yahoo Finance), prüft die Ergebnisgröße und committet `data/` zurück ins Repo.
+1. `screen.yml` startet `node scripts/screen.mjs` (rund eine Minute, ~3.000 Requests
+   gegen Yahoo Finance), prüft die Ergebnisgröße und committet `data/` zurück ins Repo.
 2. Die Seite liest `data/watchlist.json` und `data/history.json` zur **Laufzeit** über
    `raw.githubusercontent.com` (`lib/data.ts`, Revalidierung alle 900 s). Neue Daten
    erscheinen dadurch ohne Deployment. Schlägt der Abruf fehl, greift die im Build
@@ -260,6 +295,8 @@ Stellschrauben in `scripts/screen.mjs`:
 | `VENUES` | Ausgelesene Börsen mit Land |
 | `HOME_MARKETS` | Zuordnung von Sitzländern ohne eigene Börse zum Heimatmarkt |
 | `VENUE_MCAP_CURRENCY` | Börsen, die Marktkapitalisierung in Haupt- und Kurse in Nebeneinheiten melden |
+| `VENUE_CURRENCIES` | Handelswährung der heimischen Linie je Börse (filtert Fremdwährungs-Zweitnotierungen) |
+| `MIN_FALLBACK_TURNOVER_RATIO` | Mindestumschlag einer Auslandsnotierung, wenn keine Heimatlinie vorliegt |
 
 In `lib/site.ts` legt `RAW_DATA_BASE` fest, woher die Laufzeitdaten kommen;
 `revalidate: 900` in `app/page.tsx` und `app/u/[symbol]/page.tsx` bestimmt das
@@ -271,11 +308,11 @@ Aktualisierungsintervall.
 
 ```jsonc
 {
-  "generatedAt": "2026-11-29T10:16:58.390Z",
+  "generatedAt": "2026-11-29T14:50:37.183Z",
   "asOf": "2026-11-29",
   "venues": [{ "code": "NMS", "name": "Nasdaq Global Select", "country": "United States" }],
-  "criteria": { "minMarketCapUsd": 50000000000, "minHistoryYears": 10, "venues": 34 },
-  "stats": { "companies": 405, "listingsScanned": 7400, "companiesBeforeHistoryFilter": 458, "dropped": {} },
+  "criteria": { "minMarketCapUsd": 50000000000, "minHistoryYears": 10, "venues": 38 },
+  "stats": { "companies": 424, "listingsScanned": 8938, "companiesBeforeHistoryFilter": 475, "dropped": {} },
   "companies": [
     {
       "rank": 1, "name": "…", "symbol": "AAPL", "exchangeCode": "NMS",
@@ -310,23 +347,23 @@ verfügbare Fallback.
 
 ## Aktueller Datenstand
 
-Letzter Screener-Lauf: **29. November 2026, 10:16 UTC** (Stand der Kurse: 29. November
-2026 — der jüngste Handelstag im Scan, an dem die saudi-arabische Börse bereits wieder
-geöffnet hatte).
+Letzter Screener-Lauf: **29. November 2026, 14:50 UTC** (Stand der Kurse: 29. November
+2026).
 
 | Kennzahl | Wert |
 | --- | --- |
-| Geprüfte Notierungen | 7.400 |
-| Über 50 Mrd. USD | 458 Unternehmen |
-| Nach Historien- und Heimatbörsenfilter | **405 Unternehmen** |
-| Börsen im Scan | 34 (28 Börsenplätze in der Liste vertreten) |
-| Länder | 27 |
+| Geprüfte Notierungen | 8.938 |
+| Über 50 Mrd. USD | 475 Unternehmen |
+| Nach Historien- und Notierungsfilter | **424 Unternehmen** |
+| Börsen im Scan | 38 (29 Börsenplätze in der Liste vertreten) |
+| Länder | 28 |
 
-Aussortiert im letzten Lauf: 5.319 unter 50 Mrd. USD, 336 ohne Kursdaten oder
-Marktwert, 255 keine Stammaktie (Fonds, Vorzüge, Anleihen, ADR), 53 unter zehn Jahren
-Historie, 25 nur Zweitnotierung oder Hinterlegungsschein, 2 unplausible Kursdaten.
-Die Zahlen schwanken mit jedem Lauf um einige Unternehmen; die tagesaktuellen Werte
-stehen auf der Startseite.
+Aussortiert im letzten Lauf: 6.839 unter 50 Mrd. USD, 290 Zweitnotierungen in fremder
+Handelswährung, 255 keine Stammaktie (Fonds, Vorzüge, Anleihen, ADR), 106 ohne
+Kursdaten oder Marktwert, 49 unter zehn Jahren Historie, 6 nur Zweitnotierung oder
+Hinterlegungsschein, 2 mit zu wenigen Kurspunkten, 1 unplausible Kursdaten. Die
+Zahlen schwanken mit jedem Lauf um einige Unternehmen; die tagesaktuellen Werte stehen
+auf der Startseite.
 
 ## Datenquelle, Grenzen, Rechtliches
 

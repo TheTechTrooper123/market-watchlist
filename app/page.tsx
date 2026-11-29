@@ -42,7 +42,7 @@ export default async function Page() {
       <footer className="foot">
         <p>
           Kriterien: Marktkapitalisierung ≥ 50 Mrd. USD (in USD umgerechnet), Stammaktien only,
-          eine Notierung pro Unternehmen an der Heimatbörse, ≥ {criteria.minHistoryYears} Jahre
+          eine Notierung pro Unternehmen, ≥ {criteria.minHistoryYears} Jahre
           Kurshistorie. Im letzten Lauf wurden{" "}
           <code>{formatInteger(stats.listingsScanned)}</code> Notierungen geprüft.
         </p>

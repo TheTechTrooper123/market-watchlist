@@ -111,7 +111,7 @@ export default async function CompanyPage({
           Kurse in {company.currency}, Marktkapitalisierung in USD umgerechnet. Daten: Yahoo
           Finance · keine Anlageberatung.
         </p>
-        <p>Kriterien der Liste: ≥ 50 Mrd. USD, Stammaktien, Heimatbörse, ≥ 10 Jahre Historie.</p>
+        <p>Kriterien der Liste: ≥ 50 Mrd. USD, Stammaktien, primäre Börse, ≥ 10 Jahre Historie.</p>
       </footer>
     </main>
   );
