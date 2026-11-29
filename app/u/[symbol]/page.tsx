@@ -6,7 +6,7 @@ import PriceChart from "@/components/PriceChart";
 import Topbar from "@/components/Topbar";
 import { buildCompanyFacts } from "@/lib/companyView";
 import { bundledCompanies, loadHistory, loadSnapshot } from "@/lib/data";
-import { changeTone, formatPct, formatPrice } from "@/lib/format";
+import { changeTone, formatDate, formatPct, formatPrice } from "@/lib/format";
 import { yahooQuoteUrl } from "@/lib/site";
 
 export const revalidate = 900;
@@ -79,8 +79,9 @@ export default async function CompanyPage({
         <div className="detail-price">
           <div className="price">{formatPrice(company.price, company.currency)}</div>
           <div className={`chg ${changeTone(company.changePct)}`}>
-            {formatPct(company.changePct)} heute
+            {formatPct(company.changePct)}
           </div>
+          <div className="price-date">Kurs vom {formatDate(company.priceAsOf)}</div>
         </div>
       </section>
 

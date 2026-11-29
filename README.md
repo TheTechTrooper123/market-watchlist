@@ -270,7 +270,8 @@ Aktualisierungsintervall.
       "rank": 1, "name": "…", "symbol": "AAPL", "exchangeCode": "NMS",
       "exchange": "Nasdaq Global Select", "country": "United States",
       "sector": "…", "industry": "…", "marketCapUsd": 0, "price": 0,
-      "currency": "USD", "changePct": 0, "listingSince": "1980-12-12",
+      "currency": "USD", "changePct": 0, "priceAsOf": "2026-11-27",
+      "listingSince": "1980-12-12",
       "yearsHistory": 45.9, "spark": [0]
     }
   ]

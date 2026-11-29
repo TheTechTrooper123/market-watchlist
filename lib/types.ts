@@ -11,6 +11,8 @@ export type Company = {
   price: number;
   currency: string;
   changePct: number | null;
+  /** ISO date of the quote in `price`. */
+  priceAsOf: string;
   listingSince: string;
   yearsHistory: number;
   spark: number[];

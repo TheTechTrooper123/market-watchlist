@@ -569,6 +569,12 @@ td {
   font-size: 13px;
 }
 
+.detail-price .price-date {
+  margin-top: 6px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
 .panel {
   border: 1px solid var(--border-soft);
   border-radius: 12px;

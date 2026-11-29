@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T10:16:58.390Z",
+ "generatedAt": "2026-11-29T10:25:30.958Z",
  "asOf": "2026-11-29",
  "venues": [
   {
@@ -204,6 +204,7 @@
    "price": 358.54,
    "currency": "USD",
    "changePct": 0.83,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1980-12-12",
    "yearsHistory": 46,
    "spark": [
@@ -276,6 +277,7 @@
    "price": 492.85,
    "currency": "USD",
    "changePct": 0.6,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1986-03-13",
    "yearsHistory": 40.7,
    "spark": [
@@ -348,6 +350,7 @@
    "price": 150.49,
    "currency": "USD",
    "changePct": 0.8,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1999-01-22",
    "yearsHistory": 27.9,
    "spark": [
@@ -420,6 +423,7 @@
    "price": 274.96,
    "currency": "USD",
    "changePct": 0.68,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2004-08-19",
    "yearsHistory": 22.3,
    "spark": [
@@ -492,6 +496,7 @@
    "price": 254.12,
    "currency": "USD",
    "changePct": 3.96,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1997-05-15",
    "yearsHistory": 29.5,
    "spark": [
@@ -564,6 +569,7 @@
    "price": 2180,
    "currency": "TWD",
    "changePct": 1.63,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -636,6 +642,7 @@
    "price": 628.96,
    "currency": "USD",
    "changePct": 3.13,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2012-05-18",
    "yearsHistory": 14.5,
    "spark": [
@@ -708,6 +715,7 @@
    "price": 400,
    "currency": "USD",
    "changePct": 5.22,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2010-06-29",
    "yearsHistory": 16.4,
    "spark": [
@@ -780,6 +788,7 @@
    "price": 312.34,
    "currency": "USD",
    "changePct": 3.82,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2009-08-06",
    "yearsHistory": 17.3,
    "spark": [
@@ -852,6 +861,7 @@
    "price": 1392.38,
    "currency": "USD",
    "changePct": 0.01,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1972-06-01",
    "yearsHistory": 54.5,
    "spark": [
@@ -924,6 +934,7 @@
    "price": 872790,
    "currency": "USD",
    "changePct": 0.3,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1980-03-17",
    "yearsHistory": 46.7,
    "spark": [
@@ -996,6 +1007,7 @@
    "price": 133.13,
    "currency": "USD",
    "changePct": 0.9,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1972-08-25",
    "yearsHistory": 54.3,
    "spark": [
@@ -1068,6 +1080,7 @@
    "price": 322.96,
    "currency": "USD",
    "changePct": 1.96,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1980-03-17",
    "yearsHistory": 46.7,
    "spark": [
@@ -1140,6 +1153,7 @@
    "price": 179100,
    "currency": "KRW",
    "changePct": 4.55,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -1212,6 +1226,7 @@
    "price": 429.56,
    "currency": "USD",
    "changePct": 1.22,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2008-03-19",
    "yearsHistory": 18.7,
    "spark": [
@@ -1284,6 +1299,7 @@
    "price": 646.95,
    "currency": "USD",
    "changePct": 7.6,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1984-06-01",
    "yearsHistory": 42.5,
    "spark": [
@@ -1356,6 +1372,7 @@
    "price": 424.54,
    "currency": "USD",
    "changePct": 4.56,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1980-03-17",
    "yearsHistory": 46.7,
    "spark": [
@@ -1428,6 +1445,7 @@
    "price": 275.51,
    "currency": "USD",
    "changePct": 0.57,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1962-01-02",
    "yearsHistory": 64.9,
    "spark": [
@@ -1500,6 +1518,7 @@
    "price": 160.18,
    "currency": "USD",
    "changePct": 1.33,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1962-01-02",
    "yearsHistory": 64.9,
    "spark": [
@@ -1572,6 +1591,7 @@
    "price": 666.96,
    "currency": "USD",
    "changePct": 1.06,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2006-05-25",
    "yearsHistory": 20.5,
    "spark": [
@@ -1644,6 +1664,7 @@
    "price": 1110000,
    "currency": "KRW",
    "changePct": 6.42,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -1716,6 +1737,7 @@
    "price": 291.88,
    "currency": "USD",
    "changePct": -0.88,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2013-01-02",
    "yearsHistory": 13.9,
    "spark": [
@@ -1788,6 +1810,7 @@
    "price": 1198,
    "currency": "EUR",
    "changePct": 2.55,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1998-07-20",
    "yearsHistory": 28.4,
    "spark": [
@@ -1860,6 +1883,7 @@
    "price": 12.41,
    "currency": "CNY",
    "changePct": -2.51,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2007-09-25",
    "yearsHistory": 19.2,
    "spark": [
@@ -1932,6 +1956,7 @@
    "price": 9.1,
    "currency": "CNY",
    "changePct": -1.41,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2006-10-27",
    "yearsHistory": 20.1,
    "spark": [
@@ -2004,6 +2029,7 @@
    "price": 1097.81,
    "currency": "USD",
    "changePct": 1.01,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1986-07-09",
    "yearsHistory": 40.4,
    "spark": [
@@ -2076,6 +2102,7 @@
    "price": 97.4,
    "currency": "USD",
    "changePct": -0.2,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1962-01-02",
    "yearsHistory": 64.9,
    "spark": [
@@ -2148,6 +2175,7 @@
    "price": 212.45,
    "currency": "USD",
    "changePct": 0.71,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1962-01-02",
    "yearsHistory": 64.9,
    "spark": [
@@ -2220,6 +2248,7 @@
    "price": 352,
    "currency": "HKD",
    "changePct": 3.23,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2004-06-16",
    "yearsHistory": 22.5,
    "spark": [
@@ -2292,6 +2321,7 @@
    "price": 172.86,
    "currency": "USD",
    "changePct": -0.21,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1962-01-02",
    "yearsHistory": 64.9,
    "spark": [
@@ -2364,6 +2394,7 @@
    "price": 412.8,
    "currency": "CHF",
    "changePct": -0.05,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1995-04-03",
    "yearsHistory": 31.7,
    "spark": [
@@ -2436,6 +2467,7 @@
    "price": 97.04,
    "currency": "USD",
    "changePct": 3.02,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1990-02-16",
    "yearsHistory": 36.8,
    "spark": [
@@ -2508,6 +2540,7 @@
    "price": 362.15,
    "currency": "USD",
    "changePct": 0.25,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1981-09-22",
    "yearsHistory": 45.2,
    "spark": [
@@ -2580,6 +2613,7 @@
    "price": 7.33,
    "currency": "CNY",
    "changePct": -2.4,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2006-07-05",
    "yearsHistory": 20.4,
    "spark": [
@@ -2652,6 +2686,7 @@
    "price": 141.32,
    "currency": "USD",
    "changePct": 0.73,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1962-01-02",
    "yearsHistory": 64.9,
    "spark": [
@@ -2724,6 +2759,7 @@
    "price": 12.51,
    "currency": "CNY",
    "changePct": -1.96,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2007-11-05",
    "yearsHistory": 19.1,
    "spark": [
@@ -2796,6 +2832,7 @@
    "price": 49.07,
    "currency": "USD",
    "changePct": 1.09,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1973-02-21",
    "yearsHistory": 53.8,
    "spark": [
@@ -2868,6 +2905,7 @@
    "price": 323.94,
    "currency": "USD",
    "changePct": 2.2,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1962-01-02",
    "yearsHistory": 64.9,
    "spark": [
@@ -2940,6 +2978,7 @@
    "price": 107.13,
    "currency": "USD",
    "changePct": 3.13,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1986-03-12",
    "yearsHistory": 40.7,
    "spark": [
@@ -3012,6 +3051,7 @@
    "price": 351.41,
    "currency": "USD",
    "changePct": 1.51,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1984-10-17",
    "yearsHistory": 42.1,
    "spark": [
@@ -3084,6 +3124,7 @@
    "price": 57.4,
    "currency": "USD",
    "changePct": 5.38,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1980-03-17",
    "yearsHistory": 46.7,
    "spark": [
@@ -3156,6 +3197,7 @@
    "price": 366.76,
    "currency": "USD",
    "changePct": 2.98,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2012-07-20",
    "yearsHistory": 14.4,
    "spark": [
@@ -3228,6 +3270,7 @@
    "price": 187.8,
    "currency": "USD",
    "changePct": 1.89,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2008-03-17",
    "yearsHistory": 18.7,
    "spark": [
@@ -3300,6 +3343,7 @@
    "price": 6.495,
    "currency": "HKD",
    "changePct": -2.84,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2010-07-16",
    "yearsHistory": 16.4,
    "spark": [
@@ -3372,6 +3416,7 @@
    "price": 1268.8,
    "currency": "GBp",
    "changePct": 1.88,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1988-07-05",
    "yearsHistory": 38.4,
    "spark": [
@@ -3444,6 +3489,7 @@
    "price": 13964,
    "currency": "GBp",
    "changePct": -0.33,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1993-05-21",
    "yearsHistory": 33.5,
    "spark": [
@@ -3516,6 +3562,7 @@
    "price": 87.34,
    "currency": "CHF",
    "changePct": -0.35,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1990-01-03",
    "yearsHistory": 36.9,
    "spark": [
@@ -3588,6 +3635,7 @@
    "price": 3643,
    "currency": "GBp",
    "changePct": 0.54,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1996-08-29",
    "yearsHistory": 30.3,
    "spark": [
@@ -3660,6 +3708,7 @@
    "price": 198.48,
    "currency": "USD",
    "changePct": 1.17,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1962-04-02",
    "yearsHistory": 64.7,
    "spark": [
@@ -3732,6 +3781,7 @@
    "price": 170.88,
    "currency": "USD",
    "changePct": 1.99,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1993-02-23",
    "yearsHistory": 33.8,
    "spark": [
@@ -3804,6 +3854,7 @@
    "price": 267.95,
    "currency": "CAD",
    "changePct": -0.26,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1995-01-12",
    "yearsHistory": 31.9,
    "spark": [
@@ -3876,6 +3927,7 @@
    "price": 443.8,
    "currency": "EUR",
    "changePct": -0.3,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -3948,6 +4000,7 @@
    "price": 281.85,
    "currency": "USD",
    "changePct": 4.32,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1972-06-01",
    "yearsHistory": 54.5,
    "spark": [
@@ -4020,6 +4073,7 @@
    "price": 561.74,
    "currency": "USD",
    "changePct": 3.32,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1962-01-02",
    "yearsHistory": 64.9,
    "spark": [
@@ -4092,6 +4146,7 @@
    "price": 474.08,
    "currency": "USD",
    "changePct": 1.03,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1983-06-17",
    "yearsHistory": 43.5,
    "spark": [
@@ -4164,6 +4219,7 @@
    "price": 322.04,
    "currency": "USD",
    "changePct": 3.49,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1980-03-17",
    "yearsHistory": 46.7,
    "spark": [
@@ -4236,6 +4292,7 @@
    "price": 683.04,
    "currency": "USD",
    "changePct": -0.36,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1980-03-17",
    "yearsHistory": 46.7,
    "spark": [
@@ -4308,6 +4365,7 @@
    "price": 3384,
    "currency": "JPY",
    "changePct": 0.21,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1999-05-06",
    "yearsHistory": 27.6,
    "spark": [
@@ -4380,6 +4438,7 @@
    "price": 60.93,
    "currency": "USD",
    "changePct": 2.56,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2002-05-23",
    "yearsHistory": 24.5,
    "spark": [
@@ -4452,6 +4511,7 @@
    "price": 195.64,
    "currency": "EUR",
    "changePct": 0.77,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1998-04-09",
    "yearsHistory": 28.6,
    "spark": [
@@ -4524,6 +4584,7 @@
    "price": 82.28,
    "currency": "USD",
    "changePct": 1.66,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1972-06-01",
    "yearsHistory": 54.5,
    "spark": [
@@ -4596,6 +4657,7 @@
    "price": 192.69,
    "currency": "USD",
    "changePct": 4.15,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1984-05-04",
    "yearsHistory": 42.6,
    "spark": [
@@ -4668,6 +4730,7 @@
    "price": 248.08,
    "currency": "USD",
    "changePct": 1.89,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1962-01-02",
    "yearsHistory": 64.9,
    "spark": [
@@ -4740,6 +4803,7 @@
    "price": 812.87,
    "currency": "USD",
    "changePct": 1.48,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1999-05-04",
    "yearsHistory": 27.6,
    "spark": [
@@ -4812,6 +4876,7 @@
    "price": 3192,
    "currency": "JPY",
    "changePct": 2.37,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2005-09-29",
    "yearsHistory": 21.2,
    "spark": [
@@ -4884,6 +4949,7 @@
    "price": 174.73,
    "currency": "USD",
    "changePct": 6.55,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2014-06-06",
    "yearsHistory": 12.5,
    "spark": [
@@ -4956,6 +5022,7 @@
    "price": 177,
    "currency": "USD",
    "changePct": 0.15,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1992-01-22",
    "yearsHistory": 34.9,
    "spark": [
@@ -5028,6 +5095,7 @@
    "price": 127.24,
    "currency": "USD",
    "changePct": 1.31,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1962-01-02",
    "yearsHistory": 64.9,
    "spark": [
@@ -5100,6 +5168,7 @@
    "price": 400.95,
    "currency": "EUR",
    "changePct": -0.03,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -5172,6 +5241,7 @@
    "price": 316.4,
    "currency": "USD",
    "changePct": 1.28,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1972-06-01",
    "yearsHistory": 54.5,
    "spark": [
@@ -5244,6 +5314,7 @@
    "price": 252.6,
    "currency": "EUR",
    "changePct": 0.92,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1996-11-08",
    "yearsHistory": 30.1,
    "spark": [
@@ -5316,6 +5387,7 @@
    "price": 316.96,
    "currency": "USD",
    "changePct": 6.7,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2016-08-17",
    "yearsHistory": 10.3,
    "spark": [
@@ -5388,6 +5460,7 @@
    "price": 58.64,
    "currency": "EUR",
    "changePct": 0.03,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2001-05-24",
    "yearsHistory": 25.5,
    "spark": [
@@ -5460,6 +5533,7 @@
    "price": 282.62,
    "currency": "USD",
    "changePct": -0.31,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1966-07-05",
    "yearsHistory": 60.4,
    "spark": [
@@ -5532,6 +5606,7 @@
    "price": 144.6,
    "currency": "USD",
    "changePct": 0.47,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1972-06-01",
    "yearsHistory": 54.5,
    "spark": [
@@ -5604,6 +5679,7 @@
    "price": 47.54,
    "currency": "USD",
    "changePct": 0.55,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1983-11-21",
    "yearsHistory": 43,
    "spark": [
@@ -5676,6 +5752,7 @@
    "price": 179.27,
    "currency": "USD",
    "changePct": 6.29,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1991-12-13",
    "yearsHistory": 35,
    "spark": [
@@ -5748,6 +5825,7 @@
    "price": 115.59,
    "currency": "USD",
    "changePct": 1.99,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1977-01-03",
    "yearsHistory": 49.9,
    "spark": [
@@ -5820,6 +5898,7 @@
    "price": 166.23,
    "currency": "CAD",
    "changePct": 0.41,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1995-01-12",
    "yearsHistory": 31.9,
    "spark": [
@@ -5892,6 +5971,7 @@
    "price": 463.4,
    "currency": "EUR",
    "changePct": 0.87,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1996-12-16",
    "yearsHistory": 30,
    "spark": [
@@ -5964,6 +6044,7 @@
    "price": 169.29,
    "currency": "AUD",
    "changePct": -0.41,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1991-09-30",
    "yearsHistory": 35.2,
    "spark": [
@@ -6036,6 +6117,7 @@
    "price": 78.56,
    "currency": "EUR",
    "changePct": 0.26,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -6108,6 +6190,7 @@
    "price": 108.07,
    "currency": "USD",
    "changePct": 0.07,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1980-03-17",
    "yearsHistory": 46.7,
    "spark": [
@@ -6180,6 +6263,7 @@
    "price": 55.06,
    "currency": "AUD",
    "changePct": 1.98,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1988-01-28",
    "yearsHistory": 38.8,
    "spark": [
@@ -6252,6 +6336,7 @@
    "price": 75.14,
    "currency": "USD",
    "changePct": 2.82,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1991-11-08",
    "yearsHistory": 35.1,
    "spark": [
@@ -6324,6 +6409,7 @@
    "price": 140.86,
    "currency": "USD",
    "changePct": 4.96,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1980-10-08",
    "yearsHistory": 46.1,
    "spark": [
@@ -6396,6 +6482,7 @@
    "price": 202.9,
    "currency": "CAD",
    "changePct": 4.86,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2015-05-21",
    "yearsHistory": 11.5,
    "spark": [
@@ -6468,6 +6555,7 @@
    "price": 249.69,
    "currency": "USD",
    "changePct": 1.43,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1980-03-19",
    "yearsHistory": 46.7,
    "spark": [
@@ -6540,6 +6628,7 @@
    "price": 280.6,
    "currency": "DKK",
    "changePct": 1.21,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2001-01-06",
    "yearsHistory": 25.9,
    "spark": [
@@ -6612,6 +6701,7 @@
    "price": 170.19,
    "currency": "USD",
    "changePct": 2.37,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2007-04-19",
    "yearsHistory": 19.6,
    "spark": [
@@ -6684,6 +6774,7 @@
    "price": 1166.96,
    "currency": "USD",
    "changePct": 2.2,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1999-10-01",
    "yearsHistory": 27.2,
    "spark": [
@@ -6756,6 +6847,7 @@
    "price": 84.95,
    "currency": "USD",
    "changePct": 0.19,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1973-02-21",
    "yearsHistory": 53.8,
    "spark": [
@@ -6828,6 +6920,7 @@
    "price": 3680,
    "currency": "TWD",
    "changePct": -0.68,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2001-07-23",
    "yearsHistory": 25.4,
    "spark": [
@@ -6900,6 +6993,7 @@
    "price": 297.89,
    "currency": "USD",
    "changePct": -0.16,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1980-01-02",
    "yearsHistory": 46.9,
    "spark": [
@@ -6972,6 +7066,7 @@
    "price": 654.24,
    "currency": "USD",
    "changePct": 2.06,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1972-06-01",
    "yearsHistory": 54.5,
    "spark": [
@@ -7044,6 +7139,7 @@
    "price": 10.902,
    "currency": "EUR",
    "changePct": 4.42,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -7116,6 +7212,7 @@
    "price": 23.21,
    "currency": "EUR",
    "changePct": 0.78,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -7188,6 +7285,7 @@
    "price": 52.05,
    "currency": "HKD",
    "changePct": -2.44,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2006-09-22",
    "yearsHistory": 20.2,
    "spark": [
@@ -7260,6 +7358,7 @@
    "price": 346,
    "currency": "USD",
    "changePct": 3.87,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1980-03-17",
    "yearsHistory": 46.7,
    "spark": [
@@ -7332,6 +7431,7 @@
    "price": 50.86,
    "currency": "CNY",
    "changePct": -4.04,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2007-10-09",
    "yearsHistory": 19.1,
    "spark": [
@@ -7404,6 +7504,7 @@
    "price": 85330,
    "currency": "JPY",
    "changePct": -0.2,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -7476,6 +7577,7 @@
    "price": 198.21,
    "currency": "USD",
    "changePct": 0.51,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2004-06-23",
    "yearsHistory": 22.4,
    "spark": [
@@ -7548,6 +7650,7 @@
    "price": 28.52,
    "currency": "USD",
    "changePct": 0.21,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1972-06-01",
    "yearsHistory": 54.5,
    "spark": [
@@ -7620,6 +7723,7 @@
    "price": 94.06,
    "currency": "USD",
    "changePct": 0.65,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1987-09-22",
    "yearsHistory": 39.2,
    "spark": [
@@ -7692,6 +7796,7 @@
    "price": 4413,
    "currency": "JPY",
    "changePct": -0.79,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -7764,6 +7869,7 @@
    "price": 136.8,
    "currency": "USD",
    "changePct": 1.32,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1981-12-31",
    "yearsHistory": 44.9,
    "spark": [
@@ -7836,6 +7942,7 @@
    "price": 228.89,
    "currency": "USD",
    "changePct": 0.68,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1978-12-29",
    "yearsHistory": 47.9,
    "spark": [
@@ -7908,6 +8015,7 @@
    "price": 143.77,
    "currency": "USD",
    "changePct": -1.59,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1987-06-26",
    "yearsHistory": 39.4,
    "spark": [
@@ -7980,6 +8088,7 @@
    "price": 23.21,
    "currency": "USD",
    "changePct": 1.04,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1983-11-21",
    "yearsHistory": 43,
    "spark": [
@@ -8052,6 +8161,7 @@
    "price": 72.06,
    "currency": "EUR",
    "changePct": 0.84,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-12-01",
    "yearsHistory": 26,
    "spark": [
@@ -8124,6 +8234,7 @@
    "price": 35.9,
    "currency": "CNY",
    "changePct": 2.72,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2007-01-09",
    "yearsHistory": 19.9,
    "spark": [
@@ -8196,6 +8307,7 @@
    "price": 121.96,
    "currency": "USD",
    "changePct": 2.53,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2007-06-22",
    "yearsHistory": 19.4,
    "spark": [
@@ -8268,6 +8380,7 @@
    "price": 430.18,
    "currency": "USD",
    "changePct": 0.7,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-06-16",
    "yearsHistory": 26.5,
    "spark": [
@@ -8340,6 +8453,7 @@
    "price": 1283.5,
    "currency": "EUR",
    "changePct": 0.86,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -8412,6 +8526,7 @@
    "price": 16700,
    "currency": "JPY",
    "changePct": -3.16,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2014-10-16",
    "yearsHistory": 12.1,
    "spark": [
@@ -8484,6 +8599,7 @@
    "price": 66.15,
    "currency": "SGD",
    "changePct": 0.46,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -8556,6 +8672,7 @@
    "price": 3050,
    "currency": "JPY",
    "changePct": 2.35,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -8628,6 +8745,7 @@
    "price": 5168,
    "currency": "JPY",
    "changePct": 3.11,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -8700,6 +8818,7 @@
    "price": 27.32,
    "currency": "EUR",
    "changePct": 0.63,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1996-11-18",
    "yearsHistory": 30,
    "spark": [
@@ -8772,6 +8891,7 @@
    "price": 857.25,
    "currency": "INR",
    "changePct": -0.55,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1996-01-01",
    "yearsHistory": 30.9,
    "spark": [
@@ -8844,6 +8964,7 @@
    "price": 241.84,
    "currency": "USD",
    "changePct": 0.56,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2001-07-19",
    "yearsHistory": 25.4,
    "spark": [
@@ -8916,6 +9037,7 @@
    "price": 5040,
    "currency": "GBp",
    "changePct": -0.43,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1988-07-01",
    "yearsHistory": 38.4,
    "spark": [
@@ -8988,6 +9110,7 @@
    "price": 220.2,
    "currency": "EUR",
    "changePct": 0.53,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -9060,6 +9183,7 @@
    "price": 1310,
    "currency": "GBp",
    "changePct": 1.21,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1988-07-01",
    "yearsHistory": 38.4,
    "spark": [
@@ -9132,6 +9256,7 @@
    "price": 605.88,
    "currency": "USD",
    "changePct": 1.11,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1962-01-02",
    "yearsHistory": 64.9,
    "spark": [
@@ -9204,6 +9329,7 @@
    "price": 2067.9,
    "currency": "INR",
    "changePct": -1.65,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2002-07-01",
    "yearsHistory": 24.4,
    "spark": [
@@ -9276,6 +9402,7 @@
    "price": 239.14,
    "currency": "USD",
    "changePct": 0.18,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1980-03-17",
    "yearsHistory": 46.7,
    "spark": [
@@ -9348,6 +9475,7 @@
    "price": 38.1,
    "currency": "CHF",
    "changePct": 1.52,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1995-08-03",
    "yearsHistory": 31.3,
    "spark": [
@@ -9420,6 +9548,7 @@
    "price": 305.1,
    "currency": "EUR",
    "changePct": 1.97,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -9492,6 +9621,7 @@
    "price": 534.57,
    "currency": "USD",
    "changePct": -5.24,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1991-07-24",
    "yearsHistory": 35.4,
    "spark": [
@@ -9564,6 +9694,7 @@
    "price": 191.96,
    "currency": "EUR",
    "changePct": 0.86,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -9636,6 +9767,7 @@
    "price": 461.24,
    "currency": "USD",
    "changePct": 0.11,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1973-02-21",
    "yearsHistory": 53.8,
    "spark": [
@@ -9708,6 +9840,7 @@
    "price": 22.25,
    "currency": "EUR",
    "changePct": 1.78,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -9780,6 +9913,7 @@
    "price": 236.46,
    "currency": "USD",
    "changePct": 0.34,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1980-03-17",
    "yearsHistory": 46.7,
    "spark": [
@@ -9852,6 +9986,7 @@
    "price": 167.24,
    "currency": "USD",
    "changePct": 1.65,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1962-01-02",
    "yearsHistory": 64.9,
    "spark": [
@@ -9924,6 +10059,7 @@
    "price": 4599,
    "currency": "GBp",
    "changePct": 1.5,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1995-01-03",
    "yearsHistory": 31.9,
    "spark": [
@@ -9996,6 +10132,7 @@
    "price": 97.65,
    "currency": "EUR",
    "changePct": -1.19,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -10068,6 +10205,7 @@
    "price": 76.89,
    "currency": "USD",
    "changePct": 0.8,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1962-01-02",
    "yearsHistory": 64.9,
    "spark": [
@@ -10140,6 +10278,7 @@
    "price": 334.27,
    "currency": "USD",
    "changePct": 0.41,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1980-03-17",
    "yearsHistory": 46.7,
    "spark": [
@@ -10212,6 +10351,7 @@
    "price": 325.92,
    "currency": "USD",
    "changePct": 2.55,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1972-06-01",
    "yearsHistory": 54.5,
    "spark": [
@@ -10284,6 +10424,7 @@
    "price": 140.54,
    "currency": "USD",
    "changePct": 7.34,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-06-30",
    "yearsHistory": 26.4,
    "spark": [
@@ -10356,6 +10497,7 @@
    "price": 77,
    "currency": "EUR",
    "changePct": 4.26,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -10428,6 +10570,7 @@
    "price": 319.43,
    "currency": "USD",
    "changePct": 0.86,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1980-03-17",
    "yearsHistory": 46.7,
    "spark": [
@@ -10500,6 +10643,7 @@
    "price": 422,
    "currency": "SEK",
    "changePct": 1.09,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -10572,6 +10716,7 @@
    "price": 146.99,
    "currency": "USD",
    "changePct": 4.26,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1996-01-05",
    "yearsHistory": 30.9,
    "spark": [
@@ -10644,6 +10789,7 @@
    "price": 61.12,
    "currency": "USD",
    "changePct": -0.71,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1972-06-01",
    "yearsHistory": 54.5,
    "spark": [
@@ -10716,6 +10862,7 @@
    "price": 1075.66,
    "currency": "USD",
    "changePct": -0.15,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1994-11-10",
    "yearsHistory": 32.1,
    "spark": [
@@ -10788,6 +10935,7 @@
    "price": 108.8,
    "currency": "USD",
    "changePct": 0.98,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1992-06-26",
    "yearsHistory": 34.4,
    "spark": [
@@ -10860,6 +11008,7 @@
    "price": 1593.4,
    "currency": "INR",
    "changePct": -1.09,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2002-07-01",
    "yearsHistory": 24.4,
    "spark": [
@@ -10932,6 +11081,7 @@
    "price": 5800,
    "currency": "GBp",
    "changePct": 3.02,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1988-07-01",
    "yearsHistory": 38.4,
    "spark": [
@@ -11004,6 +11154,7 @@
    "price": 126.95,
    "currency": "USD",
    "changePct": -0.06,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1997-11-21",
    "yearsHistory": 29,
    "spark": [
@@ -11076,6 +11227,7 @@
    "price": 174.65,
    "currency": "CHF",
    "changePct": 1.57,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1995-04-03",
    "yearsHistory": 31.7,
    "spark": [
@@ -11148,6 +11300,7 @@
    "price": 95.41,
    "currency": "USD",
    "changePct": -0.68,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1973-05-02",
    "yearsHistory": 53.6,
    "spark": [
@@ -11220,6 +11373,7 @@
    "price": 26585,
    "currency": "JPY",
    "changePct": 7.07,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -11292,6 +11446,7 @@
    "price": 9.02,
    "currency": "CNY",
    "changePct": -2.7,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2007-05-15",
    "yearsHistory": 19.5,
    "spark": [
@@ -11364,6 +11519,7 @@
    "price": 51.65,
    "currency": "HKD",
    "changePct": 2.79,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2004-06-24",
    "yearsHistory": 22.4,
    "spark": [
@@ -11436,6 +11592,7 @@
    "price": 5155,
    "currency": "JPY",
    "changePct": 2.08,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -11508,6 +11665,7 @@
    "price": 8220,
    "currency": "JPY",
    "changePct": 4.43,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -11580,6 +11738,7 @@
    "price": 7702,
    "currency": "JPY",
    "changePct": 4.43,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2003-03-12",
    "yearsHistory": 23.7,
    "spark": [
@@ -11652,6 +11811,7 @@
    "price": 649.8,
    "currency": "CHF",
    "changePct": 0.71,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1998-10-06",
    "yearsHistory": 28.1,
    "spark": [
@@ -11724,6 +11884,7 @@
    "price": 912.36,
    "currency": "USD",
    "changePct": 1.61,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1980-03-17",
    "yearsHistory": 46.7,
    "spark": [
@@ -11796,6 +11957,7 @@
    "price": 31.22,
    "currency": "CNY",
    "changePct": -1.82,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2003-11-18",
    "yearsHistory": 23,
    "spark": [
@@ -11868,6 +12030,7 @@
    "price": 14845,
    "currency": "JPY",
    "changePct": 3.74,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2001-01-01",
    "yearsHistory": 25.9,
    "spark": [
@@ -11940,6 +12103,7 @@
    "price": 313.1,
    "currency": "USD",
    "changePct": 0.44,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2002-12-06",
    "yearsHistory": 24,
    "spark": [
@@ -12012,6 +12176,7 @@
    "price": 1123.9,
    "currency": "INR",
    "changePct": -1.12,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1996-01-01",
    "yearsHistory": 30.9,
    "spark": [
@@ -12084,6 +12249,7 @@
    "price": 150.39,
    "currency": "USD",
    "changePct": 0.59,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1999-03-31",
    "yearsHistory": 27.7,
    "spark": [
@@ -12156,6 +12322,7 @@
    "price": 551.6,
    "currency": "GBp",
    "changePct": -0.02,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1988-07-01",
    "yearsHistory": 38.4,
    "spark": [
@@ -12228,6 +12395,7 @@
    "price": 184.93,
    "currency": "USD",
    "changePct": 1.32,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1994-11-16",
    "yearsHistory": 32,
    "spark": [
@@ -12300,6 +12468,7 @@
    "price": 106.87,
    "currency": "USD",
    "changePct": 5.35,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1980-03-17",
    "yearsHistory": 46.7,
    "spark": [
@@ -12372,6 +12541,7 @@
    "price": 95.04,
    "currency": "USD",
    "changePct": 0.04,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1981-12-31",
    "yearsHistory": 44.9,
    "spark": [
@@ -12444,6 +12614,7 @@
    "price": 47.55,
    "currency": "BRL",
    "changePct": -3.14,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -12516,6 +12687,7 @@
    "price": 91.92,
    "currency": "EUR",
    "changePct": 1.41,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1993-10-18",
    "yearsHistory": 33.1,
    "spark": [
@@ -12588,6 +12760,7 @@
    "price": 225.7,
    "currency": "CAD",
    "changePct": -0.79,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1995-01-12",
    "yearsHistory": 31.9,
    "spark": [
@@ -12660,6 +12833,7 @@
    "price": 292.11,
    "currency": "USD",
    "changePct": 7.22,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1978-10-31",
    "yearsHistory": 48.1,
    "spark": [
@@ -12732,6 +12906,7 @@
    "price": 421.01,
    "currency": "USD",
    "changePct": 1.26,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1998-03-23",
    "yearsHistory": 28.7,
    "spark": [
@@ -12804,6 +12979,7 @@
    "price": 5.707,
    "currency": "EUR",
    "changePct": 1.35,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1995-03-24",
    "yearsHistory": 31.7,
    "spark": [
@@ -12876,6 +13052,7 @@
    "price": 2984.5,
    "currency": "JPY",
    "changePct": 3.13,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -12948,6 +13125,7 @@
    "price": 92.99,
    "currency": "CNY",
    "changePct": -1.61,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2013-09-18",
    "yearsHistory": 13.2,
    "spark": [
@@ -13020,6 +13198,7 @@
    "price": 82.61,
    "currency": "USD",
    "changePct": 1.91,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1973-02-21",
    "yearsHistory": 53.8,
    "spark": [
@@ -13092,6 +13271,7 @@
    "price": 594.4,
    "currency": "JPY",
    "changePct": 0.56,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -13164,6 +13344,7 @@
    "price": 9.658,
    "currency": "EUR",
    "changePct": 0.55,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1999-11-02",
    "yearsHistory": 27.1,
    "spark": [
@@ -13236,6 +13417,7 @@
    "price": 66.92,
    "currency": "CAD",
    "changePct": 0.48,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1995-01-12",
    "yearsHistory": 31.9,
    "spark": [
@@ -13308,6 +13490,7 @@
    "price": 500.97,
    "currency": "USD",
    "changePct": 2.03,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2011-03-10",
    "yearsHistory": 15.7,
    "spark": [
@@ -13380,6 +13563,7 @@
    "price": 76.13,
    "currency": "CNY",
    "changePct": 3.41,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2011-06-30",
    "yearsHistory": 15.4,
    "spark": [
@@ -13452,6 +13636,7 @@
    "price": 5.74,
    "currency": "CNY",
    "changePct": -3.37,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2001-08-08",
    "yearsHistory": 25.3,
    "spark": [
@@ -13524,6 +13709,7 @@
    "price": 218.04,
    "currency": "USD",
    "changePct": 0.64,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1973-02-21",
    "yearsHistory": 53.8,
    "spark": [
@@ -13596,6 +13782,7 @@
    "price": 120.58,
    "currency": "CAD",
    "changePct": 0.31,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1995-01-12",
    "yearsHistory": 31.9,
    "spark": [
@@ -13668,6 +13855,7 @@
    "price": 131.91,
    "currency": "USD",
    "changePct": 0.01,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1980-03-17",
    "yearsHistory": 46.7,
    "spark": [
@@ -13740,6 +13928,7 @@
    "price": 992.14,
    "currency": "USD",
    "changePct": 1.05,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1991-04-02",
    "yearsHistory": 35.7,
    "spark": [
@@ -13812,6 +14001,7 @@
    "price": 1942.5,
    "currency": "GBp",
    "changePct": -0.13,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1988-07-01",
    "yearsHistory": 38.4,
    "spark": [
@@ -13884,6 +14074,7 @@
    "price": 139.48,
    "currency": "USD",
    "changePct": 3.35,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2009-11-18",
    "yearsHistory": 17,
    "spark": [
@@ -13956,6 +14147,7 @@
    "price": 45.86,
    "currency": "EUR",
    "changePct": 0.31,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1990-08-24",
    "yearsHistory": 36.3,
    "spark": [
@@ -14028,6 +14220,7 @@
    "price": 149.66,
    "currency": "USD",
    "changePct": 1.7,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1973-05-03",
    "yearsHistory": 53.6,
    "spark": [
@@ -14100,6 +14293,7 @@
    "price": 2305.5,
    "currency": "JPY",
    "changePct": 1.43,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -14172,6 +14366,7 @@
    "price": 178.49,
    "currency": "USD",
    "changePct": 0.38,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2005-11-16",
    "yearsHistory": 21,
    "spark": [
@@ -14244,6 +14439,7 @@
    "price": 24.85,
    "currency": "CNY",
    "changePct": 4.63,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2008-04-25",
    "yearsHistory": 18.6,
    "spark": [
@@ -14316,6 +14512,7 @@
    "price": 191.23,
    "currency": "USD",
    "changePct": 0.74,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1962-01-02",
    "yearsHistory": 64.9,
    "spark": [
@@ -14388,6 +14585,7 @@
    "price": 75.05,
    "currency": "HKD",
    "changePct": 1.42,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2010-10-29",
    "yearsHistory": 16.1,
    "spark": [
@@ -14460,6 +14658,7 @@
    "price": 363.36,
    "currency": "USD",
    "changePct": 0.86,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1962-01-02",
    "yearsHistory": 64.9,
    "spark": [
@@ -14532,6 +14731,7 @@
    "price": 246.49,
    "currency": "USD",
    "changePct": -0.32,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1988-06-22",
    "yearsHistory": 38.4,
    "spark": [
@@ -14604,6 +14804,7 @@
    "price": 359.8,
    "currency": "USD",
    "changePct": 3.91,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2011-06-24",
    "yearsHistory": 15.4,
    "spark": [
@@ -14676,6 +14877,7 @@
    "price": 984.87,
    "currency": "USD",
    "changePct": 0.68,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-08-11",
    "yearsHistory": 26.3,
    "spark": [
@@ -14744,10 +14946,11 @@
    "country": "Saudi Arabia",
    "sector": "Financial Services",
    "industry": "Banks - Regional",
-   "marketCapUsd": 97095720409,
-   "price": 60.65,
+   "marketCapUsd": 97015742798,
+   "price": 60.7,
    "currency": "SAR",
-   "changePct": 0.25,
+   "changePct": 0.33,
+   "priceAsOf": "2026-11-29",
    "listingSince": "2010-03-03",
    "yearsHistory": 16.7,
    "spark": [
@@ -14804,7 +15007,7 @@
     63.95,
     61.1,
     60.5,
-    60.65
+    60.7
    ],
    "rank": 203
   },
@@ -14820,6 +15023,7 @@
    "price": 92.8,
    "currency": "USD",
    "changePct": 0.69,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2012-06-29",
    "yearsHistory": 14.4,
    "spark": [
@@ -14892,6 +15096,7 @@
    "price": 112.63,
    "currency": "USD",
    "changePct": 1.04,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1999-11-10",
    "yearsHistory": 27.1,
    "spark": [
@@ -14964,6 +15169,7 @@
    "price": 66.38,
    "currency": "CAD",
    "changePct": 0.45,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1995-01-12",
    "yearsHistory": 31.9,
    "spark": [
@@ -15036,6 +15242,7 @@
    "price": 51.38,
    "currency": "USD",
    "changePct": 0.43,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1980-11-03",
    "yearsHistory": 46.1,
    "spark": [
@@ -15108,6 +15315,7 @@
    "price": 242.12,
    "currency": "USD",
    "changePct": 2.56,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2012-04-12",
    "yearsHistory": 14.6,
    "spark": [
@@ -15180,6 +15388,7 @@
    "price": 147.71,
    "currency": "CAD",
    "changePct": -0.95,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1995-01-12",
    "yearsHistory": 31.9,
    "spark": [
@@ -15252,6 +15461,7 @@
    "price": 219,
    "currency": "TWD",
    "changePct": 1.16,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1993-01-05",
    "yearsHistory": 33.9,
    "spark": [
@@ -15324,6 +15534,7 @@
    "price": 26.8,
    "currency": "SGD",
    "changePct": 0.71,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -15396,6 +15607,7 @@
    "price": 26.08,
    "currency": "USD",
    "changePct": 1.36,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1980-03-17",
    "yearsHistory": 46.7,
    "spark": [
@@ -15468,6 +15680,7 @@
    "price": 59.29,
    "currency": "USD",
    "changePct": 1.26,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1973-05-03",
    "yearsHistory": 53.6,
    "spark": [
@@ -15540,6 +15753,7 @@
    "price": 46.54,
    "currency": "BRL",
    "changePct": 0.76,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -15612,6 +15826,7 @@
    "price": 329.39,
    "currency": "USD",
    "changePct": 1.98,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1982-01-04",
    "yearsHistory": 44.9,
    "spark": [
@@ -15684,6 +15899,7 @@
    "price": 58.72,
    "currency": "CAD",
    "changePct": 2.02,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1995-01-12",
    "yearsHistory": 31.9,
    "spark": [
@@ -15756,6 +15972,7 @@
    "price": 379.9,
    "currency": "NOK",
    "changePct": -0.99,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -15828,6 +16045,7 @@
    "price": 234.79,
    "currency": "USD",
    "changePct": 0.84,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1986-08-13",
    "yearsHistory": 40.3,
    "spark": [
@@ -15900,6 +16118,7 @@
    "price": 516.15,
    "currency": "CNY",
    "changePct": 19.98,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2012-04-10",
    "yearsHistory": 14.6,
    "spark": [
@@ -15972,6 +16191,7 @@
    "price": 228.58,
    "currency": "USD",
    "changePct": 0.41,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1983-08-19",
    "yearsHistory": 43.3,
    "spark": [
@@ -16044,6 +16264,7 @@
    "price": 460.88,
    "currency": "USD",
    "changePct": 1.31,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1995-11-17",
    "yearsHistory": 31,
    "spark": [
@@ -16116,6 +16337,7 @@
    "price": 105.08,
    "currency": "USD",
    "changePct": 4.83,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1981-12-31",
    "yearsHistory": 44.9,
    "spark": [
@@ -16188,6 +16410,7 @@
    "price": 544.83,
    "currency": "USD",
    "changePct": 0.71,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1962-01-02",
    "yearsHistory": 64.9,
    "spark": [
@@ -16260,6 +16483,7 @@
    "price": 235.27,
    "currency": "USD",
    "changePct": 0.55,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1993-12-14",
    "yearsHistory": 33,
    "spark": [
@@ -16332,6 +16556,7 @@
    "price": 162.29,
    "currency": "USD",
    "changePct": 3.22,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1972-06-01",
    "yearsHistory": 54.5,
    "spark": [
@@ -16404,6 +16629,7 @@
    "price": 406.13,
    "currency": "USD",
    "changePct": 0.66,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1980-03-17",
    "yearsHistory": 46.7,
    "spark": [
@@ -16476,6 +16702,7 @@
    "price": 1125,
    "currency": "TWD",
    "changePct": 0.45,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -16548,6 +16775,7 @@
    "price": 186,
    "currency": "SEK",
    "changePct": 1.75,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -16620,6 +16848,7 @@
    "price": 222.7,
    "currency": "USD",
    "changePct": 1.08,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1975-11-17",
    "yearsHistory": 51,
    "spark": [
@@ -16692,6 +16921,7 @@
    "price": 95.78,
    "currency": "USD",
    "changePct": 1.78,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2010-07-15",
    "yearsHistory": 16.4,
    "spark": [
@@ -16764,6 +16994,7 @@
    "price": 363.24,
    "currency": "USD",
    "changePct": 0.61,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1980-03-17",
    "yearsHistory": 46.7,
    "spark": [
@@ -16836,6 +17067,7 @@
    "price": 580.6,
    "currency": "USD",
    "changePct": 2.68,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1998-02-12",
    "yearsHistory": 28.8,
    "spark": [
@@ -16908,6 +17140,7 @@
    "price": 11.52,
    "currency": "EUR",
    "changePct": 2.04,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2007-10-10",
    "yearsHistory": 19.1,
    "spark": [
@@ -16980,6 +17213,7 @@
    "price": 311.67,
    "currency": "USD",
    "changePct": 0.9,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1973-02-21",
    "yearsHistory": 53.8,
    "spark": [
@@ -17052,6 +17286,7 @@
    "price": 245.85,
    "currency": "CAD",
    "changePct": 5.15,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1995-01-12",
    "yearsHistory": 31.9,
    "spark": [
@@ -17124,6 +17359,7 @@
    "price": 173.1,
    "currency": "EUR",
    "changePct": 0.26,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -17196,6 +17432,7 @@
    "price": 217.41,
    "currency": "USD",
    "changePct": 3,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2016-11-01",
    "yearsHistory": 10.1,
    "spark": [
@@ -17268,6 +17505,7 @@
    "price": 168.7,
    "currency": "JPY",
    "changePct": -0.35,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -17340,6 +17578,7 @@
    "price": 67.77,
    "currency": "USD",
    "changePct": -0.06,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2001-06-13",
    "yearsHistory": 25.5,
    "spark": [
@@ -17412,6 +17651,7 @@
    "price": 184.93,
    "currency": "USD",
    "changePct": 0.18,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1998-02-27",
    "yearsHistory": 28.8,
    "spark": [
@@ -17484,6 +17724,7 @@
    "price": 393.22,
    "currency": "USD",
    "changePct": 0.9,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2001-10-30",
    "yearsHistory": 25.1,
    "spark": [
@@ -17556,6 +17797,7 @@
    "price": 27.355,
    "currency": "EUR",
    "changePct": 1.94,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1995-03-27",
    "yearsHistory": 31.7,
    "spark": [
@@ -17628,6 +17870,7 @@
    "price": 315.35,
    "currency": "USD",
    "changePct": 0.4,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1993-04-28",
    "yearsHistory": 33.6,
    "spark": [
@@ -17700,6 +17943,7 @@
    "price": 487.94,
    "currency": "USD",
    "changePct": 0.46,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1994-10-31",
    "yearsHistory": 32.1,
    "spark": [
@@ -17772,6 +18016,7 @@
    "price": 67.13,
    "currency": "USD",
    "changePct": 1.02,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1981-12-31",
    "yearsHistory": 44.9,
    "spark": [
@@ -17844,6 +18089,7 @@
    "price": 407.29,
    "currency": "USD",
    "changePct": 0.11,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1975-11-17",
    "yearsHistory": 51,
    "spark": [
@@ -17916,6 +18162,7 @@
    "price": 303.91,
    "currency": "USD",
    "changePct": 3.06,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1987-06-10",
    "yearsHistory": 39.5,
    "spark": [
@@ -17988,6 +18235,7 @@
    "price": 42.59,
    "currency": "USD",
    "changePct": -0.02,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1985-12-09",
    "yearsHistory": 41,
    "spark": [
@@ -18060,6 +18308,7 @@
    "price": 4688,
    "currency": "JPY",
    "changePct": 2.02,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -18132,6 +18381,7 @@
    "price": 1257.5,
    "currency": "GBp",
    "changePct": -0.08,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1995-12-11",
    "yearsHistory": 31,
    "spark": [
@@ -18204,6 +18454,7 @@
    "price": 137.16,
    "currency": "USD",
    "changePct": 0.48,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1987-09-28",
    "yearsHistory": 39.2,
    "spark": [
@@ -18276,6 +18527,7 @@
    "price": 369.94,
    "currency": "USD",
    "changePct": 1.02,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2013-12-12",
    "yearsHistory": 13,
    "spark": [
@@ -18348,6 +18600,7 @@
    "price": 133.89,
    "currency": "CAD",
    "changePct": 0.64,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2001-08-23",
    "yearsHistory": 25.3,
    "spark": [
@@ -18420,6 +18673,7 @@
    "price": 204.06,
    "currency": "MXN",
    "changePct": 5.39,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -18492,6 +18746,7 @@
    "price": 35.74,
    "currency": "AUD",
    "changePct": 0.06,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1988-01-28",
    "yearsHistory": 38.8,
    "spark": [
@@ -18564,6 +18819,7 @@
    "price": 36.29,
    "currency": "USD",
    "changePct": 0.11,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -18636,6 +18892,7 @@
    "price": 284.14,
    "currency": "USD",
    "changePct": -0.33,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1973-03-13",
    "yearsHistory": 53.7,
    "spark": [
@@ -18708,6 +18965,7 @@
    "price": 585.4,
    "currency": "EUR",
    "changePct": -0.65,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1998-06-24",
    "yearsHistory": 28.4,
    "spark": [
@@ -18780,6 +19038,7 @@
    "price": 420.07,
    "currency": "USD",
    "changePct": 3.7,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1992-02-26",
    "yearsHistory": 34.8,
    "spark": [
@@ -18852,6 +19111,7 @@
    "price": 561.47,
    "currency": "USD",
    "changePct": 1.02,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1981-12-31",
    "yearsHistory": 44.9,
    "spark": [
@@ -18924,6 +19184,7 @@
    "price": 9.5,
    "currency": "CNY",
    "changePct": -2.06,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2007-04-27",
    "yearsHistory": 19.6,
    "spark": [
@@ -18996,6 +19257,7 @@
    "price": 99.76,
    "currency": "USD",
    "changePct": 0.1,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1973-05-02",
    "yearsHistory": 53.6,
    "spark": [
@@ -19068,6 +19330,7 @@
    "price": 36.28,
    "currency": "USD",
    "changePct": 0.61,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1998-07-28",
    "yearsHistory": 28.3,
    "spark": [
@@ -19140,6 +19403,7 @@
    "price": 171.97,
    "currency": "USD",
    "changePct": -0.14,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1973-02-21",
    "yearsHistory": 53.8,
    "spark": [
@@ -19212,6 +19476,7 @@
    "price": 96.28,
    "currency": "USD",
    "changePct": -0.42,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1993-04-23",
    "yearsHistory": 33.6,
    "spark": [
@@ -19284,6 +19549,7 @@
    "price": 253.26,
    "currency": "USD",
    "changePct": -0.35,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1998-07-01",
    "yearsHistory": 28.4,
    "spark": [
@@ -19356,6 +19622,7 @@
    "price": 148.7,
    "currency": "USD",
    "changePct": 0.26,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1989-10-04",
    "yearsHistory": 37.2,
    "spark": [
@@ -19428,6 +19695,7 @@
    "price": 7371,
    "currency": "JPY",
    "changePct": -0.14,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -19500,6 +19768,7 @@
    "price": 24.485,
    "currency": "EUR",
    "changePct": 1.28,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1995-11-29",
    "yearsHistory": 31,
    "spark": [
@@ -19572,6 +19841,7 @@
    "price": 179.94,
    "currency": "CAD",
    "changePct": -0.01,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1996-11-22",
    "yearsHistory": 30,
    "spark": [
@@ -19644,6 +19914,7 @@
    "price": 93.55,
    "currency": "CAD",
    "changePct": -0.18,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1995-01-12",
    "yearsHistory": 31.9,
    "spark": [
@@ -19716,6 +19987,7 @@
    "price": 36.33,
    "currency": "AUD",
    "changePct": 0.25,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1988-01-28",
    "yearsHistory": 38.8,
    "spark": [
@@ -19788,6 +20060,7 @@
    "price": 292.5,
    "currency": "USD",
    "changePct": 0.04,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1984-06-20",
    "yearsHistory": 42.4,
    "spark": [
@@ -19860,6 +20133,7 @@
    "price": 101.67,
    "currency": "USD",
    "changePct": -0.31,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2001-01-02",
    "yearsHistory": 25.9,
    "spark": [
@@ -19932,6 +20206,7 @@
    "price": 1080,
    "currency": "INR",
    "changePct": -1.63,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2002-07-01",
    "yearsHistory": 24.4,
    "spark": [
@@ -20004,6 +20279,7 @@
    "price": 348.43,
    "currency": "USD",
    "changePct": 0.27,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1980-06-02",
    "yearsHistory": 46.5,
    "spark": [
@@ -20076,6 +20352,7 @@
    "price": 7341,
    "currency": "JPY",
    "changePct": 1.25,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -20148,6 +20425,7 @@
    "price": 24.26,
    "currency": "MXN",
    "changePct": -0.12,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -20220,6 +20498,7 @@
    "price": 1929,
    "currency": "GBp",
    "changePct": 1.74,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1988-07-01",
    "yearsHistory": 38.4,
    "spark": [
@@ -20292,6 +20571,7 @@
    "price": 6000,
    "currency": "IDR",
    "changePct": 1.7,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2004-06-08",
    "yearsHistory": 22.5,
    "spark": [
@@ -20364,6 +20644,7 @@
    "price": 327.4,
    "currency": "USD",
    "changePct": 0.27,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1982-06-02",
    "yearsHistory": 44.5,
    "spark": [
@@ -20436,6 +20717,7 @@
    "price": 49.62,
    "currency": "USD",
    "changePct": 2.27,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1981-12-31",
    "yearsHistory": 44.9,
    "spark": [
@@ -20508,6 +20790,7 @@
    "price": 311.6,
    "currency": "USD",
    "changePct": 0.88,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1978-04-12",
    "yearsHistory": 48.6,
    "spark": [
@@ -20580,6 +20863,7 @@
    "price": 50.77,
    "currency": "USD",
    "changePct": 4.57,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1995-07-10",
    "yearsHistory": 31.4,
    "spark": [
@@ -20652,6 +20936,7 @@
    "price": 122.97,
    "currency": "USD",
    "changePct": 2.07,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2011-03-30",
    "yearsHistory": 15.7,
    "spark": [
@@ -20724,6 +21009,7 @@
    "price": 44.19,
    "currency": "EUR",
    "changePct": 1.45,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1986-07-25",
    "yearsHistory": 40.3,
    "spark": [
@@ -20796,6 +21082,7 @@
    "price": 228.48,
    "currency": "USD",
    "changePct": 1.5,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1962-01-02",
    "yearsHistory": 64.9,
    "spark": [
@@ -20868,6 +21155,7 @@
    "price": 97.1,
    "currency": "GBp",
    "changePct": 0.96,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1995-12-28",
    "yearsHistory": 30.9,
    "spark": [
@@ -20940,6 +21228,7 @@
    "price": 376.65,
    "currency": "EUR",
    "changePct": 0.98,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2016-01-04",
    "yearsHistory": 10.9,
    "spark": [
@@ -21012,6 +21301,7 @@
    "price": 85.2,
    "currency": "USD",
    "changePct": 1.44,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2010-11-18",
    "yearsHistory": 16,
    "spark": [
@@ -21084,6 +21374,7 @@
    "price": 272.12,
    "currency": "USD",
    "changePct": 0.26,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1982-03-31",
    "yearsHistory": 44.7,
    "spark": [
@@ -21156,6 +21447,7 @@
    "price": 150.75,
    "currency": "EUR",
    "changePct": 1.04,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1998-06-26",
    "yearsHistory": 28.4,
    "spark": [
@@ -21228,6 +21520,7 @@
    "price": 271.94,
    "currency": "USD",
    "changePct": 0.08,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1993-03-12",
    "yearsHistory": 33.7,
    "spark": [
@@ -21300,6 +21593,7 @@
    "price": 224.21,
    "currency": "USD",
    "changePct": 0.43,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1985-08-08",
    "yearsHistory": 41.3,
    "spark": [
@@ -21372,6 +21666,7 @@
    "price": 32.07,
    "currency": "USD",
    "changePct": 1.2,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2011-02-11",
    "yearsHistory": 15.8,
    "spark": [
@@ -21444,6 +21739,7 @@
    "price": 411.05,
    "currency": "GBp",
    "changePct": 2.38,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1988-07-01",
    "yearsHistory": 38.4,
    "spark": [
@@ -21516,6 +21812,7 @@
    "price": 319.09,
    "currency": "USD",
    "changePct": 1.54,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1980-03-17",
    "yearsHistory": 46.7,
    "spark": [
@@ -21588,6 +21885,7 @@
    "price": 57.5,
    "currency": "EUR",
    "changePct": 0.98,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-11-20",
    "yearsHistory": 26,
    "spark": [
@@ -21660,6 +21958,7 @@
    "price": 3100,
    "currency": "GBp",
    "changePct": -0.1,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1988-07-01",
    "yearsHistory": 38.4,
    "spark": [
@@ -21732,6 +22031,7 @@
    "price": 60.46,
    "currency": "CAD",
    "changePct": 0.63,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1999-09-30",
    "yearsHistory": 27.2,
    "spark": [
@@ -21804,6 +22104,7 @@
    "price": 25.02,
    "currency": "EUR",
    "changePct": 0.77,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -21876,6 +22177,7 @@
    "price": 127.67,
    "currency": "USD",
    "changePct": 0.06,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1962-01-02",
    "yearsHistory": 64.9,
    "spark": [
@@ -21948,6 +22250,7 @@
    "price": 115.4,
    "currency": "EUR",
    "changePct": 0.79,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -22020,6 +22323,7 @@
    "price": 514,
    "currency": "TWD",
    "changePct": 0.59,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -22092,6 +22396,7 @@
    "price": 3009,
    "currency": "JPY",
    "changePct": 0.75,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2015-11-04",
    "yearsHistory": 11.1,
    "spark": [
@@ -22164,6 +22469,7 @@
    "price": 354.34,
    "currency": "USD",
    "changePct": 0.08,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1995-04-04",
    "yearsHistory": 31.7,
    "spark": [
@@ -22236,6 +22542,7 @@
    "price": 272.51,
    "currency": "USD",
    "changePct": 0.41,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1993-06-03",
    "yearsHistory": 33.5,
    "spark": [
@@ -22308,6 +22615,7 @@
    "price": 1431.87,
    "currency": "USD",
    "changePct": 1.13,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1973-02-21",
    "yearsHistory": 53.8,
    "spark": [
@@ -22380,6 +22688,7 @@
    "price": 109.11,
    "currency": "USD",
    "changePct": -0.31,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1980-03-17",
    "yearsHistory": 46.7,
    "spark": [
@@ -22452,6 +22761,7 @@
    "price": 333.6,
    "currency": "SEK",
    "changePct": 2.39,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -22524,6 +22834,7 @@
    "price": 206.88,
    "currency": "AUD",
    "changePct": -0.93,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1994-05-31",
    "yearsHistory": 32.5,
    "spark": [
@@ -22596,6 +22907,7 @@
    "price": 89.84,
    "currency": "CAD",
    "changePct": 0.19,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1995-01-12",
    "yearsHistory": 31.9,
    "spark": [
@@ -22668,6 +22980,7 @@
    "price": 9034,
    "currency": "JPY",
    "changePct": -0.53,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2001-01-04",
    "yearsHistory": 25.9,
    "spark": [
@@ -22740,6 +23053,7 @@
    "price": 45.25,
    "currency": "USD",
    "changePct": 0.29,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1992-05-19",
    "yearsHistory": 34.5,
    "spark": [
@@ -22812,6 +23126,7 @@
    "price": 10470,
    "currency": "GBp",
    "changePct": 1.5,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2001-07-20",
    "yearsHistory": 25.4,
    "spark": [
@@ -22884,6 +23199,7 @@
    "price": 282.86,
    "currency": "USD",
    "changePct": -0.02,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1983-08-04",
    "yearsHistory": 43.3,
    "spark": [
@@ -22956,6 +23272,7 @@
    "price": 98.11,
    "currency": "USD",
    "changePct": 0.83,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1989-07-13",
    "yearsHistory": 37.4,
    "spark": [
@@ -23028,6 +23345,7 @@
    "price": 2786.5,
    "currency": "JPY",
    "changePct": -0.64,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -23100,6 +23418,7 @@
    "price": 5774,
    "currency": "JPY",
    "changePct": 4.47,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -23172,6 +23491,7 @@
    "price": 1042.35,
    "currency": "USD",
    "changePct": 2.62,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1997-12-18",
    "yearsHistory": 28.9,
    "spark": [
@@ -23244,6 +23564,7 @@
    "price": 5640,
    "currency": "JPY",
    "changePct": 2.25,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -23316,6 +23637,7 @@
    "price": 167.16,
    "currency": "USD",
    "changePct": 0.44,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2004-10-29",
    "yearsHistory": 22.1,
    "spark": [
@@ -23388,6 +23710,7 @@
    "price": 1175.32,
    "currency": "USD",
    "changePct": 2.14,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2006-03-15",
    "yearsHistory": 20.7,
    "spark": [
@@ -23460,6 +23783,7 @@
    "price": 20.13,
    "currency": "CNY",
    "changePct": -2,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2007-02-05",
    "yearsHistory": 19.8,
    "spark": [
@@ -23532,6 +23856,7 @@
    "price": 101.07,
    "currency": "USD",
    "changePct": 1.29,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-04-05",
    "yearsHistory": 26.6,
    "spark": [
@@ -23604,6 +23929,7 @@
    "price": 338.2,
    "currency": "USD",
    "changePct": 0.07,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1980-11-18",
    "yearsHistory": 46,
    "spark": [
@@ -23676,6 +24002,7 @@
    "price": 127.44,
    "currency": "USD",
    "changePct": -0.06,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1980-03-17",
    "yearsHistory": 46.7,
    "spark": [
@@ -23748,6 +24075,7 @@
    "price": 217.82,
    "currency": "USD",
    "changePct": 3,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2007-06-14",
    "yearsHistory": 19.5,
    "spark": [
@@ -23820,6 +24148,7 @@
    "price": 319.8,
    "currency": "EUR",
    "changePct": 0.82,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2001-02-05",
    "yearsHistory": 25.8,
    "spark": [
@@ -23892,6 +24221,7 @@
    "price": 305.04,
    "currency": "USD",
    "changePct": 1.01,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1994-04-04",
    "yearsHistory": 32.7,
    "spark": [
@@ -23964,6 +24294,7 @@
    "price": 600,
    "currency": "GBp",
    "changePct": 1.49,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1988-07-01",
    "yearsHistory": 38.4,
    "spark": [
@@ -24036,6 +24367,7 @@
    "price": 43.49,
    "currency": "EUR",
    "changePct": 2.68,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-03-13",
    "yearsHistory": 26.7,
    "spark": [
@@ -24108,6 +24440,7 @@
    "price": 1265.02,
    "currency": "USD",
    "changePct": 5.89,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2004-11-19",
    "yearsHistory": 22,
    "spark": [
@@ -24180,6 +24513,7 @@
    "price": 30.38,
    "currency": "EUR",
    "changePct": 1.9,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1996-11-18",
    "yearsHistory": 30,
    "spark": [
@@ -24252,6 +24586,7 @@
    "price": 45.6,
    "currency": "HKD",
    "changePct": -0.17,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2002-07-25",
    "yearsHistory": 24.3,
    "spark": [
@@ -24324,6 +24659,7 @@
    "price": 26.19,
    "currency": "CNY",
    "changePct": 5.95,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2003-01-06",
    "yearsHistory": 23.9,
    "spark": [
@@ -24396,6 +24732,7 @@
    "price": 53.41,
    "currency": "USD",
    "changePct": 0.91,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1987-08-20",
    "yearsHistory": 39.3,
    "spark": [
@@ -24468,6 +24805,7 @@
    "price": 4108.5,
    "currency": "INR",
    "changePct": -0.57,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2002-07-01",
    "yearsHistory": 24.4,
    "spark": [
@@ -24540,6 +24878,7 @@
    "price": 106,
    "currency": "USD",
    "changePct": -0.34,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-03-27",
    "yearsHistory": 26.7,
    "spark": [
@@ -24612,6 +24951,7 @@
    "price": 109.14,
    "currency": "USD",
    "changePct": 1.93,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2002-07-01",
    "yearsHistory": 24.4,
    "spark": [
@@ -24684,6 +25024,7 @@
    "price": 289.5,
    "currency": "EUR",
    "changePct": 0.8,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -24756,6 +25097,7 @@
    "price": 4678,
    "currency": "JPY",
    "changePct": 4.96,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -24828,6 +25170,7 @@
    "price": 16.215,
    "currency": "EUR",
    "changePct": 0.87,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-25",
    "yearsHistory": 26.8,
    "spark": [
@@ -24900,6 +25243,7 @@
    "price": 280.55,
    "currency": "USD",
    "changePct": -1.74,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2010-12-07",
    "yearsHistory": 16,
    "spark": [
@@ -24972,6 +25316,7 @@
    "price": 67.94,
    "currency": "USD",
    "changePct": -0.07,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1980-03-17",
    "yearsHistory": 46.7,
    "spark": [
@@ -25044,6 +25389,7 @@
    "price": 219.36,
    "currency": "USD",
    "changePct": -0.85,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1973-02-21",
    "yearsHistory": 53.8,
    "spark": [
@@ -25116,6 +25462,7 @@
    "price": 51.98,
    "currency": "CAD",
    "changePct": 4.29,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1995-01-12",
    "yearsHistory": 31.9,
    "spark": [
@@ -25177,78 +25524,6 @@
    "rank": 347
   },
   {
-   "name": "Saudi Arabian Mining Company (Maaden)",
-   "symbol": "1211.SR",
-   "exchangeCode": "SAU",
-   "exchange": "Saudi Exchange (Tadawul)",
-   "country": "Saudi Arabia",
-   "sector": "Basic Materials",
-   "industry": "Other Industrial Metals & Mining",
-   "marketCapUsd": 59350826218,
-   "price": 57.35,
-   "currency": "SAR",
-   "changePct": 2.96,
-   "listingSince": "2010-03-03",
-   "yearsHistory": 16.7,
-   "spark": [
-    59.65,
-    58.95,
-    58.3,
-    60.4,
-    62.3,
-    59.6,
-    64.45,
-    72.35,
-    77.65,
-    69.95,
-    73.6,
-    73,
-    70.8,
-    69,
-    71.7,
-    69.5,
-    69.55,
-    63.7,
-    65.7,
-    69.85,
-    70.3,
-    68,
-    67.25,
-    66.5,
-    62.7,
-    62.15,
-    63.15,
-    61.15,
-    62.05,
-    63.5,
-    60.45,
-    58.9,
-    58.8,
-    57.3,
-    58.2,
-    58.8,
-    61.6,
-    64.45,
-    69.5,
-    67.4,
-    66.8,
-    63.9,
-    62.9,
-    62.1,
-    62.95,
-    62,
-    60.3,
-    52.1,
-    54.9,
-    58.25,
-    58.55,
-    54.2,
-    55.7,
-    57.35
-   ],
-   "rank": 348
-  },
-  {
    "name": "Wheaton Precious Metals Corp.",
    "symbol": "WPM.TO",
    "exchangeCode": "TOR",
@@ -25260,6 +25535,7 @@
    "price": 185.71,
    "currency": "CAD",
    "changePct": 4.31,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2004-12-01",
    "yearsHistory": 22,
    "spark": [
@@ -25318,6 +25594,79 @@
     185.71,
     185.71
    ],
+   "rank": 348
+  },
+  {
+   "name": "Saudi Arabian Mining Company (Maaden)",
+   "symbol": "1211.SR",
+   "exchangeCode": "SAU",
+   "exchange": "Saudi Exchange (Tadawul)",
+   "country": "Saudi Arabia",
+   "sector": "Basic Materials",
+   "industry": "Other Industrial Metals & Mining",
+   "marketCapUsd": 59143849751,
+   "price": 57.2,
+   "currency": "SAR",
+   "changePct": 2.69,
+   "priceAsOf": "2026-11-29",
+   "listingSince": "2010-03-03",
+   "yearsHistory": 16.7,
+   "spark": [
+    59.65,
+    58.95,
+    58.3,
+    60.4,
+    62.3,
+    59.6,
+    64.45,
+    72.35,
+    77.65,
+    69.95,
+    73.6,
+    73,
+    70.8,
+    69,
+    71.7,
+    69.5,
+    69.55,
+    63.7,
+    65.7,
+    69.85,
+    70.3,
+    68,
+    67.25,
+    66.5,
+    62.7,
+    62.15,
+    63.15,
+    61.15,
+    62.05,
+    63.5,
+    60.45,
+    58.9,
+    58.8,
+    57.3,
+    58.2,
+    58.8,
+    61.6,
+    64.45,
+    69.5,
+    67.4,
+    66.8,
+    63.9,
+    62.9,
+    62.1,
+    62.95,
+    62,
+    60.3,
+    52.1,
+    54.9,
+    58.25,
+    58.55,
+    54.2,
+    55.7,
+    57.2
+   ],
    "rank": 349
   },
   {
@@ -25332,6 +25681,7 @@
    "price": 431.16,
    "currency": "USD",
    "changePct": 2.48,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1973-02-21",
    "yearsHistory": 53.8,
    "spark": [
@@ -25404,6 +25754,7 @@
    "price": 78.12,
    "currency": "AUD",
    "changePct": 0.62,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1988-01-28",
    "yearsHistory": 38.8,
    "spark": [
@@ -25476,6 +25827,7 @@
    "price": 50.6,
    "currency": "CNY",
    "changePct": 9.05,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2010-09-15",
    "yearsHistory": 16.2,
    "spark": [
@@ -25548,6 +25900,7 @@
    "price": 94.02,
    "currency": "CAD",
    "changePct": 0.22,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2002-07-08",
    "yearsHistory": 24.4,
    "spark": [
@@ -25620,6 +25973,7 @@
    "price": 363.4,
    "currency": "HKD",
    "changePct": 3.42,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-06-27",
    "yearsHistory": 26.4,
    "spark": [
@@ -25692,6 +26046,7 @@
    "price": 48.5,
    "currency": "USD",
    "changePct": 1.27,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1980-03-18",
    "yearsHistory": 46.7,
    "spark": [
@@ -25764,6 +26119,7 @@
    "price": 2743,
    "currency": "JPY",
    "changePct": 4.62,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -25836,6 +26192,7 @@
    "price": 140,
    "currency": "TWD",
    "changePct": 1.08,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2001-12-20",
    "yearsHistory": 24.9,
    "spark": [
@@ -25908,6 +26265,7 @@
    "price": 241,
    "currency": "TWD",
    "changePct": -1.23,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -25969,150 +26327,6 @@
    "rank": 358
   },
   {
-   "name": "Murata Manufacturing Co., Ltd.",
-   "symbol": "6981.T",
-   "exchangeCode": "JPX",
-   "exchange": "Tokyo Stock Exchange",
-   "country": "Japan",
-   "sector": "Technology",
-   "industry": "Electronic Components",
-   "marketCapUsd": 57900111652,
-   "price": 5087,
-   "currency": "JPY",
-   "changePct": 5.47,
-   "listingSince": "2001-01-04",
-   "yearsHistory": 25.9,
-   "spark": [
-    3213,
-    3379,
-    3400,
-    3201,
-    3207,
-    3246,
-    3194,
-    3414,
-    3332,
-    3136,
-    3217,
-    3259,
-    3675,
-    4108,
-    3783,
-    3650,
-    3748,
-    3745,
-    3789,
-    4146,
-    4600,
-    4936,
-    5138,
-    5850,
-    6151,
-    7130,
-    9625,
-    9695,
-    8556,
-    11750,
-    10770,
-    11080,
-    9860,
-    7632,
-    8311,
-    7416,
-    7263,
-    8235,
-    7091,
-    7397,
-    7191,
-    7352,
-    7763,
-    8022,
-    8467,
-    7970,
-    6900,
-    6275,
-    6358,
-    4882,
-    5177,
-    4700,
-    5087,
-    5087
-   ],
-   "rank": 359
-  },
-  {
-   "name": "PACCAR Inc",
-   "symbol": "PCAR",
-   "exchangeCode": "NMS",
-   "exchange": "Nasdaq Global Select",
-   "country": "United States",
-   "sector": "Industrials",
-   "industry": "Farm & Heavy Construction Machinery",
-   "marketCapUsd": 57899794432,
-   "price": 109.97,
-   "currency": "USD",
-   "changePct": 1.87,
-   "listingSince": "1980-03-17",
-   "yearsHistory": 46.7,
-   "spark": [
-    105.42,
-    110.33,
-    111.56,
-    111.57,
-    111.79,
-    111.56,
-    118.8,
-    121.36,
-    122,
-    122.91,
-    127.35,
-    127,
-    128.46,
-    126.09,
-    120.43,
-    115.34,
-    111.26,
-    112.75,
-    118.32,
-    127.19,
-    126.25,
-    127,
-    116.08,
-    114.31,
-    110.32,
-    109.35,
-    110.37,
-    116.68,
-    118.52,
-    118.95,
-    120.68,
-    119.5,
-    124.57,
-    126.2,
-    132.24,
-    132.68,
-    133.11,
-    130.79,
-    131.03,
-    125.34,
-    124.7,
-    122.73,
-    116.06,
-    111.31,
-    109.68,
-    108.04,
-    110.82,
-    106.96,
-    101.91,
-    101.98,
-    106.66,
-    102.2,
-    109.97,
-    109.97
-   ],
-   "rank": 360
-  },
-  {
    "name": "The Saudi National Bank",
    "symbol": "1180.SR",
    "exchangeCode": "SAU",
@@ -26120,10 +26334,11 @@
    "country": "Saudi Arabia",
    "sector": "Financial Services",
    "industry": "Banks - Regional",
-   "marketCapUsd": 57847832435,
+   "marketCapUsd": 57911115648,
    "price": 36.56,
    "currency": "SAR",
    "changePct": -0.11,
+   "priceAsOf": "2026-11-29",
    "listingSince": "2014-11-12",
    "yearsHistory": 12,
    "spark": [
@@ -26182,6 +26397,152 @@
     36.6,
     36.56
    ],
+   "rank": 359
+  },
+  {
+   "name": "Murata Manufacturing Co., Ltd.",
+   "symbol": "6981.T",
+   "exchangeCode": "JPX",
+   "exchange": "Tokyo Stock Exchange",
+   "country": "Japan",
+   "sector": "Technology",
+   "industry": "Electronic Components",
+   "marketCapUsd": 57900111652,
+   "price": 5087,
+   "currency": "JPY",
+   "changePct": 5.47,
+   "priceAsOf": "2026-11-27",
+   "listingSince": "2001-01-04",
+   "yearsHistory": 25.9,
+   "spark": [
+    3213,
+    3379,
+    3400,
+    3201,
+    3207,
+    3246,
+    3194,
+    3414,
+    3332,
+    3136,
+    3217,
+    3259,
+    3675,
+    4108,
+    3783,
+    3650,
+    3748,
+    3745,
+    3789,
+    4146,
+    4600,
+    4936,
+    5138,
+    5850,
+    6151,
+    7130,
+    9625,
+    9695,
+    8556,
+    11750,
+    10770,
+    11080,
+    9860,
+    7632,
+    8311,
+    7416,
+    7263,
+    8235,
+    7091,
+    7397,
+    7191,
+    7352,
+    7763,
+    8022,
+    8467,
+    7970,
+    6900,
+    6275,
+    6358,
+    4882,
+    5177,
+    4700,
+    5087,
+    5087
+   ],
+   "rank": 360
+  },
+  {
+   "name": "PACCAR Inc",
+   "symbol": "PCAR",
+   "exchangeCode": "NMS",
+   "exchange": "Nasdaq Global Select",
+   "country": "United States",
+   "sector": "Industrials",
+   "industry": "Farm & Heavy Construction Machinery",
+   "marketCapUsd": 57899794432,
+   "price": 109.97,
+   "currency": "USD",
+   "changePct": 1.87,
+   "priceAsOf": "2026-11-27",
+   "listingSince": "1980-03-17",
+   "yearsHistory": 46.7,
+   "spark": [
+    105.42,
+    110.33,
+    111.56,
+    111.57,
+    111.79,
+    111.56,
+    118.8,
+    121.36,
+    122,
+    122.91,
+    127.35,
+    127,
+    128.46,
+    126.09,
+    120.43,
+    115.34,
+    111.26,
+    112.75,
+    118.32,
+    127.19,
+    126.25,
+    127,
+    116.08,
+    114.31,
+    110.32,
+    109.35,
+    110.37,
+    116.68,
+    118.52,
+    118.95,
+    120.68,
+    119.5,
+    124.57,
+    126.2,
+    132.24,
+    132.68,
+    133.11,
+    130.79,
+    131.03,
+    125.34,
+    124.7,
+    122.73,
+    116.06,
+    111.31,
+    109.68,
+    108.04,
+    110.82,
+    106.96,
+    101.91,
+    101.98,
+    106.66,
+    102.2,
+    109.97,
+    109.97
+   ],
    "rank": 361
   },
   {
@@ -26196,6 +26557,7 @@
    "price": 71.74,
    "currency": "CAD",
    "changePct": -1.17,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1995-01-12",
    "yearsHistory": 31.9,
    "spark": [
@@ -26268,6 +26630,7 @@
    "price": 256.75,
    "currency": "USD",
    "changePct": 3.39,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1980-03-17",
    "yearsHistory": 46.7,
    "spark": [
@@ -26340,6 +26703,7 @@
    "price": 60.51,
    "currency": "USD",
    "changePct": 0.43,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1994-10-18",
    "yearsHistory": 32.1,
    "spark": [
@@ -26412,6 +26776,7 @@
    "price": 527.38,
    "currency": "CNY",
    "changePct": 10,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2010-03-16",
    "yearsHistory": 16.7,
    "spark": [
@@ -26484,6 +26849,7 @@
    "price": 56.58,
    "currency": "USD",
    "changePct": 0.53,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2012-10-26",
    "yearsHistory": 14.1,
    "spark": [
@@ -26556,6 +26922,7 @@
    "price": 52.86,
    "currency": "EUR",
    "changePct": 0.08,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1996-12-16",
    "yearsHistory": 30,
    "spark": [
@@ -26628,6 +26995,7 @@
    "price": 719.23,
    "currency": "USD",
    "changePct": 1.38,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1991-06-21",
    "yearsHistory": 35.4,
    "spark": [
@@ -26700,6 +27068,7 @@
    "price": 170.3,
    "currency": "CAD",
    "changePct": 0.59,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1995-01-12",
    "yearsHistory": 31.9,
    "spark": [
@@ -26772,6 +27141,7 @@
    "price": 42.76,
    "currency": "USD",
    "changePct": 4.75,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2015-10-19",
    "yearsHistory": 11.1,
    "spark": [
@@ -26844,6 +27214,7 @@
    "price": 671.6,
    "currency": "CHF",
    "changePct": 0.57,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1999-11-01",
    "yearsHistory": 27.1,
    "spark": [
@@ -26916,6 +27287,7 @@
    "price": 84.82,
    "currency": "USD",
    "changePct": 2.25,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2007-05-03",
    "yearsHistory": 19.6,
    "spark": [
@@ -26988,6 +27360,7 @@
    "price": 37.32,
    "currency": "USD",
    "changePct": 1.8,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1980-12-02",
    "yearsHistory": 46,
    "spark": [
@@ -27060,6 +27433,7 @@
    "price": 87.74,
    "currency": "USD",
    "changePct": 1.49,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1980-10-01",
    "yearsHistory": 46.2,
    "spark": [
@@ -27132,6 +27506,7 @@
    "price": 4.32,
    "currency": "SGD",
    "changePct": 1.65,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2004-11-05",
    "yearsHistory": 22.1,
    "spark": [
@@ -27204,6 +27579,7 @@
    "price": 1951,
    "currency": "GBp",
    "changePct": 3.5,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1988-07-01",
    "yearsHistory": 38.4,
    "spark": [
@@ -27276,6 +27652,7 @@
    "price": 85.48,
    "currency": "CAD",
    "changePct": -1.68,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1996-08-06",
    "yearsHistory": 30.3,
    "spark": [
@@ -27348,6 +27725,7 @@
    "price": 3399.21,
    "currency": "USD",
    "changePct": -0.15,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1991-04-02",
    "yearsHistory": 35.7,
    "spark": [
@@ -27420,6 +27798,7 @@
    "price": 154.25,
    "currency": "CHF",
    "changePct": -0.61,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1995-04-03",
    "yearsHistory": 31.7,
    "spark": [
@@ -27492,6 +27871,7 @@
    "price": 54.17,
    "currency": "USD",
    "changePct": 0.41,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1981-12-31",
    "yearsHistory": 44.9,
    "spark": [
@@ -27560,10 +27940,11 @@
    "country": "Saudi Arabia",
    "sector": "Communication Services",
    "industry": "Telecom Services",
-   "marketCapUsd": 54005050173,
-   "price": 40.64,
+   "marketCapUsd": 54031629297,
+   "price": 40.66,
    "currency": "SAR",
-   "changePct": 0.15,
+   "changePct": 0.2,
+   "priceAsOf": "2026-11-29",
    "listingSince": "2010-03-04",
    "yearsHistory": 16.7,
    "spark": [
@@ -27620,7 +28001,7 @@
     41.58,
     40.92,
     40.58,
-    40.64
+    40.66
    ],
    "rank": 381
   },
@@ -27636,6 +28017,7 @@
    "price": 18.88,
    "currency": "EUR",
    "changePct": 0.11,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -27708,6 +28090,7 @@
    "price": 200.4,
    "currency": "CAD",
    "changePct": -0.61,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1995-01-12",
    "yearsHistory": 31.9,
    "spark": [
@@ -27780,6 +28163,7 @@
    "price": 239.2,
    "currency": "EUR",
    "changePct": 2.31,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -27852,6 +28236,7 @@
    "price": 2117.2,
    "currency": "INR",
    "changePct": -0.64,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1996-01-01",
    "yearsHistory": 30.9,
    "spark": [
@@ -27924,6 +28309,7 @@
    "price": 500,
    "currency": "INR",
    "changePct": -1.95,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2001-07-02",
    "yearsHistory": 25.4,
    "spark": [
@@ -27996,6 +28382,7 @@
    "price": 230.35,
    "currency": "USD",
    "changePct": 1.26,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1984-07-19",
    "yearsHistory": 42.4,
    "spark": [
@@ -28068,6 +28455,7 @@
    "price": 10.55,
    "currency": "CNY",
    "changePct": -1.59,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1999-11-10",
    "yearsHistory": 27.1,
    "spark": [
@@ -28140,6 +28528,7 @@
    "price": 251.88,
    "currency": "USD",
    "changePct": 2.06,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1985-06-28",
    "yearsHistory": 41.4,
    "spark": [
@@ -28212,6 +28601,7 @@
    "price": 248.75,
    "currency": "MXN",
    "changePct": 1.78,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -28284,6 +28674,7 @@
    "price": 81.47,
    "currency": "USD",
    "changePct": 0.44,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1973-02-21",
    "yearsHistory": 53.8,
    "spark": [
@@ -28356,6 +28747,7 @@
    "price": 85.1,
    "currency": "EUR",
    "changePct": -0.38,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1995-03-27",
    "yearsHistory": 31.7,
    "spark": [
@@ -28428,6 +28820,7 @@
    "price": 79.05,
    "currency": "USD",
    "changePct": -0.05,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1998-06-29",
    "yearsHistory": 28.4,
    "spark": [
@@ -28500,6 +28893,7 @@
    "price": 15.62,
    "currency": "EUR",
    "changePct": 1.23,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2001-12-14",
    "yearsHistory": 25,
    "spark": [
@@ -28572,6 +28966,7 @@
    "price": 107.95,
    "currency": "USD",
    "changePct": 0.59,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1972-06-01",
    "yearsHistory": 54.5,
    "spark": [
@@ -28644,6 +29039,7 @@
    "price": 182.26,
    "currency": "USD",
    "changePct": 1.17,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2012-10-12",
    "yearsHistory": 14.1,
    "spark": [
@@ -28716,6 +29112,7 @@
    "price": 24325,
    "currency": "JPY",
    "changePct": 3.75,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2001-01-01",
    "yearsHistory": 25.9,
    "spark": [
@@ -28788,6 +29185,7 @@
    "price": 65.56,
    "currency": "USD",
    "changePct": 0.35,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1993-08-12",
    "yearsHistory": 33.3,
    "spark": [
@@ -28860,6 +29258,7 @@
    "price": 180.05,
    "currency": "USD",
    "changePct": 0.9,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1999-11-18",
    "yearsHistory": 27,
    "spark": [
@@ -28932,6 +29331,7 @@
    "price": 261.91,
    "currency": "USD",
    "changePct": 1.91,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2010-01-05",
    "yearsHistory": 16.9,
    "spark": [
@@ -29004,6 +29404,7 @@
    "price": 35.45,
    "currency": "USD",
    "changePct": -0.51,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2008-05-07",
    "yearsHistory": 18.6,
    "spark": [
@@ -29076,6 +29477,7 @@
    "price": 64.37,
    "currency": "EUR",
    "changePct": 2.08,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -29148,6 +29550,7 @@
    "price": 1151.3,
    "currency": "INR",
    "changePct": -2.68,
+   "priceAsOf": "2026-11-27",
    "listingSince": "1996-01-01",
    "yearsHistory": 30.9,
    "spark": [
@@ -29220,6 +29623,7 @@
    "price": 76.06,
    "currency": "CHF",
    "changePct": 0.45,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2001-05-23",
    "yearsHistory": 25.5,
    "spark": [
@@ -29292,6 +29696,7 @@
    "price": 370.02,
    "currency": "CAD",
    "changePct": 4.62,
+   "priceAsOf": "2026-11-27",
    "listingSince": "2007-12-03",
    "yearsHistory": 19,
    "spark": [

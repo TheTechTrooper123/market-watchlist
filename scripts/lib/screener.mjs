@@ -311,6 +311,11 @@ function buildCompany(listing, history, now, drops) {
       price: price ?? null,
       currency: meta.currency ?? listing.currency,
       changePct,
+      // Date of the quote itself: markets close at different times and not all
+      // trade on the same day, so the snapshot date alone is not enough.
+      priceAsOf: meta.regularMarketTime
+        ? new Date(meta.regularMarketTime * 1000).toISOString().slice(0, 10)
+        : "",
       listingSince: firstTradeDate ? firstTradeDate.toISOString().slice(0, 10) : "",
       yearsHistory: Number(years.toFixed(1)),
       spark: closes.slice(-60).map((value) => Number(value.toFixed(2))),
