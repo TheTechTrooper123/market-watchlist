@@ -103,6 +103,7 @@ export async function GET(
       `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(symbol)}?range=10y&interval=1wk`,
       {
         headers: { "User-Agent": USER_AGENT },
+        signal: AbortSignal.timeout(8000),
         next: { revalidate: 3600 },
       },
     );
@@ -114,7 +115,7 @@ export async function GET(
 
     return NextResponse.json(series, {
       headers: {
-        "Cache-Control": "public, s-maxage=3600, stale-while-revalidate=86400",
+        "Cache-Control": "public, max-age=0, s-maxage=3600, stale-while-revalidate=86400",
       },
     });
   } catch (error) {

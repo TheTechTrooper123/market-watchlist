@@ -34,7 +34,7 @@ Heimatbörse, reine Stammaktien und mindestens zehn Jahre Kurshistorie — das e
 | Ansicht | Inhalt |
 | --- | --- |
 | Startseite `/` | Kennzahlen (Unternehmen, Börsen, Länder), vollständige Tabelle mit Suche, Filter nach Land/Börse/Sektor, Sortierung nach Marktkapitalisierung, Kurs, Tagesänderung, Historie und Rang, Sparkline je Zeile |
-| Detailseite `/u/<symbol>` | Kennzahlen (Marktkapitalisierung, Kurs, erste Notierung, Kurshistorie, Börse, Land, Sektor, Branche, Rang, 10-Jahres-Entwicklung) und Kursverlauf der letzten zehn Jahre als serverseitig gerendertes SVG |
+| Detailseite `/u/<symbol>` | Kennzahlen (Marktkapitalisierung, Kurs, erste Notierung, Kurshistorie, Börse, Land, Sektor, Branche, Rang, 10-Jahres-Entwicklung) und Kursverlauf der letzten zehn Jahre als interaktives Chart (Monats-/Wochenkerzen oder Fläche) |
 
 Die Oberfläche ist deutsch, Preise erscheinen in der jeweiligen Landeswährung,
 Marktkapitalisierungen immer in USD. Beide Seiten werden statisch vorgerendert und

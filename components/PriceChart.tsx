@@ -33,6 +33,7 @@ export default function PriceChart({ symbol, series, currency }: Props) {
   const areaRef = useRef<ISeriesApi<"Area"> | null>(null);
   const candleRef = useRef<ISeriesApi<"Candlestick"> | null>(null);
   const styleRef = useRef<Style>("candles");
+  const requestRef = useRef(0);
   const [style, setStyle] = useState<Style>("candles");
   const [granularity, setGranularity] = useState<Granularity>("monthly");
   const [weekly, setWeekly] = useState<PriceSeries | null>(null);
@@ -134,16 +135,29 @@ export default function PriceChart({ symbol, series, currency }: Props) {
     candleRef.current?.applyOptions({ visible: style === "candles" });
   }, [style]);
 
+  function showMonthly() {
+    // Cancels a weekly request that is still in flight.
+    requestRef.current += 1;
+    setGranularity("monthly");
+    setError(false);
+    setLoading(false);
+  }
+
   async function showWeekly() {
     if (weekly) {
+      requestRef.current += 1;
       setGranularity("weekly");
       return;
     }
 
+    const request = requestRef.current + 1;
+    requestRef.current = request;
     setLoading(true);
     setError(false);
     try {
-      const response = await fetch(`/api/series/${encodeURIComponent(symbol)}`);
+      const response = await fetch(`/api/series/${encodeURIComponent(symbol)}`, {
+        signal: AbortSignal.timeout(8000),
+      });
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       const data = (await response.json()) as PriceSeries;
       if (
@@ -156,13 +170,15 @@ export default function PriceChart({ symbol, series, currency }: Props) {
       ) {
         throw new Error("ungültige Reihe");
       }
+      if (request !== requestRef.current) return;
       setWeekly(data);
       setGranularity("weekly");
     } catch {
+      if (request !== requestRef.current) return;
       setError(true);
       setGranularity("monthly");
     } finally {
-      setLoading(false);
+      if (request === requestRef.current) setLoading(false);
     }
   }
 
@@ -195,10 +211,7 @@ export default function PriceChart({ symbol, series, currency }: Props) {
               <button
                 type="button"
                 aria-pressed={granularity === "monthly"}
-                onClick={() => {
-                  setGranularity("monthly");
-                  setError(false);
-                }}
+                onClick={showMonthly}
               >
                 Monatlich
               </button>
