@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-28T04:06:53.276Z",
- "asOf": "2026-11-28",
+ "generatedAt": "2026-11-29T10:16:58.390Z",
+ "asOf": "2026-11-29",
  "venues": [
   {
    "code": "NMS",
@@ -179,17 +179,16 @@
   "venues": 34
  },
  "stats": {
-  "companies": 411,
-  "listingsScanned": 7468,
-  "companiesBeforeHistoryFilter": 465,
+  "companies": 405,
+  "listingsScanned": 7400,
+  "companiesBeforeHistoryFilter": 458,
   "dropped": {
-   "unter 50 Mrd. USD": 5365,
+   "unter 50 Mrd. USD": 5319,
    "keine Kursdaten / kein Marktwert": 336,
    "unplausible Kursdaten": 2,
    "keine Stammaktie (Fonds, Vorzüge, Anleihe, ADR)": 255,
    "nur Zweitnotierung / Hinterlegungsschein": 25,
-   "Sitz unbekannt, einzige Notierung": 1,
-   "unter 10 Jahren Historie": 54
+   "unter 10 Jahren Historie": 53
   }
  },
  "companies": [
@@ -204,7 +203,7 @@
    "marketCapUsd": 5210368901120,
    "price": 358.54,
    "currency": "USD",
-   "changePct": 29.18,
+   "changePct": 0.83,
    "listingSince": "1980-12-12",
    "yearsHistory": 46,
    "spark": [
@@ -276,7 +275,7 @@
    "marketCapUsd": 3660000002048,
    "price": 492.85,
    "currency": "USD",
-   "changePct": 1.51,
+   "changePct": 0.6,
    "listingSince": "1986-03-13",
    "yearsHistory": 40.7,
    "spark": [
@@ -348,9 +347,9 @@
    "marketCapUsd": 3633882071040,
    "price": 150.49,
    "currency": "USD",
-   "changePct": -16.52,
+   "changePct": 0.8,
    "listingSince": "1999-01-22",
-   "yearsHistory": 27.8,
+   "yearsHistory": 27.9,
    "spark": [
     177,
     182.41,
@@ -420,7 +419,7 @@
    "marketCapUsd": 3380358152192,
    "price": 274.96,
    "currency": "USD",
-   "changePct": -14.06,
+   "changePct": 0.68,
    "listingSince": "2004-08-19",
    "yearsHistory": 22.3,
    "spark": [
@@ -492,7 +491,7 @@
    "marketCapUsd": 2747834564608,
    "price": 254.12,
    "currency": "USD",
-   "changePct": 10.89,
+   "changePct": 3.96,
    "listingSince": "1997-05-15",
    "yearsHistory": 29.5,
    "spark": [
@@ -564,7 +563,7 @@
    "marketCapUsd": 1712936488167,
    "price": 2180,
    "currency": "TWD",
-   "changePct": 51.92,
+   "changePct": 1.63,
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -636,7 +635,7 @@
    "marketCapUsd": 1607773454336,
    "price": 628.96,
    "currency": "USD",
-   "changePct": -0.73,
+   "changePct": 3.13,
    "listingSince": "2012-05-18",
    "yearsHistory": 14.5,
    "spark": [
@@ -708,7 +707,7 @@
    "marketCapUsd": 1581103185920,
    "price": 400,
    "currency": "USD",
-   "changePct": -6.23,
+   "changePct": 5.22,
    "listingSince": "2010-06-29",
    "yearsHistory": 16.4,
    "spark": [
@@ -780,7 +779,7 @@
    "marketCapUsd": 1490995511296,
    "price": 312.34,
    "currency": "USD",
-   "changePct": -21.44,
+   "changePct": 3.82,
    "listingSince": "2009-08-06",
    "yearsHistory": 17.3,
    "spark": [
@@ -852,7 +851,7 @@
    "marketCapUsd": 1240255561728,
    "price": 1392.38,
    "currency": "USD",
-   "changePct": 26.08,
+   "changePct": 0.01,
    "listingSince": "1972-06-01",
    "yearsHistory": 54.5,
    "spark": [
@@ -924,7 +923,7 @@
    "marketCapUsd": 1236172668928,
    "price": 872790,
    "currency": "USD",
-   "changePct": 13.66,
+   "changePct": 0.3,
    "listingSince": "1980-03-17",
    "yearsHistory": 46.7,
    "spark": [
@@ -996,7 +995,7 @@
    "marketCapUsd": 1056219660288,
    "price": 133.13,
    "currency": "USD",
-   "changePct": 22.03,
+   "changePct": 0.9,
    "listingSince": "1972-08-25",
    "yearsHistory": 54.3,
    "spark": [
@@ -1068,7 +1067,7 @@
    "marketCapUsd": 857655672832,
    "price": 322.96,
    "currency": "USD",
-   "changePct": 4.98,
+   "changePct": 1.96,
    "listingSince": "1980-03-17",
    "yearsHistory": 46.7,
    "spark": [
@@ -1140,7 +1139,7 @@
    "marketCapUsd": 816400308791,
    "price": 179100,
    "currency": "KRW",
-   "changePct": 73.04,
+   "changePct": 4.55,
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -1212,7 +1211,7 @@
    "marketCapUsd": 801473101824,
    "price": 429.56,
    "currency": "USD",
-   "changePct": 28.69,
+   "changePct": 1.22,
    "listingSince": "2008-03-19",
    "yearsHistory": 18.7,
    "spark": [
@@ -1284,7 +1283,7 @@
    "marketCapUsd": 734245748736,
    "price": 646.95,
    "currency": "USD",
-   "changePct": 180.96,
+   "changePct": 7.6,
    "listingSince": "1984-06-01",
    "yearsHistory": 42.5,
    "spark": [
@@ -1356,7 +1355,7 @@
    "marketCapUsd": 702641537024,
    "price": 424.54,
    "currency": "USD",
-   "changePct": 98.16,
+   "changePct": 4.56,
    "listingSince": "1980-03-17",
    "yearsHistory": 46.7,
    "spark": [
@@ -1428,7 +1427,7 @@
    "marketCapUsd": 663238082560,
    "price": 275.51,
    "currency": "USD",
-   "changePct": 32.74,
+   "changePct": 0.57,
    "listingSince": "1962-01-02",
    "yearsHistory": 64.9,
    "spark": [
@@ -1500,7 +1499,7 @@
    "marketCapUsd": 653409845248,
    "price": 160.18,
    "currency": "USD",
-   "changePct": 39.57,
+   "changePct": 1.33,
    "listingSince": "1962-01-02",
    "yearsHistory": 64.9,
    "spark": [
@@ -1572,7 +1571,7 @@
    "marketCapUsd": 581039620096,
    "price": 666.96,
    "currency": "USD",
-   "changePct": 22.39,
+   "changePct": 1.06,
    "listingSince": "2006-05-25",
    "yearsHistory": 20.5,
    "spark": [
@@ -1644,7 +1643,7 @@
    "marketCapUsd": 547919648260,
    "price": 1110000,
    "currency": "KRW",
-   "changePct": 104.04,
+   "changePct": 6.42,
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -1716,7 +1715,7 @@
    "marketCapUsd": 515931832320,
    "price": 291.88,
    "currency": "USD",
-   "changePct": 28.21,
+   "changePct": -0.88,
    "listingSince": "2013-01-02",
    "yearsHistory": 13.9,
    "spark": [
@@ -1788,7 +1787,7 @@
    "marketCapUsd": 505086936367,
    "price": 1198,
    "currency": "EUR",
-   "changePct": 33.53,
+   "changePct": 2.55,
    "listingSince": "1998-07-20",
    "yearsHistory": 28.4,
    "spark": [
@@ -1844,7 +1843,7 @@
     1283.6,
     1338.8,
     1168,
-    1168.2,
+    1198,
     1198
    ],
    "rank": 23
@@ -1860,7 +1859,7 @@
    "marketCapUsd": 487943052853,
    "price": 12.41,
    "currency": "CNY",
-   "changePct": 27.81,
+   "changePct": -2.51,
    "listingSince": "2007-09-25",
    "yearsHistory": 19.2,
    "spark": [
@@ -1932,7 +1931,7 @@
    "marketCapUsd": 487467570718,
    "price": 9.1,
    "currency": "CNY",
-   "changePct": 11.52,
+   "changePct": -1.41,
    "listingSince": "2006-10-27",
    "yearsHistory": 20.1,
    "spark": [
@@ -2004,7 +2003,7 @@
    "marketCapUsd": 486471860224,
    "price": 1097.81,
    "currency": "USD",
-   "changePct": 20.87,
+   "changePct": 1.01,
    "listingSince": "1986-07-09",
    "yearsHistory": 40.4,
    "spark": [
@@ -2076,7 +2075,7 @@
    "marketCapUsd": 419005300736,
    "price": 97.4,
    "currency": "USD",
-   "changePct": 33.64,
+   "changePct": -0.2,
    "listingSince": "1962-01-02",
    "yearsHistory": 64.9,
    "spark": [
@@ -2148,7 +2147,7 @@
    "marketCapUsd": 414543839232,
    "price": 212.45,
    "currency": "USD",
-   "changePct": 42.1,
+   "changePct": 0.71,
    "listingSince": "1962-01-02",
    "yearsHistory": 64.9,
    "spark": [
@@ -2210,78 +2209,6 @@
    "rank": 28
   },
   {
-   "name": "Agricultural Bank of China Limited",
-   "symbol": "601288.SS",
-   "exchangeCode": "SHH",
-   "exchange": "Shanghai Stock Exchange",
-   "country": "China",
-   "sector": "Financial Services",
-   "industry": "Banks - Diversified",
-   "marketCapUsd": 413455277674,
-   "price": 7.86,
-   "currency": "CNY",
-   "changePct": -2.96,
-   "listingSince": "2010-07-15",
-   "yearsHistory": 16.4,
-   "spark": [
-    8.04,
-    7.82,
-    7.72,
-    7.55,
-    7.51,
-    7.68,
-    7.41,
-    7.21,
-    6.75,
-    6.72,
-    6.67,
-    6.51,
-    6.51,
-    6.4,
-    6.7,
-    6.62,
-    6.76,
-    6.48,
-    6.84,
-    6.59,
-    7.06,
-    7.04,
-    6.92,
-    6.9,
-    6.67,
-    6.46,
-    6.32,
-    6.36,
-    6.8,
-    6.37,
-    6.19,
-    5.9,
-    6.23,
-    6.39,
-    6.66,
-    6.9,
-    6.47,
-    6.47,
-    6.78,
-    6.79,
-    6.96,
-    6.97,
-    6.81,
-    6.87,
-    6.97,
-    6.98,
-    7.24,
-    7.19,
-    7.48,
-    7.28,
-    7.37,
-    7.77,
-    7.86,
-    7.86
-   ],
-   "rank": 29
-  },
-  {
    "name": "Tencent Holdings Limited",
    "symbol": "0700.HK",
    "exchangeCode": "HKG",
@@ -2292,7 +2219,7 @@
    "marketCapUsd": 404760716798,
    "price": 352,
    "currency": "HKD",
-   "changePct": -42.44,
+   "changePct": 3.23,
    "listingSince": "2004-06-16",
    "yearsHistory": 22.5,
    "spark": [
@@ -2351,7 +2278,7 @@
     352,
     352
    ],
-   "rank": 30
+   "rank": 29
   },
   {
    "name": "The Procter & Gamble Company",
@@ -2364,7 +2291,7 @@
    "marketCapUsd": 400651976704,
    "price": 172.86,
    "currency": "USD",
-   "changePct": 16.6,
+   "changePct": -0.21,
    "listingSince": "1962-01-02",
    "yearsHistory": 64.9,
    "spark": [
@@ -2423,7 +2350,7 @@
     172.86,
     172.86
    ],
-   "rank": 31
+   "rank": 30
   },
   {
    "name": "Roche Holding AG",
@@ -2436,7 +2363,7 @@
    "marketCapUsd": 393567643278,
    "price": 412.8,
    "currency": "CHF",
-   "changePct": 28.84,
+   "changePct": -0.05,
    "listingSince": "1995-04-03",
    "yearsHistory": 31.7,
    "spark": [
@@ -2492,10 +2419,10 @@
     400,
     412,
     402.6,
-    413,
+    412.8,
     412.8
    ],
-   "rank": 32
+   "rank": 31
   },
   {
    "name": "Cisco Systems, Inc.",
@@ -2508,7 +2435,7 @@
    "marketCapUsd": 382575181824,
    "price": 97.04,
    "currency": "USD",
-   "changePct": 27.57,
+   "changePct": 3.02,
    "listingSince": "1990-02-16",
    "yearsHistory": 36.8,
    "spark": [
@@ -2567,7 +2494,7 @@
     97.04,
     97.04
    ],
-   "rank": 33
+   "rank": 32
   },
   {
    "name": "The Home Depot, Inc.",
@@ -2580,7 +2507,7 @@
    "marketCapUsd": 361372188672,
    "price": 362.15,
    "currency": "USD",
-   "changePct": 1.88,
+   "changePct": 0.25,
    "listingSince": "1981-09-22",
    "yearsHistory": 45.2,
    "spark": [
@@ -2639,7 +2566,7 @@
     362.15,
     362.15
    ],
-   "rank": 34
+   "rank": 33
   },
   {
    "name": "Bank of China Limited",
@@ -2652,7 +2579,7 @@
    "marketCapUsd": 354981061539,
    "price": 7.33,
    "currency": "CNY",
-   "changePct": 18.8,
+   "changePct": -2.4,
    "listingSince": "2006-07-05",
    "yearsHistory": 20.4,
    "spark": [
@@ -2711,7 +2638,7 @@
     7.33,
     7.33
    ],
-   "rank": 35
+   "rank": 34
   },
   {
    "name": "Merck & Co., Inc.",
@@ -2724,7 +2651,7 @@
    "marketCapUsd": 348388524032,
    "price": 141.32,
    "currency": "USD",
-   "changePct": 35.07,
+   "changePct": 0.73,
    "listingSince": "1962-01-02",
    "yearsHistory": 64.9,
    "spark": [
@@ -2783,7 +2710,7 @@
     141.32,
     141.32
    ],
-   "rank": 36
+   "rank": 35
   },
   {
    "name": "PetroChina Company Limited",
@@ -2796,7 +2723,7 @@
    "marketCapUsd": 344125742934,
    "price": 12.51,
    "currency": "CNY",
-   "changePct": 27.01,
+   "changePct": -1.96,
    "listingSince": "2007-11-05",
    "yearsHistory": 19.1,
    "spark": [
@@ -2855,7 +2782,7 @@
     12.51,
     12.51
    ],
-   "rank": 37
+   "rank": 36
   },
   {
    "name": "Bank of America Corporation",
@@ -2868,7 +2795,7 @@
    "marketCapUsd": 338593251328,
    "price": 49.07,
    "currency": "USD",
-   "changePct": -7.4,
+   "changePct": 1.09,
    "listingSince": "1973-02-21",
    "yearsHistory": 53.8,
    "spark": [
@@ -2927,7 +2854,7 @@
     49.07,
     49.07
    ],
-   "rank": 38
+   "rank": 37
   },
   {
    "name": "GE Aerospace",
@@ -2940,7 +2867,7 @@
    "marketCapUsd": 334744027136,
    "price": 323.94,
    "currency": "USD",
-   "changePct": 9.21,
+   "changePct": 2.2,
    "listingSince": "1962-01-02",
    "yearsHistory": 64.9,
    "spark": [
@@ -2999,7 +2926,7 @@
     323.94,
     323.94
    ],
-   "rank": 39
+   "rank": 38
   },
   {
    "name": "Oracle Corporation",
@@ -3012,7 +2939,7 @@
    "marketCapUsd": 334000062464,
    "price": 107.13,
    "currency": "USD",
-   "changePct": -47.73,
+   "changePct": 3.13,
    "listingSince": "1986-03-12",
    "yearsHistory": 40.7,
    "spark": [
@@ -3071,7 +2998,7 @@
     107.13,
     107.13
    ],
-   "rank": 40
+   "rank": 39
   },
   {
    "name": "UnitedHealth Group Incorporated",
@@ -3084,7 +3011,7 @@
    "marketCapUsd": 314871316480,
    "price": 351.41,
    "currency": "USD",
-   "changePct": 6.58,
+   "changePct": 1.51,
    "listingSince": "1984-10-17",
    "yearsHistory": 42.1,
    "spark": [
@@ -3143,7 +3070,7 @@
     351.41,
     351.41
    ],
-   "rank": 41
+   "rank": 40
   },
   {
    "name": "Intel Corporation",
@@ -3156,7 +3083,7 @@
    "marketCapUsd": 305080991744,
    "price": 57.4,
    "currency": "USD",
-   "changePct": 55.94,
+   "changePct": 5.38,
    "listingSince": "1980-03-17",
    "yearsHistory": 46.7,
    "spark": [
@@ -3215,7 +3142,7 @@
     57.4,
     57.4
    ],
-   "rank": 42
+   "rank": 41
   },
   {
    "name": "Palo Alto Networks, Inc.",
@@ -3228,7 +3155,7 @@
    "marketCapUsd": 301109968896,
    "price": 366.76,
    "currency": "USD",
-   "changePct": 97.87,
+   "changePct": 2.98,
    "listingSince": "2012-07-20",
    "yearsHistory": 14.4,
    "spark": [
@@ -3287,7 +3214,7 @@
     366.76,
     366.76
    ],
-   "rank": 43
+   "rank": 42
   },
   {
    "name": "Philip Morris International Inc.",
@@ -3300,7 +3227,7 @@
    "marketCapUsd": 292715528192,
    "price": 187.8,
    "currency": "USD",
-   "changePct": 20.01,
+   "changePct": 1.89,
    "listingSince": "2008-03-17",
    "yearsHistory": 18.7,
    "spark": [
@@ -3359,6 +3286,78 @@
     187.8,
     187.8
    ],
+   "rank": 43
+  },
+  {
+   "name": "Agricultural Bank of China Limited",
+   "symbol": "1288.HK",
+   "exchangeCode": "HKG",
+   "exchange": "Hong Kong Stock Exchange",
+   "country": "China",
+   "sector": "Financial Services",
+   "industry": "Banks - Diversified",
+   "marketCapUsd": 290279946453,
+   "price": 6.495,
+   "currency": "HKD",
+   "changePct": -2.84,
+   "listingSince": "2010-07-16",
+   "yearsHistory": 16.4,
+   "spark": [
+    5.83,
+    5.67,
+    5.55,
+    5.49,
+    5.57,
+    5.83,
+    5.53,
+    5.56,
+    5.32,
+    5.47,
+    5.5,
+    5.41,
+    5.41,
+    5.31,
+    5.25,
+    5.13,
+    5.37,
+    5.38,
+    5.68,
+    5.79,
+    6.05,
+    6.19,
+    6.08,
+    5.94,
+    6.1,
+    5.92,
+    5.77,
+    5.83,
+    6.06,
+    5.67,
+    5.33,
+    5.3,
+    5.49,
+    5.68,
+    5.88,
+    6.31,
+    5.86,
+    5.84,
+    6.28,
+    6.22,
+    6.54,
+    6.36,
+    6.3,
+    6.51,
+    6.46,
+    6.49,
+    6.74,
+    6.58,
+    6.94,
+    6.87,
+    6.87,
+    6.7,
+    6.49,
+    6.49
+   ],
    "rank": 44
   },
   {
@@ -3369,10 +3368,10 @@
    "country": "United Kingdom",
    "sector": "Financial Services",
    "industry": "Banks - Diversified",
-   "marketCapUsd": 283908997253,
+   "marketCapUsd": 283896506717,
    "price": 1268.8,
    "currency": "GBp",
-   "changePct": 19.14,
+   "changePct": 1.88,
    "listingSince": "1988-07-05",
    "yearsHistory": 38.4,
    "spark": [
@@ -3428,7 +3427,7 @@
     1304.6,
     1354.4,
     1234,
-    1245.4,
+    1268.8,
     1268.8
    ],
    "rank": 45
@@ -3444,7 +3443,7 @@
    "marketCapUsd": 283685326525,
    "price": 13964,
    "currency": "GBp",
-   "changePct": -0.34,
+   "changePct": -0.33,
    "listingSince": "1993-05-21",
    "yearsHistory": 33.5,
    "spark": [
@@ -3500,154 +3499,10 @@
     13930,
     13982,
     13412,
-    14010,
+    13964,
     13964
    ],
    "rank": 46
-  },
-  {
-   "name": "Kweichow Moutai Co., Ltd.",
-   "symbol": "600519.SS",
-   "exchangeCode": "SHH",
-   "exchange": "Shanghai Stock Exchange",
-   "country": "China",
-   "sector": "Consumer Defensive",
-   "industry": "Beverages - Wineries & Distilleries",
-   "marketCapUsd": 276637696760,
-   "price": 1472.36,
-   "currency": "CNY",
-   "changePct": 1.73,
-   "listingSince": "2001-08-27",
-   "yearsHistory": 25.3,
-   "spark": [
-    1450.5,
-    1430.01,
-    1420.65,
-    1410,
-    1414.13,
-    1377.18,
-    1419.1,
-    1382,
-    1337,
-    1401,
-    1515.01,
-    1485.3,
-    1485.3,
-    1455.02,
-    1402,
-    1413.64,
-    1445,
-    1416.02,
-    1460,
-    1453.96,
-    1407.24,
-    1458.49,
-    1384.79,
-    1372.99,
-    1332.95,
-    1290.2,
-    1326,
-    1272.86,
-    1291.91,
-    1215,
-    1168.63,
-    1194.45,
-    1204.98,
-    1253,
-    1297.41,
-    1350.6,
-    1309.22,
-    1341.99,
-    1272.83,
-    1297.4,
-    1330,
-    1275.16,
-    1257.12,
-    1237,
-    1258.62,
-    1263,
-    1329,
-    1335,
-    1392.05,
-    1453,
-    1435.26,
-    1485.75,
-    1472.36,
-    1472.36
-   ],
-   "rank": 47
-  },
-  {
-   "name": "Shell plc",
-   "symbol": "SHEL.L",
-   "exchangeCode": "LSE",
-   "exchange": "London Stock Exchange",
-   "country": "United Kingdom",
-   "sector": "Energy",
-   "industry": "Oil & Gas Integrated",
-   "marketCapUsd": 268880114247,
-   "price": 3643,
-   "currency": "GBp",
-   "changePct": 32.33,
-   "listingSince": "1996-08-29",
-   "yearsHistory": 30.2,
-   "spark": [
-    2783.5,
-    2760,
-    2686.5,
-    2703,
-    2698,
-    2759.5,
-    2640,
-    2752.5,
-    2687.5,
-    2794,
-    2774.5,
-    2872.5,
-    2940.5,
-    3073.5,
-    3133,
-    3367.5,
-    3434,
-    3482,
-    3543.5,
-    3420.5,
-    3196,
-    3307.5,
-    3290,
-    3103,
-    3194.5,
-    3205,
-    3118,
-    3227.5,
-    3220.5,
-    2993.5,
-    2898,
-    2891.5,
-    3038.5,
-    3236,
-    3305.5,
-    3383.5,
-    3277.5,
-    3320,
-    3409.5,
-    3344.5,
-    3437,
-    3551,
-    3539,
-    3611,
-    3596.5,
-    3793.5,
-    3938,
-    4033,
-    4036.5,
-    3722.5,
-    3719.5,
-    3574.5,
-    3623.5,
-    3643
-   ],
-   "rank": 48
   },
   {
    "name": "Nestlé S.A.",
@@ -3660,7 +3515,7 @@
    "marketCapUsd": 268825368094,
    "price": 87.34,
    "currency": "CHF",
-   "changePct": 9.28,
+   "changePct": -0.35,
    "listingSince": "1990-01-03",
    "yearsHistory": 36.9,
    "spark": [
@@ -3716,10 +3571,82 @@
     85.85,
     87.72,
     85.55,
-    87.65,
+    87.34,
     87.34
    ],
-   "rank": 49
+   "rank": 47
+  },
+  {
+   "name": "Shell plc",
+   "symbol": "SHEL.L",
+   "exchangeCode": "LSE",
+   "exchange": "London Stock Exchange",
+   "country": "United Kingdom",
+   "sector": "Energy",
+   "industry": "Oil & Gas Integrated",
+   "marketCapUsd": 268791521581,
+   "price": 3643,
+   "currency": "GBp",
+   "changePct": 0.54,
+   "listingSince": "1996-08-29",
+   "yearsHistory": 30.3,
+   "spark": [
+    2783.5,
+    2760,
+    2686.5,
+    2703,
+    2698,
+    2759.5,
+    2640,
+    2752.5,
+    2687.5,
+    2794,
+    2774.5,
+    2872.5,
+    2940.5,
+    3073.5,
+    3133,
+    3367.5,
+    3434,
+    3482,
+    3543.5,
+    3420.5,
+    3196,
+    3307.5,
+    3290,
+    3103,
+    3194.5,
+    3205,
+    3118,
+    3227.5,
+    3220.5,
+    2993.5,
+    2898,
+    2891.5,
+    3038.5,
+    3236,
+    3305.5,
+    3383.5,
+    3277.5,
+    3320,
+    3409.5,
+    3344.5,
+    3437,
+    3551,
+    3539,
+    3611,
+    3596.5,
+    3793.5,
+    3938,
+    4033,
+    4036.5,
+    3722.5,
+    3719.5,
+    3574.5,
+    3643,
+    3643
+   ],
+   "rank": 48
   },
   {
    "name": "RTX Corporation",
@@ -3732,7 +3659,7 @@
    "marketCapUsd": 267836948480,
    "price": 198.48,
    "currency": "USD",
-   "changePct": 14.6,
+   "changePct": 1.17,
    "listingSince": "1962-04-02",
    "yearsHistory": 64.7,
    "spark": [
@@ -3791,7 +3718,7 @@
     198.48,
     198.48
    ],
-   "rank": 50
+   "rank": 49
   },
   {
    "name": "Morgan Stanley",
@@ -3804,7 +3731,7 @@
    "marketCapUsd": 267092934656,
    "price": 170.88,
    "currency": "USD",
-   "changePct": 1.75,
+   "changePct": 1.99,
    "listingSince": "1993-02-23",
    "yearsHistory": 33.8,
    "spark": [
@@ -3863,7 +3790,7 @@
     170.88,
     170.88
    ],
-   "rank": 51
+   "rank": 50
   },
   {
    "name": "Royal Bank of Canada",
@@ -3876,7 +3803,7 @@
    "marketCapUsd": 260375403040,
    "price": 267.95,
    "currency": "CAD",
-   "changePct": 24.39,
+   "changePct": -0.26,
    "listingSince": "1995-01-12",
    "yearsHistory": 31.9,
    "spark": [
@@ -3935,7 +3862,7 @@
     267.95,
     267.95
    ],
-   "rank": 52
+   "rank": 51
   },
   {
    "name": "L'Oréal S.A.",
@@ -3948,7 +3875,7 @@
    "marketCapUsd": 258909919417,
    "price": 443.8,
    "currency": "EUR",
-   "changePct": 19.11,
+   "changePct": -0.3,
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -4004,10 +3931,10 @@
     449.8,
     451.2,
     435,
-    445.15,
+    443.8,
     443.8
    ],
-   "rank": 53
+   "rank": 52
   },
   {
    "name": "Texas Instruments Incorporated",
@@ -4020,7 +3947,7 @@
    "marketCapUsd": 257546158080,
    "price": 281.85,
    "currency": "USD",
-   "changePct": 70.46,
+   "changePct": 4.32,
    "listingSince": "1972-06-01",
    "yearsHistory": 54.5,
    "spark": [
@@ -4079,7 +4006,7 @@
     281.85,
     281.85
    ],
-   "rank": 54
+   "rank": 53
   },
   {
    "name": "Caterpillar Inc.",
@@ -4092,7 +4019,7 @@
    "marketCapUsd": 257048952832,
    "price": 561.74,
    "currency": "USD",
-   "changePct": -2.09,
+   "changePct": 3.32,
    "listingSince": "1962-01-02",
    "yearsHistory": 64.9,
    "spark": [
@@ -4151,7 +4078,7 @@
     561.74,
     561.74
    ],
-   "rank": 55
+   "rank": 54
   },
   {
    "name": "Amgen Inc.",
@@ -4164,9 +4091,9 @@
    "marketCapUsd": 256435306496,
    "price": 474.08,
    "currency": "USD",
-   "changePct": 37.59,
+   "changePct": 1.03,
    "listingSince": "1983-06-17",
-   "yearsHistory": 43.4,
+   "yearsHistory": 43.5,
    "spark": [
     345.46,
     329.89,
@@ -4223,7 +4150,7 @@
     474.08,
     474.08
    ],
-   "rank": 56
+   "rank": 55
   },
   {
    "name": "Applied Materials, Inc.",
@@ -4236,7 +4163,7 @@
    "marketCapUsd": 255570132992,
    "price": 322.04,
    "currency": "USD",
-   "changePct": 28.83,
+   "changePct": 3.49,
    "listingSince": "1980-03-17",
    "yearsHistory": 46.7,
    "spark": [
@@ -4295,7 +4222,7 @@
     322.04,
     322.04
    ],
-   "rank": 57
+   "rank": 56
   },
   {
    "name": "Thermo Fisher Scientific Inc.",
@@ -4308,7 +4235,7 @@
    "marketCapUsd": 253077159936,
    "price": 683.04,
    "currency": "USD",
-   "changePct": 15.14,
+   "changePct": -0.36,
    "listingSince": "1980-03-17",
    "yearsHistory": 46.7,
    "spark": [
@@ -4367,7 +4294,7 @@
     683.04,
     683.04
    ],
-   "rank": 58
+   "rank": 57
   },
   {
    "name": "Toyota Motor Corporation",
@@ -4380,7 +4307,7 @@
    "marketCapUsd": 250203155831,
    "price": 3384,
    "currency": "JPY",
-   "changePct": 7.84,
+   "changePct": 0.21,
    "listingSince": "1999-05-06",
    "yearsHistory": 27.6,
    "spark": [
@@ -4439,7 +4366,7 @@
     3384,
     3384
    ],
-   "rank": 59
+   "rank": 58
   },
   {
    "name": "Netflix, Inc.",
@@ -4452,7 +4379,7 @@
    "marketCapUsd": 250198441984,
    "price": 60.93,
    "currency": "USD",
-   "changePct": -42.59,
+   "changePct": 2.56,
    "listingSince": "2002-05-23",
    "yearsHistory": 24.5,
    "spark": [
@@ -4511,7 +4438,7 @@
     60.93,
     60.93
    ],
-   "rank": 60
+   "rank": 59
   },
   {
    "name": "SAP SE",
@@ -4524,7 +4451,7 @@
    "marketCapUsd": 247011952560,
    "price": 195.64,
    "currency": "EUR",
-   "changePct": -5.49,
+   "changePct": 0.77,
    "listingSince": "1998-04-09",
    "yearsHistory": 28.6,
    "spark": [
@@ -4580,10 +4507,10 @@
     210.75,
     213.45,
     183.68,
-    194.14,
+    195.64,
     195.64
    ],
-   "rank": 61
+   "rank": 60
   },
   {
    "name": "Wells Fargo & Company",
@@ -4596,7 +4523,7 @@
    "marketCapUsd": 246992240640,
    "price": 82.28,
    "currency": "USD",
-   "changePct": -3.83,
+   "changePct": 1.66,
    "listingSince": "1972-06-01",
    "yearsHistory": 54.5,
    "spark": [
@@ -4655,7 +4582,7 @@
     82.28,
     82.28
    ],
-   "rank": 62
+   "rank": 61
   },
   {
    "name": "Lam Research Corporation",
@@ -4668,7 +4595,7 @@
    "marketCapUsd": 240702750720,
    "price": 192.69,
    "currency": "USD",
-   "changePct": 24.2,
+   "changePct": 4.15,
    "listingSince": "1984-05-04",
    "yearsHistory": 42.6,
    "spark": [
@@ -4727,7 +4654,7 @@
     192.69,
     192.69
    ],
-   "rank": 63
+   "rank": 62
   },
   {
    "name": "International Business Machines Corporation",
@@ -4740,7 +4667,7 @@
    "marketCapUsd": 234465574912,
    "price": 248.08,
    "currency": "USD",
-   "changePct": -18.18,
+   "changePct": 1.89,
    "listingSince": "1962-01-02",
    "yearsHistory": 64.9,
    "spark": [
@@ -4799,7 +4726,7 @@
     248.08,
     248.08
    ],
-   "rank": 64
+   "rank": 63
   },
   {
    "name": "The Goldman Sachs Group, Inc.",
@@ -4812,7 +4739,7 @@
    "marketCapUsd": 234459824128,
    "price": 812.87,
    "currency": "USD",
-   "changePct": -0.38,
+   "changePct": 1.48,
    "listingSince": "1999-05-04",
    "yearsHistory": 27.6,
    "spark": [
@@ -4871,7 +4798,7 @@
     812.87,
     812.87
    ],
-   "rank": 65
+   "rank": 64
   },
   {
    "name": "Mitsubishi UFJ Financial Group, Inc.",
@@ -4884,7 +4811,7 @@
    "marketCapUsd": 226404831383,
    "price": 3192,
    "currency": "JPY",
-   "changePct": 32.17,
+   "changePct": 2.37,
    "listingSince": "2005-09-29",
    "yearsHistory": 21.2,
    "spark": [
@@ -4943,7 +4870,7 @@
     3192,
     3192
    ],
-   "rank": 66
+   "rank": 65
   },
   {
    "name": "Arista Networks, Inc.",
@@ -4956,7 +4883,7 @@
    "marketCapUsd": 220754296832,
    "price": 174.73,
    "currency": "USD",
-   "changePct": 36.88,
+   "changePct": 6.55,
    "listingSince": "2014-06-06",
    "yearsHistory": 12.5,
    "spark": [
@@ -5015,7 +4942,7 @@
     174.73,
     174.73
    ],
-   "rank": 67
+   "rank": 66
   },
   {
    "name": "Gilead Sciences, Inc.",
@@ -5028,9 +4955,9 @@
    "marketCapUsd": 219539931136,
    "price": 177,
    "currency": "USD",
-   "changePct": 38.81,
+   "changePct": 0.15,
    "listingSince": "1992-01-22",
-   "yearsHistory": 34.8,
+   "yearsHistory": 34.9,
    "spark": [
     125.84,
     121.22,
@@ -5087,7 +5014,7 @@
     177,
     177
    ],
-   "rank": 68
+   "rank": 67
   },
   {
    "name": "The Walt Disney Company",
@@ -5100,7 +5027,7 @@
    "marketCapUsd": 217329696768,
    "price": 127.24,
    "currency": "USD",
-   "changePct": 23.02,
+   "changePct": 1.31,
    "listingSince": "1962-01-02",
    "yearsHistory": 64.9,
    "spark": [
@@ -5159,7 +5086,7 @@
     127.24,
     127.24
    ],
-   "rank": 69
+   "rank": 68
   },
   {
    "name": "LVMH Moët Hennessy - Louis Vuitton, Société Européenne",
@@ -5172,7 +5099,7 @@
    "marketCapUsd": 215190019727,
    "price": 400.95,
    "currency": "EUR",
-   "changePct": -36.09,
+   "changePct": -0.03,
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -5228,10 +5155,10 @@
     408.75,
     403.45,
     381.95,
-    401.05,
+    400.95,
     400.95
    ],
-   "rank": 70
+   "rank": 69
   },
   {
    "name": "American Express Company",
@@ -5244,7 +5171,7 @@
    "marketCapUsd": 212162641920,
    "price": 316.4,
    "currency": "USD",
-   "changePct": -13.07,
+   "changePct": 1.28,
    "listingSince": "1972-06-01",
    "yearsHistory": 54.5,
    "spark": [
@@ -5303,7 +5230,7 @@
     316.4,
     316.4
    ],
-   "rank": 71
+   "rank": 70
   },
   {
    "name": "Siemens Aktiengesellschaft",
@@ -5316,7 +5243,7 @@
    "marketCapUsd": 211167180739,
    "price": 252.6,
    "currency": "EUR",
-   "changePct": 11.01,
+   "changePct": 0.92,
    "listingSince": "1996-11-08",
    "yearsHistory": 30.1,
    "spark": [
@@ -5372,82 +5299,10 @@
     263.65,
     279.4,
     254.65,
-    250.3,
+    252.6,
     252.6
    ],
-   "rank": 72
-  },
-  {
-   "name": "Reliance Industries Limited",
-   "symbol": "RELIANCE.NS",
-   "exchangeCode": "NSI",
-   "exchange": "National Stock Exchange of India",
-   "country": "India",
-   "sector": "Energy",
-   "industry": "Oil & Gas Refining & Marketing",
-   "marketCapUsd": 202067949493,
-   "price": 1382.6,
-   "currency": "INR",
-   "changePct": -11.56,
-   "listingSince": "1996-01-01",
-   "yearsHistory": 30.9,
-   "spark": [
-    1567.5,
-    1540.6,
-    1556.5,
-    1565.1,
-    1559.2,
-    1592.3,
-    1475.3,
-    1457.9,
-    1386.1,
-    1347,
-    1450.8,
-    1419.6,
-    1419.4,
-    1393.9,
-    1404.8,
-    1380.7,
-    1414.4,
-    1348.1,
-    1350.5,
-    1350.2,
-    1365,
-    1327.8,
-    1430.8,
-    1435.2,
-    1336.4,
-    1354.5,
-    1321.2,
-    1291,
-    1293,
-    1309.5,
-    1318.1,
-    1304,
-    1307.8,
-    1327.2,
-    1278,
-    1307.8,
-    1334.8,
-    1310,
-    1316,
-    1287,
-    1322,
-    1257.5,
-    1226.4,
-    1226,
-    1167.7,
-    1170.3,
-    1211.2,
-    1190,
-    1164.9,
-    1324,
-    1339.7,
-    1377.5,
-    1382.6,
-    1382.6
-   ],
-   "rank": 73
+   "rank": 71
   },
   {
    "name": "Dell Technologies Inc.",
@@ -5460,7 +5315,7 @@
    "marketCapUsd": 201527197696,
    "price": 316.96,
    "currency": "USD",
-   "changePct": 137.85,
+   "changePct": 6.7,
    "listingSince": "2016-08-17",
    "yearsHistory": 10.3,
    "spark": [
@@ -5519,7 +5374,7 @@
     316.96,
     316.96
    ],
-   "rank": 74
+   "rank": 72
   },
   {
    "name": "Industria de Diseño Textil, S.A.",
@@ -5532,7 +5387,7 @@
    "marketCapUsd": 199816296900,
    "price": 58.64,
    "currency": "EUR",
-   "changePct": 22.04,
+   "changePct": 0.03,
    "listingSince": "2001-05-24",
    "yearsHistory": 25.5,
    "spark": [
@@ -5588,10 +5443,10 @@
     59.04,
     59.64,
     57.78,
-    58.62,
+    58.64,
     58.64
    ],
-   "rank": 75
+   "rank": 73
   },
   {
    "name": "McDonald's Corporation",
@@ -5604,7 +5459,7 @@
    "marketCapUsd": 199468892160,
    "price": 282.62,
    "currency": "USD",
-   "changePct": -9.53,
+   "changePct": -0.31,
    "listingSince": "1966-07-05",
    "yearsHistory": 60.4,
    "spark": [
@@ -5663,7 +5518,7 @@
     282.62,
     282.62
    ],
-   "rank": 76
+   "rank": 74
   },
   {
    "name": "PepsiCo, Inc.",
@@ -5676,7 +5531,7 @@
    "marketCapUsd": 197052366848,
    "price": 144.6,
    "currency": "USD",
-   "changePct": -2.28,
+   "changePct": 0.47,
    "listingSince": "1972-06-01",
    "yearsHistory": 54.5,
    "spark": [
@@ -5735,7 +5590,7 @@
     144.6,
     144.6
    ],
-   "rank": 77
+   "rank": 75
   },
   {
    "name": "Verizon Communications Inc.",
@@ -5748,7 +5603,7 @@
    "marketCapUsd": 197034213376,
    "price": 47.54,
    "currency": "USD",
-   "changePct": 16.29,
+   "changePct": 0.55,
    "listingSince": "1983-11-21",
    "yearsHistory": 43,
    "spark": [
@@ -5807,7 +5662,7 @@
     47.54,
     47.54
    ],
-   "rank": 78
+   "rank": 76
   },
   {
    "name": "QUALCOMM Incorporated",
@@ -5820,7 +5675,7 @@
    "marketCapUsd": 191818907648,
    "price": 179.27,
    "currency": "USD",
-   "changePct": 8.56,
+   "changePct": 6.29,
    "listingSince": "1991-12-13",
    "yearsHistory": 35,
    "spark": [
@@ -5879,7 +5734,7 @@
     179.27,
     179.27
    ],
-   "rank": 79
+   "rank": 77
   },
   {
    "name": "Citigroup Inc.",
@@ -5892,7 +5747,7 @@
    "marketCapUsd": 191325077504,
    "price": 115.59,
    "currency": "USD",
-   "changePct": 12.77,
+   "changePct": 1.99,
    "listingSince": "1977-01-03",
    "yearsHistory": 49.9,
    "spark": [
@@ -5951,7 +5806,7 @@
     115.59,
     115.59
    ],
-   "rank": 80
+   "rank": 78
   },
   {
    "name": "The Toronto-Dominion Bank",
@@ -5964,7 +5819,7 @@
    "marketCapUsd": 190535215086,
    "price": 166.23,
    "currency": "CAD",
-   "changePct": 42,
+   "changePct": 0.41,
    "listingSince": "1995-01-12",
    "yearsHistory": 31.9,
    "spark": [
@@ -6023,7 +5878,7 @@
     166.23,
     166.23
    ],
-   "rank": 81
+   "rank": 79
   },
   {
    "name": "Allianz SE",
@@ -6036,9 +5891,9 @@
    "marketCapUsd": 189582645300,
    "price": 463.4,
    "currency": "EUR",
-   "changePct": 24.64,
+   "changePct": 0.87,
    "listingSince": "1996-12-16",
-   "yearsHistory": 29.9,
+   "yearsHistory": 30,
    "spark": [
     372.3,
     366.7,
@@ -6092,10 +5947,10 @@
     451.1,
     477.2,
     451.8,
-    459.4,
+    463.4,
     463.4
    ],
-   "rank": 82
+   "rank": 80
   },
   {
    "name": "Commonwealth Bank of Australia",
@@ -6108,7 +5963,7 @@
    "marketCapUsd": 188272410388,
    "price": 169.29,
    "currency": "AUD",
-   "changePct": 9.76,
+   "changePct": -0.41,
    "listingSince": "1991-09-30",
    "yearsHistory": 35.2,
    "spark": [
@@ -6167,7 +6022,7 @@
     169.29,
     169.29
    ],
-   "rank": 83
+   "rank": 81
   },
   {
    "name": "TotalEnergies SE",
@@ -6180,7 +6035,7 @@
    "marketCapUsd": 188250899166,
    "price": 78.56,
    "currency": "EUR",
-   "changePct": 39.17,
+   "changePct": 0.26,
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -6236,10 +6091,10 @@
     79.73,
     82.17,
     78.19,
-    78.36,
+    78.56,
     78.56
    ],
-   "rank": 84
+   "rank": 82
   },
   {
    "name": "Abbott Laboratories",
@@ -6252,7 +6107,7 @@
    "marketCapUsd": 187170930688,
    "price": 108.07,
    "currency": "USD",
-   "changePct": -15.93,
+   "changePct": 0.07,
    "listingSince": "1980-03-17",
    "yearsHistory": 46.7,
    "spark": [
@@ -6311,7 +6166,7 @@
     108.07,
     108.07
    ],
-   "rank": 85
+   "rank": 83
   },
   {
    "name": "BHP Group Limited",
@@ -6324,7 +6179,7 @@
    "marketCapUsd": 186139824213,
    "price": 55.06,
    "currency": "AUD",
-   "changePct": 31.91,
+   "changePct": 1.98,
    "listingSince": "1988-01-28",
    "yearsHistory": 38.8,
    "spark": [
@@ -6383,7 +6238,7 @@
     55.06,
     55.06
    ],
-   "rank": 86
+   "rank": 84
   },
   {
    "name": "Amphenol Corporation",
@@ -6396,7 +6251,7 @@
    "marketCapUsd": 185540296704,
    "price": 75.14,
    "currency": "USD",
-   "changePct": 8.33,
+   "changePct": 2.82,
    "listingSince": "1991-11-08",
    "yearsHistory": 35.1,
    "spark": [
@@ -6455,7 +6310,7 @@
     75.14,
     75.14
    ],
-   "rank": 87
+   "rank": 85
   },
   {
    "name": "KLA Corporation",
@@ -6468,7 +6323,7 @@
    "marketCapUsd": 183535288320,
    "price": 140.86,
    "currency": "USD",
-   "changePct": 21.53,
+   "changePct": 4.96,
    "listingSince": "1980-10-08",
    "yearsHistory": 46.1,
    "spark": [
@@ -6527,7 +6382,7 @@
     140.86,
     140.86
    ],
-   "rank": 88
+   "rank": 86
   },
   {
    "name": "Shopify Inc.",
@@ -6540,7 +6395,7 @@
    "marketCapUsd": 183220673364,
    "price": 202.9,
    "currency": "CAD",
-   "changePct": -9.42,
+   "changePct": 4.86,
    "listingSince": "2015-05-21",
    "yearsHistory": 11.5,
    "spark": [
@@ -6599,7 +6454,7 @@
     202.9,
     202.9
    ],
-   "rank": 89
+   "rank": 87
   },
   {
    "name": "Welltower Inc.",
@@ -6612,7 +6467,7 @@
    "marketCapUsd": 183175053312,
    "price": 249.69,
    "currency": "USD",
-   "changePct": 21.06,
+   "changePct": 1.43,
    "listingSince": "1980-03-19",
    "yearsHistory": 46.7,
    "spark": [
@@ -6671,7 +6526,7 @@
     249.69,
     249.69
    ],
-   "rank": 90
+   "rank": 88
   },
   {
    "name": "Novo Nordisk A/S",
@@ -6684,7 +6539,7 @@
    "marketCapUsd": 180884200161,
    "price": 280.6,
    "currency": "DKK",
-   "changePct": -9.75,
+   "changePct": 1.21,
    "listingSince": "2001-01-06",
    "yearsHistory": 25.9,
    "spark": [
@@ -6740,10 +6595,10 @@
     269.45,
     278.45,
     264.5,
-    277.25,
+    280.6,
     280.6
    ],
-   "rank": 91
+   "rank": 89
   },
   {
    "name": "T-Mobile US, Inc.",
@@ -6756,7 +6611,7 @@
    "marketCapUsd": 180277608448,
    "price": 170.19,
    "currency": "USD",
-   "changePct": -17.68,
+   "changePct": 2.37,
    "listingSince": "2007-04-19",
    "yearsHistory": 19.6,
    "spark": [
@@ -6815,7 +6670,7 @@
     170.19,
     170.19
    ],
-   "rank": 92
+   "rank": 90
   },
   {
    "name": "BlackRock, Inc.",
@@ -6828,7 +6683,7 @@
    "marketCapUsd": 180205944832,
    "price": 1166.96,
    "currency": "USD",
-   "changePct": 12.2,
+   "changePct": 2.2,
    "listingSince": "1999-10-01",
    "yearsHistory": 27.2,
    "spark": [
@@ -6887,7 +6742,7 @@
     1166.96,
     1166.96
    ],
-   "rank": 93
+   "rank": 91
   },
   {
    "name": "NextEra Energy, Inc.",
@@ -6900,7 +6755,7 @@
    "marketCapUsd": 178166153216,
    "price": 84.95,
    "currency": "USD",
-   "changePct": -0.69,
+   "changePct": 0.19,
    "listingSince": "1973-02-21",
    "yearsHistory": 53.8,
    "spark": [
@@ -6959,7 +6814,7 @@
     84.95,
     84.95
    ],
-   "rank": 94
+   "rank": 92
   },
   {
    "name": "MediaTek Inc.",
@@ -6972,7 +6827,7 @@
    "marketCapUsd": 178086366098,
    "price": 3680,
    "currency": "TWD",
-   "changePct": 174.63,
+   "changePct": -0.68,
    "listingSince": "2001-07-23",
    "yearsHistory": 25.4,
    "spark": [
@@ -7031,7 +6886,7 @@
     3680,
     3680
    ],
-   "rank": 95
+   "rank": 93
   },
   {
    "name": "Union Pacific Corporation",
@@ -7044,7 +6899,7 @@
    "marketCapUsd": 177021272064,
    "price": 297.89,
    "currency": "USD",
-   "changePct": 29.15,
+   "changePct": -0.16,
    "listingSince": "1980-01-02",
    "yearsHistory": 46.9,
    "spark": [
@@ -7103,7 +6958,7 @@
     297.89,
     297.89
    ],
-   "rank": 96
+   "rank": 94
   },
   {
    "name": "Deere & Company",
@@ -7116,7 +6971,7 @@
    "marketCapUsd": 176399728640,
    "price": 654.24,
    "currency": "USD",
-   "changePct": 39.24,
+   "changePct": 2.06,
    "listingSince": "1972-06-01",
    "yearsHistory": 54.5,
    "spark": [
@@ -7175,7 +7030,7 @@
     654.24,
     654.24
    ],
-   "rank": 97
+   "rank": 95
   },
   {
    "name": "Banco Santander, S.A.",
@@ -7188,7 +7043,7 @@
    "marketCapUsd": 171800269629,
    "price": 10.902,
    "currency": "EUR",
-   "changePct": 17.97,
+   "changePct": 4.42,
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -7244,10 +7099,10 @@
     10.7,
     11.09,
     10.32,
-    10.44,
+    10.9,
     10.9
    ],
-   "rank": 98
+   "rank": 96
   },
   {
    "name": "Iberdrola, S.A.",
@@ -7260,7 +7115,7 @@
    "marketCapUsd": 168538615338,
    "price": 23.21,
    "currency": "EUR",
-   "changePct": 27.42,
+   "changePct": 0.78,
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -7316,10 +7171,10 @@
     22.65,
     23.7,
     22.67,
-    23.03,
+    23.21,
     23.21
    ],
-   "rank": 99
+   "rank": 97
   },
   {
    "name": "China Merchants Bank Co., Ltd.",
@@ -7332,7 +7187,7 @@
    "marketCapUsd": 167630899524,
    "price": 52.05,
    "currency": "HKD",
-   "changePct": -1.05,
+   "changePct": -2.44,
    "listingSince": "2006-09-22",
    "yearsHistory": 20.2,
    "spark": [
@@ -7391,7 +7246,7 @@
     52.05,
     52.05
    ],
-   "rank": 100
+   "rank": 98
   },
   {
    "name": "Analog Devices, Inc.",
@@ -7404,7 +7259,7 @@
    "marketCapUsd": 167006044160,
    "price": 346,
    "currency": "USD",
-   "changePct": 34.15,
+   "changePct": 3.87,
    "listingSince": "1980-03-17",
    "yearsHistory": 46.7,
    "spark": [
@@ -7463,7 +7318,7 @@
     346,
     346
    ],
-   "rank": 101
+   "rank": 99
   },
   {
    "name": "China Shenhua Energy Company Limited",
@@ -7476,7 +7331,7 @@
    "marketCapUsd": 165799631507,
    "price": 50.86,
    "currency": "CNY",
-   "changePct": 22.7,
+   "changePct": -4.04,
    "listingSince": "2007-10-09",
    "yearsHistory": 19.1,
    "spark": [
@@ -7535,7 +7390,7 @@
     50.86,
     50.86
    ],
-   "rank": 102
+   "rank": 100
   },
   {
    "name": "Fast Retailing Co., Ltd.",
@@ -7545,10 +7400,10 @@
    "country": "Japan",
    "sector": "Consumer Cyclical",
    "industry": "Apparel Retail",
-   "marketCapUsd": 164961245882,
+   "marketCapUsd": 164968116152,
    "price": 85330,
    "currency": "JPY",
-   "changePct": 49.02,
+   "changePct": -0.2,
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -7607,7 +7462,7 @@
     85330,
     85330
    ],
-   "rank": 103
+   "rank": 101
   },
   {
    "name": "Salesforce, Inc.",
@@ -7620,7 +7475,7 @@
    "marketCapUsd": 163126837248,
    "price": 198.21,
    "currency": "USD",
-   "changePct": -13.12,
+   "changePct": 0.51,
    "listingSince": "2004-06-23",
    "yearsHistory": 22.4,
    "spark": [
@@ -7679,7 +7534,7 @@
     198.21,
     198.21
    ],
-   "rank": 104
+   "rank": 102
   },
   {
    "name": "Pfizer Inc.",
@@ -7692,7 +7547,7 @@
    "marketCapUsd": 162559836160,
    "price": 28.52,
    "currency": "USD",
-   "changePct": 10.93,
+   "changePct": 0.21,
    "listingSince": "1972-06-01",
    "yearsHistory": 54.5,
    "spark": [
@@ -7751,7 +7606,7 @@
     28.52,
     28.52
    ],
-   "rank": 105
+   "rank": 103
   },
   {
    "name": "The Charles Schwab Corporation",
@@ -7764,7 +7619,7 @@
    "marketCapUsd": 162348285952,
    "price": 94.06,
    "currency": "USD",
-   "changePct": 2.46,
+   "changePct": 0.65,
    "listingSince": "1987-09-22",
    "yearsHistory": 39.2,
    "spark": [
@@ -7823,7 +7678,7 @@
     94.06,
     94.06
    ],
-   "rank": 106
+   "rank": 104
   },
   {
    "name": "Sony Group Corporation",
@@ -7836,7 +7691,7 @@
    "marketCapUsd": 162036532327,
    "price": 4413,
    "currency": "JPY",
-   "changePct": -3.71,
+   "changePct": -0.79,
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -7895,7 +7750,7 @@
     4413,
     4413
    ],
-   "rank": 107
+   "rank": 105
   },
   {
    "name": "ConocoPhillips",
@@ -7908,7 +7763,7 @@
    "marketCapUsd": 161743437824,
    "price": 136.8,
    "currency": "USD",
-   "changePct": 57.08,
+   "changePct": 1.32,
    "listingSince": "1981-12-31",
    "yearsHistory": 44.9,
    "spark": [
@@ -7967,7 +7822,7 @@
     136.8,
     136.8
    ],
-   "rank": 108
+   "rank": 106
   },
   {
    "name": "Danaher Corporation",
@@ -7980,7 +7835,7 @@
    "marketCapUsd": 161031176192,
    "price": 228.89,
    "currency": "USD",
-   "changePct": 0.19,
+   "changePct": 0.68,
    "listingSince": "1978-12-29",
    "yearsHistory": 47.9,
    "spark": [
@@ -8039,7 +7894,7 @@
     228.89,
     228.89
    ],
-   "rank": 109
+   "rank": 107
   },
   {
    "name": "The TJX Companies, Inc.",
@@ -8052,7 +7907,7 @@
    "marketCapUsd": 158823350272,
    "price": 143.77,
    "currency": "USD",
-   "changePct": -6.11,
+   "changePct": -1.59,
    "listingSince": "1987-06-26",
    "yearsHistory": 39.4,
    "spark": [
@@ -8111,7 +7966,7 @@
     143.77,
     143.77
    ],
-   "rank": 110
+   "rank": 108
   },
   {
    "name": "AT&T Inc.",
@@ -8124,7 +7979,7 @@
    "marketCapUsd": 156353544192,
    "price": 23.21,
    "currency": "USD",
-   "changePct": -10.11,
+   "changePct": 1.04,
    "listingSince": "1983-11-21",
    "yearsHistory": 43,
    "spark": [
@@ -8183,7 +8038,7 @@
     23.21,
     23.21
    ],
-   "rank": 111
+   "rank": 109
   },
   {
    "name": "Anheuser-Busch InBev SA/NV",
@@ -8196,7 +8051,7 @@
    "marketCapUsd": 155219415515,
    "price": 72.06,
    "currency": "EUR",
-   "changePct": 34.14,
+   "changePct": 0.84,
    "listingSince": "2000-12-01",
    "yearsHistory": 26,
    "spark": [
@@ -8252,10 +8107,10 @@
     75.7,
     76.94,
     73,
-    71.46,
+    72.06,
     72.06
    ],
-   "rank": 112
+   "rank": 110
   },
   {
    "name": "China Life Insurance Company Limited",
@@ -8268,7 +8123,7 @@
    "marketCapUsd": 152509850675,
    "price": 35.9,
    "currency": "CNY",
-   "changePct": -18.32,
+   "changePct": 2.72,
    "listingSince": "2007-01-09",
    "yearsHistory": 19.9,
    "spark": [
@@ -8327,7 +8182,7 @@
     35.9,
     35.9
    ],
-   "rank": 113
+   "rank": 111
   },
   {
    "name": "Blackstone Inc.",
@@ -8340,7 +8195,7 @@
    "marketCapUsd": 150544187392,
    "price": 121.96,
    "currency": "USD",
-   "changePct": -15.84,
+   "changePct": 2.53,
    "listingSince": "2007-06-22",
    "yearsHistory": 19.4,
    "spark": [
@@ -8399,79 +8254,7 @@
     121.96,
     121.96
    ],
-   "rank": 114
-  },
-  {
-   "name": "Ping An Insurance (Group) Company of China, Ltd.",
-   "symbol": "601318.SS",
-   "exchangeCode": "SHH",
-   "exchange": "Shanghai Stock Exchange",
-   "country": "China",
-   "sector": "Financial Services",
-   "industry": "Insurance - Life",
-   "marketCapUsd": 149714029117,
-   "price": 55.01,
-   "currency": "CNY",
-   "changePct": -7.3,
-   "listingSince": "2007-03-01",
-   "yearsHistory": 19.7,
-   "spark": [
-    58.99,
-    61.99,
-    63.91,
-    68.75,
-    71.16,
-    68.4,
-    69,
-    66.33,
-    63.9,
-    66.75,
-    66.9,
-    65.29,
-    65.29,
-    63.09,
-    62.67,
-    61.2,
-    59.74,
-    56.95,
-    57.25,
-    58.82,
-    57.92,
-    57.78,
-    59.37,
-    60.06,
-    55.5,
-    53.68,
-    53.5,
-    53.48,
-    54.01,
-    49.38,
-    47.23,
-    49.09,
-    49.48,
-    50.7,
-    54.02,
-    54.9,
-    53.38,
-    51.75,
-    53.35,
-    55.85,
-    58.24,
-    54.83,
-    53.37,
-    53.25,
-    53.29,
-    52.83,
-    51.88,
-    51.76,
-    52.8,
-    54.5,
-    53.8,
-    55.46,
-    55.01,
-    55.01
-   ],
-   "rank": 115
+   "rank": 112
   },
   {
    "name": "Intuitive Surgical, Inc.",
@@ -8484,9 +8267,9 @@
    "marketCapUsd": 149119188992,
    "price": 430.18,
    "currency": "USD",
-   "changePct": -25.09,
+   "changePct": 0.7,
    "listingSince": "2000-06-16",
-   "yearsHistory": 26.4,
+   "yearsHistory": 26.5,
    "spark": [
     573.48,
     575.34,
@@ -8543,7 +8326,7 @@
     430.18,
     430.18
    ],
-   "rank": 116
+   "rank": 113
   },
   {
    "name": "Hermès International Société en commandite par actions",
@@ -8556,7 +8339,7 @@
    "marketCapUsd": 146864745409,
    "price": 1283.5,
    "currency": "EUR",
-   "changePct": -39.26,
+   "changePct": 0.86,
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -8612,10 +8395,10 @@
     1362.5,
     1341.5,
     1225.5,
-    1272.5,
+    1283.5,
     1283.5
    ],
-   "rank": 117
+   "rank": 114
   },
   {
    "name": "Recruit Holdings Co., Ltd.",
@@ -8628,7 +8411,7 @@
    "marketCapUsd": 145941801940,
    "price": 16700,
    "currency": "JPY",
-   "changePct": 108,
+   "changePct": -3.16,
    "listingSince": "2014-10-16",
    "yearsHistory": 12.1,
    "spark": [
@@ -8687,7 +8470,7 @@
     16700,
     16700
    ],
-   "rank": 118
+   "rank": 115
   },
   {
    "name": "DBS Group Holdings Ltd",
@@ -8700,7 +8483,7 @@
    "marketCapUsd": 145801245901,
    "price": 66.15,
    "currency": "SGD",
-   "changePct": 22.5,
+   "changePct": 0.46,
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -8759,7 +8542,7 @@
     66.15,
     66.15
    ],
-   "rank": 119
+   "rank": 116
   },
   {
    "name": "Sumitomo Mitsui Financial Group, Inc.",
@@ -8772,7 +8555,7 @@
    "marketCapUsd": 145688196494,
    "price": 3050,
    "currency": "JPY",
-   "changePct": 30.48,
+   "changePct": 2.35,
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -8831,7 +8614,7 @@
     3050,
     3050
    ],
-   "rank": 120
+   "rank": 117
   },
   {
    "name": "Hitachi, Ltd.",
@@ -8844,7 +8627,7 @@
    "marketCapUsd": 144379410068,
    "price": 5168,
    "currency": "JPY",
-   "changePct": 4.24,
+   "changePct": 3.11,
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -8903,7 +8686,7 @@
     5168,
     5168
    ],
-   "rank": 121
+   "rank": 118
   },
   {
    "name": "Deutsche Telekom AG",
@@ -8916,7 +8699,7 @@
    "marketCapUsd": 142929977378,
    "price": 27.32,
    "currency": "EUR",
-   "changePct": -0.76,
+   "changePct": 0.63,
    "listingSince": "1996-11-18",
    "yearsHistory": 30,
    "spark": [
@@ -8972,10 +8755,10 @@
     25.91,
     26.6,
     26.34,
-    27.15,
+    27.32,
     27.32
    ],
-   "rank": 122
+   "rank": 119
   },
   {
    "name": "HDFC Bank Limited",
@@ -8988,7 +8771,7 @@
    "marketCapUsd": 142889875145,
    "price": 857.25,
    "currency": "INR",
-   "changePct": -15.08,
+   "changePct": -0.55,
    "listingSince": "1996-01-01",
    "yearsHistory": 30.9,
    "spark": [
@@ -9047,7 +8830,7 @@
     857.25,
     857.25
    ],
-   "rank": 123
+   "rank": 120
   },
   {
    "name": "Accenture plc",
@@ -9060,7 +8843,7 @@
    "marketCapUsd": 142863941632,
    "price": 241.84,
    "currency": "USD",
-   "changePct": -2.42,
+   "changePct": 0.56,
    "listingSince": "2001-07-19",
    "yearsHistory": 25.4,
    "spark": [
@@ -9119,7 +8902,7 @@
     241.84,
     241.84
    ],
-   "rank": 124
+   "rank": 121
   },
   {
    "name": "Unilever PLC",
@@ -9132,7 +8915,7 @@
    "marketCapUsd": 142163060527,
    "price": 5040,
    "currency": "GBp",
-   "changePct": 4.26,
+   "changePct": -0.43,
    "listingSince": "1988-07-01",
    "yearsHistory": 38.4,
    "spark": [
@@ -9188,10 +8971,10 @@
     4930,
     4987.5,
     4887.5,
-    5062,
+    5040,
     5040
    ],
-   "rank": 125
+   "rank": 122
   },
   {
    "name": "Schneider Electric S.E.",
@@ -9204,7 +8987,7 @@
    "marketCapUsd": 141547179123,
    "price": 220.2,
    "currency": "EUR",
-   "changePct": -3.51,
+   "changePct": 0.53,
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -9260,10 +9043,10 @@
     228.65,
     243.45,
     226.55,
-    219.05,
+    220.2,
     220.2
    ],
-   "rank": 126
+   "rank": 123
   },
   {
    "name": "Rolls-Royce Holdings plc",
@@ -9276,7 +9059,7 @@
    "marketCapUsd": 140189416382,
    "price": 1310,
    "currency": "GBp",
-   "changePct": 23.76,
+   "changePct": 1.21,
    "listingSince": "1988-07-01",
    "yearsHistory": 38.4,
    "spark": [
@@ -9332,10 +9115,10 @@
     1261.2,
     1350.6,
     1272.6,
-    1294.4,
+    1310,
     1310
    ],
-   "rank": 127
+   "rank": 124
   },
   {
    "name": "Lockheed Martin Corporation",
@@ -9348,7 +9131,7 @@
    "marketCapUsd": 139961090048,
    "price": 605.88,
    "currency": "USD",
-   "changePct": 33.41,
+   "changePct": 1.11,
    "listingSince": "1962-01-02",
    "yearsHistory": 64.9,
    "spark": [
@@ -9407,7 +9190,7 @@
     605.88,
     605.88
    ],
-   "rank": 128
+   "rank": 125
   },
   {
    "name": "Bharti Airtel Limited",
@@ -9420,7 +9203,7 @@
    "marketCapUsd": 139347579057,
    "price": 2067.9,
    "currency": "INR",
-   "changePct": -2.25,
+   "changePct": -1.65,
    "listingSince": "2002-07-01",
    "yearsHistory": 24.4,
    "spark": [
@@ -9479,7 +9262,7 @@
     2067.9,
     2067.9
    ],
-   "rank": 129
+   "rank": 126
   },
   {
    "name": "The Progressive Corporation",
@@ -9492,7 +9275,7 @@
    "marketCapUsd": 138151165952,
    "price": 239.14,
    "currency": "USD",
-   "changePct": 4.36,
+   "changePct": 0.18,
    "listingSince": "1980-03-17",
    "yearsHistory": 46.7,
    "spark": [
@@ -9551,7 +9334,7 @@
     239.14,
     239.14
    ],
-   "rank": 130
+   "rank": 127
   },
   {
    "name": "UBS Group AG",
@@ -9564,7 +9347,7 @@
    "marketCapUsd": 138150757989,
    "price": 38.1,
    "currency": "CHF",
-   "changePct": 23.26,
+   "changePct": 1.52,
    "listingSince": "1995-08-03",
    "yearsHistory": 31.3,
    "spark": [
@@ -9620,10 +9403,10 @@
     39.54,
     40.45,
     36.97,
-    37.53,
+    38.1,
     38.1
    ],
-   "rank": 131
+   "rank": 128
   },
   {
    "name": "Safran SA",
@@ -9636,7 +9419,7 @@
    "marketCapUsd": 137890128533,
    "price": 305.1,
    "currency": "EUR",
-   "changePct": 5.57,
+   "changePct": 1.97,
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -9692,10 +9475,10 @@
     295.5,
     306.6,
     292.7,
-    299.2,
+    305.1,
     305.1
    ],
-   "rank": 132
+   "rank": 129
   },
   {
    "name": "Vertex Pharmaceuticals Incorporated",
@@ -9708,9 +9491,9 @@
    "marketCapUsd": 135533641728,
    "price": 534.57,
    "currency": "USD",
-   "changePct": 23.69,
+   "changePct": -5.24,
    "listingSince": "1991-07-24",
-   "yearsHistory": 35.3,
+   "yearsHistory": 35.4,
    "spark": [
     433.61,
     455.48,
@@ -9767,7 +9550,7 @@
     534.57,
     534.57
    ],
-   "rank": 133
+   "rank": 130
   },
   {
    "name": "L'Air Liquide S.A.",
@@ -9780,7 +9563,7 @@
    "marketCapUsd": 134005857026,
    "price": 191.96,
    "currency": "EUR",
-   "changePct": 28.33,
+   "changePct": 0.86,
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -9836,10 +9619,10 @@
     187.78,
     193.32,
     187.58,
-    190.32,
+    191.96,
     191.96
    ],
-   "rank": 134
+   "rank": 131
   },
   {
    "name": "S&P Global Inc.",
@@ -9852,7 +9635,7 @@
    "marketCapUsd": 133713469440,
    "price": 461.24,
    "currency": "USD",
-   "changePct": -1.63,
+   "changePct": 0.11,
    "listingSince": "1973-02-21",
    "yearsHistory": 53.8,
    "spark": [
@@ -9911,7 +9694,7 @@
     461.24,
     461.24
    ],
-   "rank": 135
+   "rank": 132
   },
   {
    "name": "Banco Bilbao Vizcaya Argentaria, S.A.",
@@ -9924,7 +9707,7 @@
    "marketCapUsd": 132768400941,
    "price": 22.25,
    "currency": "EUR",
-   "changePct": 20.11,
+   "changePct": 1.78,
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -9980,10 +9763,10 @@
     22.73,
     23.57,
     21.83,
-    21.86,
+    22.25,
     22.25
    ],
-   "rank": 136
+   "rank": 133
   },
   {
    "name": "Lowe's Companies, Inc.",
@@ -9996,7 +9779,7 @@
    "marketCapUsd": 132665401344,
    "price": 236.46,
    "currency": "USD",
-   "changePct": -2.13,
+   "changePct": 0.34,
    "listingSince": "1980-03-17",
    "yearsHistory": 46.7,
    "spark": [
@@ -10055,7 +9838,7 @@
     236.46,
     236.46
    ],
-   "rank": 137
+   "rank": 134
   },
   {
    "name": "The Boeing Company",
@@ -10068,7 +9851,7 @@
    "marketCapUsd": 132529332224,
    "price": 167.24,
    "currency": "USD",
-   "changePct": -10.53,
+   "changePct": 1.65,
    "listingSince": "1962-01-02",
    "yearsHistory": 64.9,
    "spark": [
@@ -10127,7 +9910,7 @@
     167.24,
     167.24
    ],
-   "rank": 138
+   "rank": 135
   },
   {
    "name": "British American Tobacco p.l.c.",
@@ -10140,7 +9923,7 @@
    "marketCapUsd": 129329281869,
    "price": 4599,
    "currency": "GBp",
-   "changePct": 5.97,
+   "changePct": 1.5,
    "listingSince": "1995-01-03",
    "yearsHistory": 31.9,
    "spark": [
@@ -10196,10 +9979,10 @@
     4567,
     4656,
     4401,
-    4531,
+    4599,
     4599
    ],
-   "rank": 139
+   "rank": 136
   },
   {
    "name": "Sanofi",
@@ -10212,7 +9995,7 @@
    "marketCapUsd": 128247971801,
    "price": 97.65,
    "currency": "EUR",
-   "changePct": 13.69,
+   "changePct": -1.19,
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -10268,10 +10051,10 @@
     83.74,
     87.6,
     84.92,
-    98.83,
+    97.65,
     97.65
    ],
-   "rank": 140
+   "rank": 137
   },
   {
    "name": "Altria Group, Inc.",
@@ -10284,7 +10067,7 @@
    "marketCapUsd": 127901663232,
    "price": 76.89,
    "currency": "USD",
-   "changePct": 31.01,
+   "changePct": 0.8,
    "listingSince": "1962-01-02",
    "yearsHistory": 64.9,
    "spark": [
@@ -10343,7 +10126,7 @@
     76.89,
     76.89
    ],
-   "rank": 141
+   "rank": 138
   },
   {
    "name": "Stryker Corporation",
@@ -10356,7 +10139,7 @@
    "marketCapUsd": 127253577728,
    "price": 334.27,
    "currency": "USD",
-   "changePct": -10.21,
+   "changePct": 0.41,
    "listingSince": "1980-03-17",
    "yearsHistory": 46.7,
    "spark": [
@@ -10415,7 +10198,7 @@
     334.27,
     334.27
    ],
-   "rank": 142
+   "rank": 139
   },
   {
    "name": "Eaton Corporation plc",
@@ -10428,7 +10211,7 @@
    "marketCapUsd": 126619926528,
    "price": 325.92,
    "currency": "USD",
-   "changePct": -4.62,
+   "changePct": 2.55,
    "listingSince": "1972-06-01",
    "yearsHistory": 54.5,
    "spark": [
@@ -10487,7 +10270,7 @@
     325.92,
     325.92
    ],
-   "rank": 143
+   "rank": 140
   },
   {
    "name": "Marvell Technology, Inc.",
@@ -10500,7 +10283,7 @@
    "marketCapUsd": 126453088256,
    "price": 140.54,
    "currency": "USD",
-   "changePct": 60.21,
+   "changePct": 7.34,
    "listingSince": "2000-06-30",
    "yearsHistory": 26.4,
    "spark": [
@@ -10559,7 +10342,7 @@
     140.54,
     140.54
    ],
-   "rank": 144
+   "rank": 141
   },
   {
    "name": "UniCredit S.p.A.",
@@ -10572,7 +10355,7 @@
    "marketCapUsd": 126200348943,
    "price": 77,
    "currency": "EUR",
-   "changePct": 20.09,
+   "changePct": 4.26,
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -10628,10 +10411,10 @@
     76.8,
     83.68,
     78.28,
-    73.85,
+    77,
     77
    ],
-   "rank": 145
+   "rank": 142
   },
   {
    "name": "Automatic Data Processing, Inc.",
@@ -10644,7 +10427,7 @@
    "marketCapUsd": 126097997824,
    "price": 319.43,
    "currency": "USD",
-   "changePct": 25.6,
+   "changePct": 0.86,
    "listingSince": "1980-03-17",
    "yearsHistory": 46.7,
    "spark": [
@@ -10703,7 +10486,7 @@
     319.43,
     319.43
    ],
-   "rank": 146
+   "rank": 143
   },
   {
    "name": "Investor AB (publ)",
@@ -10716,7 +10499,7 @@
    "marketCapUsd": 125927270305,
    "price": 422,
    "currency": "SEK",
-   "changePct": 30.69,
+   "changePct": 1.09,
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -10772,10 +10555,10 @@
     428.15,
     436.25,
     408.25,
-    417.45,
+    422,
     422
    ],
-   "rank": 147
+   "rank": 144
   },
   {
    "name": "Southern Copper Corporation",
@@ -10788,7 +10571,7 @@
    "marketCapUsd": 125425590272,
    "price": 146.99,
    "currency": "USD",
-   "changePct": 14.98,
+   "changePct": 4.26,
    "listingSince": "1996-01-05",
    "yearsHistory": 30.9,
    "spark": [
@@ -10847,7 +10630,7 @@
     146.99,
     146.99
    ],
-   "rank": 148
+   "rank": 145
   },
   {
    "name": "Bristol-Myers Squibb Company",
@@ -10860,7 +10643,7 @@
    "marketCapUsd": 124934529024,
    "price": 61.12,
    "currency": "USD",
-   "changePct": 24.1,
+   "changePct": -0.71,
    "listingSince": "1972-06-01",
    "yearsHistory": 54.5,
    "spark": [
@@ -10919,7 +10702,7 @@
     61.12,
     61.12
    ],
-   "rank": 149
+   "rank": 146
   },
   {
    "name": "McKesson Corporation",
@@ -10932,9 +10715,9 @@
    "marketCapUsd": 124192120832,
    "price": 1075.66,
    "currency": "USD",
-   "changePct": 21.72,
+   "changePct": -0.15,
    "listingSince": "1994-11-10",
-   "yearsHistory": 32,
+   "yearsHistory": 32.1,
    "spark": [
     881.12,
     808.62,
@@ -10991,7 +10774,7 @@
     1075.66,
     1075.66
    ],
-   "rank": 150
+   "rank": 147
   },
   {
    "name": "Starbucks Corporation",
@@ -11004,7 +10787,7 @@
    "marketCapUsd": 124042878976,
    "price": 108.8,
    "currency": "USD",
-   "changePct": 25.49,
+   "changePct": 0.98,
    "listingSince": "1992-06-26",
    "yearsHistory": 34.4,
    "spark": [
@@ -11063,7 +10846,7 @@
     108.8,
     108.8
    ],
-   "rank": 151
+   "rank": 148
   },
   {
    "name": "ICICI Bank Limited",
@@ -11073,10 +10856,10 @@
    "country": "India",
    "sector": "Financial Services",
    "industry": "Banks - Regional",
-   "marketCapUsd": 123638178329,
+   "marketCapUsd": 123653794981,
    "price": 1593.4,
    "currency": "INR",
-   "changePct": 14.45,
+   "changePct": -1.09,
    "listingSince": "2002-07-01",
    "yearsHistory": 24.4,
    "spark": [
@@ -11135,7 +10918,7 @@
     1593.4,
     1593.4
    ],
-   "rank": 152
+   "rank": 149
   },
   {
    "name": "Rio Tinto Group",
@@ -11148,7 +10931,7 @@
    "marketCapUsd": 123571820931,
    "price": 5800,
    "currency": "GBp",
-   "changePct": 8.31,
+   "changePct": 3.02,
    "listingSince": "1988-07-01",
    "yearsHistory": 38.4,
    "spark": [
@@ -11204,10 +10987,10 @@
     6281,
     6296,
     5640,
-    5630,
+    5800,
     5800
    ],
-   "rank": 153
+   "rank": 150
   },
   {
    "name": "Prologis, Inc.",
@@ -11220,7 +11003,7 @@
    "marketCapUsd": 123429797888,
    "price": 126.95,
    "currency": "USD",
-   "changePct": -0.94,
+   "changePct": -0.06,
    "listingSince": "1997-11-21",
    "yearsHistory": 29,
    "spark": [
@@ -11279,7 +11062,7 @@
     126.95,
     126.95
    ],
-   "rank": 154
+   "rank": 151
   },
   {
    "name": "Compagnie Financière Richemont SA",
@@ -11292,7 +11075,7 @@
    "marketCapUsd": 122871400235,
    "price": 174.65,
    "currency": "CHF",
-   "changePct": 2.64,
+   "changePct": 1.57,
    "listingSince": "1995-04-03",
    "yearsHistory": 31.7,
    "spark": [
@@ -11348,10 +11131,10 @@
     169.65,
     169.45,
     169,
-    171.95,
+    174.65,
     174.65
    ],
-   "rank": 155
+   "rank": 152
   },
   {
    "name": "Medtronic plc",
@@ -11364,7 +11147,7 @@
    "marketCapUsd": 122042556416,
    "price": 95.41,
    "currency": "USD",
-   "changePct": -9.15,
+   "changePct": -0.68,
    "listingSince": "1973-05-02",
    "yearsHistory": 53.6,
    "spark": [
@@ -11423,7 +11206,7 @@
     95.41,
     95.41
    ],
-   "rank": 156
+   "rank": 153
   },
   {
    "name": "Advantest Corporation",
@@ -11436,7 +11219,7 @@
    "marketCapUsd": 120941933337,
    "price": 26585,
    "currency": "JPY",
-   "changePct": 30.25,
+   "changePct": 7.07,
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -11495,7 +11278,7 @@
     26585,
     26585
    ],
-   "rank": 157
+   "rank": 154
   },
   {
    "name": "Bank of Communications Co., Ltd.",
@@ -11508,7 +11291,7 @@
    "marketCapUsd": 119795316543,
    "price": 9.02,
    "currency": "CNY",
-   "changePct": 16.99,
+   "changePct": -2.7,
    "listingSince": "2007-05-15",
    "yearsHistory": 19.5,
    "spark": [
@@ -11567,7 +11350,79 @@
     9.02,
     9.02
    ],
-   "rank": 158
+   "rank": 155
+  },
+  {
+   "name": "Ping An Insurance (Group) Company of China, Ltd.",
+   "symbol": "2318.HK",
+   "exchangeCode": "HKG",
+   "exchange": "Hong Kong Stock Exchange",
+   "country": "China",
+   "sector": "Financial Services",
+   "industry": "Insurance - Life",
+   "marketCapUsd": 119432668034,
+   "price": 51.65,
+   "currency": "HKD",
+   "changePct": 2.79,
+   "listingSince": "2004-06-24",
+   "yearsHistory": 22.4,
+   "spark": [
+    56.7,
+    60.45,
+    63.75,
+    65.45,
+    66.4,
+    66.8,
+    70,
+    68.65,
+    67,
+    72.7,
+    69.6,
+    70.35,
+    70.55,
+    68,
+    64.65,
+    62.25,
+    61.75,
+    59.3,
+    60.2,
+    62.75,
+    60.6,
+    60.95,
+    63,
+    65.6,
+    62.45,
+    60.85,
+    60.05,
+    56.9,
+    57.15,
+    53.85,
+    50.55,
+    52.05,
+    53.05,
+    54.6,
+    56.9,
+    58.65,
+    57.15,
+    54.6,
+    56.2,
+    56.9,
+    57.15,
+    54,
+    53.2,
+    52.7,
+    52,
+    51.85,
+    50.05,
+    49.02,
+    49.74,
+    53.15,
+    51.6,
+    49.7,
+    51.65,
+    51.65
+   ],
+   "rank": 156
   },
   {
    "name": "Mitsubishi Corporation",
@@ -11580,7 +11435,7 @@
    "marketCapUsd": 118973059301,
    "price": 5155,
    "currency": "JPY",
-   "changePct": 40.31,
+   "changePct": 2.08,
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -11639,7 +11494,7 @@
     5155,
     5155
    ],
-   "rank": 159
+   "rank": 157
   },
   {
    "name": "Tokyo Electron Limited",
@@ -11652,7 +11507,7 @@
    "marketCapUsd": 117221219736,
    "price": 8220,
    "currency": "JPY",
-   "changePct": 27.72,
+   "changePct": 4.43,
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -11711,7 +11566,7 @@
     8220,
     8220
    ],
-   "rank": 160
+   "rank": 158
   },
   {
    "name": "Mizuho Financial Group, Inc.",
@@ -11724,7 +11579,7 @@
    "marketCapUsd": 117162003294,
    "price": 7702,
    "currency": "JPY",
-   "changePct": 41.11,
+   "changePct": 4.43,
    "listingSince": "2003-03-12",
    "yearsHistory": 23.7,
    "spark": [
@@ -11783,7 +11638,7 @@
     7702,
     7702
    ],
-   "rank": 161
+   "rank": 159
   },
   {
    "name": "Zurich Insurance Group AG",
@@ -11796,7 +11651,7 @@
    "marketCapUsd": 116142167238,
    "price": 649.8,
    "currency": "CHF",
-   "changePct": 12.66,
+   "changePct": 0.71,
    "listingSince": "1998-10-06",
    "yearsHistory": 28.1,
    "spark": [
@@ -11852,10 +11707,10 @@
     630.2,
     655.4,
     633.4,
-    645.2,
+    649.8,
     649.8
    ],
-   "rank": 162
+   "rank": 160
   },
   {
    "name": "Parker-Hannifin Corporation",
@@ -11868,7 +11723,7 @@
    "marketCapUsd": 115045670912,
    "price": 912.36,
    "currency": "USD",
-   "changePct": 5.9,
+   "changePct": 1.61,
    "listingSince": "1980-03-17",
    "yearsHistory": 46.7,
    "spark": [
@@ -11927,7 +11782,7 @@
     912.36,
     912.36
    ],
-   "rank": 163
+   "rank": 161
   },
   {
    "name": "China Yangtze Power Co., Ltd.",
@@ -11940,7 +11795,7 @@
    "marketCapUsd": 114813835444,
    "price": 31.22,
    "currency": "CNY",
-   "changePct": 11.14,
+   "changePct": -1.82,
    "listingSince": "2003-11-18",
    "yearsHistory": 23,
    "spark": [
@@ -11999,7 +11854,7 @@
     31.22,
     31.22
    ],
-   "rank": 164
+   "rank": 162
   },
   {
    "name": "Keyence Corporation",
@@ -12009,10 +11864,10 @@
    "country": "Japan",
    "sector": "Technology",
    "industry": "Scientific & Technical Instruments",
-   "marketCapUsd": 113408920152,
+   "marketCapUsd": 113728163099,
    "price": 14845,
    "currency": "JPY",
-   "changePct": 39.18,
+   "changePct": 3.74,
    "listingSince": "2001-01-01",
    "yearsHistory": 25.9,
    "spark": [
@@ -12071,7 +11926,7 @@
     14845,
     14845
    ],
-   "rank": 165
+   "rank": 163
   },
   {
    "name": "CME Group Inc.",
@@ -12084,7 +11939,7 @@
    "marketCapUsd": 112069099520,
    "price": 313.1,
    "currency": "USD",
-   "changePct": 11.48,
+   "changePct": 0.44,
    "listingSince": "2002-12-06",
    "yearsHistory": 24,
    "spark": [
@@ -12143,7 +11998,7 @@
     313.1,
     313.1
    ],
-   "rank": 166
+   "rank": 164
   },
   {
    "name": "State Bank of India",
@@ -12156,7 +12011,7 @@
    "marketCapUsd": 112042344186,
    "price": 1123.9,
    "currency": "INR",
-   "changePct": 15.53,
+   "changePct": -1.12,
    "listingSince": "1996-01-01",
    "yearsHistory": 30.9,
    "spark": [
@@ -12215,7 +12070,7 @@
     1123.9,
     1123.9
    ],
-   "rank": 167
+   "rank": 165
   },
   {
    "name": "Booking Holdings Inc.",
@@ -12228,7 +12083,7 @@
    "marketCapUsd": 111845228544,
    "price": 150.39,
    "currency": "USD",
-   "changePct": -23.46,
+   "changePct": 0.59,
    "listingSince": "1999-03-31",
    "yearsHistory": 27.7,
    "spark": [
@@ -12287,7 +12142,7 @@
     150.39,
     150.39
    ],
-   "rank": 168
+   "rank": 166
   },
   {
    "name": "BP p.l.c.",
@@ -12300,7 +12155,7 @@
    "marketCapUsd": 111660828889,
    "price": 551.6,
    "currency": "GBp",
-   "changePct": 23.4,
+   "changePct": -0.02,
    "listingSince": "1988-07-01",
    "yearsHistory": 38.4,
    "spark": [
@@ -12356,10 +12211,10 @@
     559.4,
     574.9,
     549.8,
-    551.7,
+    551.6,
     551.6
    ],
-   "rank": 169
+   "rank": 167
   },
   {
    "name": "Capital One Financial Corporation",
@@ -12372,7 +12227,7 @@
    "marketCapUsd": 111241527296,
    "price": 184.93,
    "currency": "USD",
-   "changePct": -14.96,
+   "changePct": 1.32,
    "listingSince": "1994-11-16",
    "yearsHistory": 32,
    "spark": [
@@ -12431,7 +12286,7 @@
     184.93,
     184.93
    ],
-   "rank": 170
+   "rank": 168
   },
   {
    "name": "Newmont Corporation",
@@ -12444,7 +12299,7 @@
    "marketCapUsd": 111058583552,
    "price": 106.87,
    "currency": "USD",
-   "changePct": 18.06,
+   "changePct": 5.35,
    "listingSince": "1980-03-17",
    "yearsHistory": 46.7,
    "spark": [
@@ -12503,7 +12358,7 @@
     106.87,
     106.87
    ],
-   "rank": 171
+   "rank": 169
   },
   {
    "name": "The Southern Company",
@@ -12516,7 +12371,7 @@
    "marketCapUsd": 110651367424,
    "price": 95.04,
    "currency": "USD",
-   "changePct": 5.32,
+   "changePct": 0.04,
    "listingSince": "1981-12-31",
    "yearsHistory": 44.9,
    "spark": [
@@ -12575,7 +12430,7 @@
     95.04,
     95.04
    ],
-   "rank": 172
+   "rank": 170
   },
   {
    "name": "Petróleo Brasileiro S.A. - Petrobras",
@@ -12588,7 +12443,7 @@
    "marketCapUsd": 110253378830,
    "price": 47.55,
    "currency": "BRL",
-   "changePct": 38.95,
+   "changePct": -3.14,
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -12644,10 +12499,10 @@
     51.21,
     51.87,
     48.63,
-    49.09,
+    47.55,
     47.55
    ],
-   "rank": 173
+   "rank": 171
   },
   {
    "name": "BNP Paribas SA",
@@ -12660,7 +12515,7 @@
    "marketCapUsd": 110204206047,
    "price": 91.92,
    "currency": "EUR",
-   "changePct": 25.25,
+   "changePct": 1.41,
    "listingSince": "1993-10-18",
    "yearsHistory": 33.1,
    "spark": [
@@ -12716,10 +12571,10 @@
     91.93,
     95.57,
     89.55,
-    90.64,
+    91.92,
     91.92
    ],
-   "rank": 174
+   "rank": 172
   },
   {
    "name": "Bank of Montreal",
@@ -12732,7 +12587,7 @@
    "marketCapUsd": 110115689896,
    "price": 225.7,
    "currency": "CAD",
-   "changePct": 28.25,
+   "changePct": -0.79,
    "listingSince": "1995-01-12",
    "yearsHistory": 31.9,
    "spark": [
@@ -12791,7 +12646,7 @@
     225.7,
     225.7
    ],
-   "rank": 175
+   "rank": 173
   },
   {
    "name": "Western Digital Corporation",
@@ -12804,7 +12659,7 @@
    "marketCapUsd": 109343563776,
    "price": 292.11,
    "currency": "USD",
-   "changePct": 85.18,
+   "changePct": 7.22,
    "listingSince": "1978-10-31",
    "yearsHistory": 48.1,
    "spark": [
@@ -12863,7 +12718,7 @@
     292.11,
     292.11
    ],
-   "rank": 176
+   "rank": 174
   },
   {
    "name": "Marriott International, Inc.",
@@ -12876,7 +12731,7 @@
    "marketCapUsd": 108411928576,
    "price": 421.01,
    "currency": "USD",
-   "changePct": 38.19,
+   "changePct": 1.26,
    "listingSince": "1998-03-23",
    "yearsHistory": 28.7,
    "spark": [
@@ -12935,7 +12790,7 @@
     421.01,
     421.01
    ],
-   "rank": 177
+   "rank": 175
   },
   {
    "name": "Intesa Sanpaolo S.p.A.",
@@ -12948,7 +12803,7 @@
    "marketCapUsd": 108009242665,
    "price": 5.707,
    "currency": "EUR",
-   "changePct": 2.35,
+   "changePct": 1.35,
    "listingSince": "1995-03-24",
    "yearsHistory": 31.7,
    "spark": [
@@ -13004,10 +12859,10 @@
     6.18,
     6.26,
     5.9,
-    5.63,
+    5.71,
     5.71
    ],
-   "rank": 178
+   "rank": 176
   },
   {
    "name": "SoftBank Group Corp.",
@@ -13020,7 +12875,7 @@
    "marketCapUsd": 107160356782,
    "price": 2984.5,
    "currency": "JPY",
-   "changePct": -29.11,
+   "changePct": 3.13,
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -13079,7 +12934,7 @@
     2984.5,
     2984.5
    ],
-   "rank": 179
+   "rank": 177
   },
   {
    "name": "Midea Group Co., Ltd.",
@@ -13092,7 +12947,7 @@
    "marketCapUsd": 106645229273,
    "price": 92.99,
    "currency": "CNY",
-   "changePct": 16.53,
+   "changePct": -1.61,
    "listingSince": "2013-09-18",
    "yearsHistory": 13.2,
    "spark": [
@@ -13151,7 +13006,7 @@
     92.99,
     92.99
    ],
-   "rank": 180
+   "rank": 178
   },
   {
    "name": "CVS Health Corporation",
@@ -13164,7 +13019,7 @@
    "marketCapUsd": 105697361920,
    "price": 82.61,
    "currency": "USD",
-   "changePct": 3.44,
+   "changePct": 1.91,
    "listingSince": "1973-02-21",
    "yearsHistory": 53.8,
    "spark": [
@@ -13223,7 +13078,7 @@
     82.61,
     82.61
    ],
-   "rank": 181
+   "rank": 179
   },
   {
    "name": "Tokio Marine Holdings, Inc.",
@@ -13236,7 +13091,7 @@
    "marketCapUsd": 104993024429,
    "price": 594.4,
    "currency": "JPY",
-   "changePct": 61.9,
+   "changePct": 0.56,
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -13295,7 +13150,7 @@
     594.4,
     594.4
    ],
-   "rank": 182
+   "rank": 180
   },
   {
    "name": "Enel SpA",
@@ -13308,7 +13163,7 @@
    "marketCapUsd": 104810684386,
    "price": 9.658,
    "currency": "EUR",
-   "changePct": 8.52,
+   "changePct": 0.55,
    "listingSince": "1999-11-02",
    "yearsHistory": 27.1,
    "spark": [
@@ -13364,10 +13219,10 @@
     9.69,
     9.95,
     9.42,
-    9.6,
+    9.66,
     9.66
    ],
-   "rank": 183
+   "rank": 181
   },
   {
    "name": "Enbridge Inc.",
@@ -13380,7 +13235,7 @@
    "marketCapUsd": 104693427090,
    "price": 66.92,
    "currency": "CAD",
-   "changePct": -0.74,
+   "changePct": 0.48,
    "listingSince": "1995-01-12",
    "yearsHistory": 31.9,
    "spark": [
@@ -13439,7 +13294,7 @@
     66.92,
     66.92
    ],
-   "rank": 184
+   "rank": 182
   },
   {
    "name": "HCA Healthcare, Inc.",
@@ -13452,7 +13307,7 @@
    "marketCapUsd": 104648876032,
    "price": 500.97,
    "currency": "USD",
-   "changePct": -2.68,
+   "changePct": 2.03,
    "listingSince": "2011-03-10",
    "yearsHistory": 15.7,
    "spark": [
@@ -13511,7 +13366,7 @@
     500.97,
     500.97
    ],
-   "rank": 185
+   "rank": 183
   },
   {
    "name": "BYD Company Limited",
@@ -13524,7 +13379,7 @@
    "marketCapUsd": 104322062883,
    "price": 76.13,
    "currency": "CNY",
-   "changePct": -19.26,
+   "changePct": 3.41,
    "listingSince": "2011-06-30",
    "yearsHistory": 15.4,
    "spark": [
@@ -13583,7 +13438,7 @@
     76.13,
     76.13
    ],
-   "rank": 186
+   "rank": 184
   },
   {
    "name": "China Petroleum & Chemical Corporation",
@@ -13596,7 +13451,7 @@
    "marketCapUsd": 104115152506,
    "price": 5.74,
    "currency": "CNY",
-   "changePct": -1.2,
+   "changePct": -3.37,
    "listingSince": "2001-08-08",
    "yearsHistory": 25.3,
    "spark": [
@@ -13655,7 +13510,7 @@
     5.74,
     5.74
    ],
-   "rank": 187
+   "rank": 185
   },
   {
    "name": "Marsh & McLennan Companies, Inc.",
@@ -13668,7 +13523,7 @@
    "marketCapUsd": 103681138688,
    "price": 218.04,
    "currency": "USD",
-   "changePct": 19.34,
+   "changePct": 0.64,
    "listingSince": "1973-02-21",
    "yearsHistory": 53.8,
    "spark": [
@@ -13727,7 +13582,7 @@
     218.04,
     218.04
    ],
-   "rank": 188
+   "rank": 186
   },
   {
    "name": "The Bank of Nova Scotia",
@@ -13740,7 +13595,7 @@
    "marketCapUsd": 102984549052,
    "price": 120.58,
    "currency": "CAD",
-   "changePct": 24.45,
+   "changePct": 0.31,
    "listingSince": "1995-01-12",
    "yearsHistory": 31.9,
    "spark": [
@@ -13799,7 +13654,7 @@
     120.58,
     120.58
    ],
-   "rank": 189
+   "rank": 187
   },
   {
    "name": "Duke Energy Corporation",
@@ -13812,7 +13667,7 @@
    "marketCapUsd": 102851321856,
    "price": 131.91,
    "currency": "USD",
-   "changePct": 6.87,
+   "changePct": 0.01,
    "listingSince": "1980-03-17",
    "yearsHistory": 46.7,
    "spark": [
@@ -13871,7 +13726,7 @@
     131.91,
     131.91
    ],
-   "rank": 190
+   "rank": 188
   },
   {
    "name": "Regeneron Pharmaceuticals, Inc.",
@@ -13884,7 +13739,7 @@
    "marketCapUsd": 102634758144,
    "price": 992.14,
    "currency": "USD",
-   "changePct": 26.45,
+   "changePct": 1.05,
    "listingSince": "1991-04-02",
    "yearsHistory": 35.7,
    "spark": [
@@ -13943,7 +13798,7 @@
     992.14,
     992.14
    ],
-   "rank": 191
+   "rank": 189
   },
   {
    "name": "GSK plc",
@@ -13956,7 +13811,7 @@
    "marketCapUsd": 102566774575,
    "price": 1942.5,
    "currency": "GBp",
-   "changePct": 7.8,
+   "changePct": -0.13,
    "listingSince": "1988-07-01",
    "yearsHistory": 38.4,
    "spark": [
@@ -14012,10 +13867,10 @@
     1890,
     1911.5,
     1842.5,
-    1945,
+    1942.5,
     1942.5
    ],
-   "rank": 192
+   "rank": 190
   },
   {
    "name": "Fortinet, Inc.",
@@ -14028,7 +13883,7 @@
    "marketCapUsd": 102477316096,
    "price": 139.48,
    "currency": "USD",
-   "changePct": 73.16,
+   "changePct": 3.35,
    "listingSince": "2009-11-18",
    "yearsHistory": 17,
    "spark": [
@@ -14087,7 +13942,7 @@
     139.48,
     139.48
    ],
-   "rank": 193
+   "rank": 191
   },
   {
    "name": "AXA SA",
@@ -14100,7 +13955,7 @@
    "marketCapUsd": 101501230900,
    "price": 45.86,
    "currency": "EUR",
-   "changePct": 17.8,
+   "changePct": 0.31,
    "listingSince": "1990-08-24",
    "yearsHistory": 36.3,
    "spark": [
@@ -14156,10 +14011,10 @@
     44.68,
     47.1,
     45.14,
-    45.72,
+    45.86,
     45.86
    ],
-   "rank": 194
+   "rank": 192
   },
   {
    "name": "The Bank of New York Mellon Corporation",
@@ -14172,7 +14027,7 @@
    "marketCapUsd": 100705992704,
    "price": 149.66,
    "currency": "USD",
-   "changePct": 34.36,
+   "changePct": 1.7,
    "listingSince": "1973-05-03",
    "yearsHistory": 53.6,
    "spark": [
@@ -14231,79 +14086,7 @@
     149.66,
     149.66
    ],
-   "rank": 195
-  },
-  {
-   "name": "Tata Consultancy Services Limited",
-   "symbol": "TCS.NS",
-   "exchangeCode": "NSI",
-   "exchange": "National Stock Exchange of India",
-   "country": "India",
-   "sector": "Technology",
-   "industry": "Information Technology Services",
-   "marketCapUsd": 100521320487,
-   "price": 2572.5,
-   "currency": "INR",
-   "changePct": -17.98,
-   "listingSince": "2002-08-12",
-   "yearsHistory": 24.3,
-   "spark": [
-    3137.5,
-    3238.2,
-    3220.5,
-    3282,
-    3280,
-    3250.7,
-    3207.8,
-    3206.7,
-    3162.5,
-    3186.9,
-    2941.6,
-    2692.2,
-    2686.2,
-    2637.4,
-    2557.6,
-    2410.5,
-    2390.6,
-    2389.8,
-    2450.7,
-    2524.3,
-    2581.5,
-    2396.9,
-    2473.9,
-    2394.4,
-    2264,
-    2317.3,
-    2258.9,
-    2198.9,
-    2161.4,
-    2125,
-    2094.7,
-    2093.5,
-    2069,
-    2269,
-    2254.3,
-    2365.6,
-    2452.7,
-    2361,
-    2302,
-    2342,
-    2304,
-    2200.8,
-    2105,
-    2082,
-    2075,
-    2156,
-    2465,
-    2530,
-    2502.6,
-    2498.8,
-    2407.5,
-    2376.2,
-    2572.5,
-    2572.5
-   ],
-   "rank": 196
+   "rank": 193
   },
   {
    "name": "ITOCHU Corporation",
@@ -14316,7 +14099,7 @@
    "marketCapUsd": 99911574592,
    "price": 2305.5,
    "currency": "JPY",
-   "changePct": 24.62,
+   "changePct": 1.43,
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -14375,7 +14158,7 @@
     2305.5,
     2305.5
    ],
-   "rank": 197
+   "rank": 194
   },
   {
    "name": "Intercontinental Exchange, Inc.",
@@ -14388,7 +14171,7 @@
    "marketCapUsd": 99750641664,
    "price": 178.49,
    "currency": "USD",
-   "changePct": 14.2,
+   "changePct": 0.38,
    "listingSince": "2005-11-16",
    "yearsHistory": 21,
    "spark": [
@@ -14447,7 +14230,7 @@
     178.49,
     178.49
    ],
-   "rank": 198
+   "rank": 195
   },
   {
    "name": "Zijin Mining Group Company Limited",
@@ -14460,7 +14243,7 @@
    "marketCapUsd": 99315434580,
    "price": 24.85,
    "currency": "CNY",
-   "changePct": -13.11,
+   "changePct": 4.63,
    "listingSince": "2008-04-25",
    "yearsHistory": 18.6,
    "spark": [
@@ -14519,7 +14302,7 @@
     24.85,
     24.85
    ],
-   "rank": 199
+   "rank": 196
   },
   {
    "name": "3M Company",
@@ -14532,7 +14315,7 @@
    "marketCapUsd": 98814189568,
    "price": 191.23,
    "currency": "USD",
-   "changePct": 11.96,
+   "changePct": 0.74,
    "listingSince": "1962-01-02",
    "yearsHistory": 64.9,
    "spark": [
@@ -14591,7 +14374,7 @@
     191.23,
     191.23
    ],
-   "rank": 200
+   "rank": 197
   },
   {
    "name": "AIA Group Limited",
@@ -14604,7 +14387,7 @@
    "marketCapUsd": 98744111681,
    "price": 75.05,
    "currency": "HKD",
-   "changePct": -8.53,
+   "changePct": 1.42,
    "listingSince": "2010-10-29",
    "yearsHistory": 16.1,
    "spark": [
@@ -14663,7 +14446,7 @@
     75.05,
     75.05
    ],
-   "rank": 201
+   "rank": 198
   },
   {
    "name": "General Dynamics Corporation",
@@ -14676,7 +14459,7 @@
    "marketCapUsd": 98188484608,
    "price": 363.36,
    "currency": "USD",
-   "changePct": 6.86,
+   "changePct": 0.86,
    "listingSince": "1962-01-02",
    "yearsHistory": 64.9,
    "spark": [
@@ -14735,7 +14518,7 @@
     363.36,
     363.36
    ],
-   "rank": 202
+   "rank": 199
   },
   {
    "name": "Waste Management, Inc.",
@@ -14748,7 +14531,7 @@
    "marketCapUsd": 98013028352,
    "price": 246.49,
    "currency": "USD",
-   "changePct": 13.41,
+   "changePct": -0.32,
    "listingSince": "1988-06-22",
    "yearsHistory": 38.4,
    "spark": [
@@ -14807,7 +14590,7 @@
     246.49,
     246.49
    ],
-   "rank": 203
+   "rank": 200
   },
   {
    "name": "Marathon Petroleum Corporation",
@@ -14820,7 +14603,7 @@
    "marketCapUsd": 97967161344,
    "price": 359.8,
    "currency": "USD",
-   "changePct": 87.65,
+   "changePct": 3.91,
    "listingSince": "2011-06-24",
    "yearsHistory": 15.4,
    "spark": [
@@ -14879,7 +14662,7 @@
     359.8,
     359.8
    ],
-   "rank": 204
+   "rank": 201
   },
   {
    "name": "Equinix, Inc.",
@@ -14892,7 +14675,7 @@
    "marketCapUsd": 97490624512,
    "price": 984.87,
    "currency": "USD",
-   "changePct": 31.24,
+   "changePct": 0.68,
    "listingSince": "2000-08-11",
    "yearsHistory": 26.3,
    "spark": [
@@ -14951,7 +14734,7 @@
     984.87,
     984.87
    ],
-   "rank": 205
+   "rank": 202
   },
   {
    "name": "Al Rajhi Banking and Investment Corporation",
@@ -14961,10 +14744,10 @@
    "country": "Saudi Arabia",
    "sector": "Financial Services",
    "industry": "Banks - Regional",
-   "marketCapUsd": 96775801228,
-   "price": 60.5,
+   "marketCapUsd": 97095720409,
+   "price": 60.65,
    "currency": "SAR",
-   "changePct": -4.97,
+   "changePct": 0.25,
    "listingSince": "2010-03-03",
    "yearsHistory": 16.7,
    "spark": [
@@ -15021,9 +14804,9 @@
     63.95,
     61.1,
     60.5,
-    60.5
+    60.65
    ],
-   "rank": 206
+   "rank": 203
   },
   {
    "name": "ServiceNow, Inc.",
@@ -15036,7 +14819,7 @@
    "marketCapUsd": 96318701568,
    "price": 92.8,
    "currency": "USD",
-   "changePct": -42.2,
+   "changePct": 0.69,
    "listingSince": "2012-06-29",
    "yearsHistory": 14.4,
    "spark": [
@@ -15095,7 +14878,7 @@
     92.8,
     92.8
    ],
-   "rank": 207
+   "rank": 204
   },
   {
    "name": "United Parcel Service, Inc.",
@@ -15108,9 +14891,9 @@
    "marketCapUsd": 95900991488,
    "price": 112.63,
    "currency": "USD",
-   "changePct": 17.73,
+   "changePct": 1.04,
    "listingSince": "1999-11-10",
-   "yearsHistory": 27,
+   "yearsHistory": 27.1,
    "spark": [
     95.79,
     94.87,
@@ -15167,7 +14950,7 @@
     112.63,
     112.63
    ],
-   "rank": 208
+   "rank": 205
   },
   {
    "name": "Canadian Natural Resources Limited",
@@ -15180,7 +14963,7 @@
    "marketCapUsd": 94821019277,
    "price": 66.38,
    "currency": "CAD",
-   "changePct": 42.05,
+   "changePct": 0.45,
    "listingSince": "1995-01-12",
    "yearsHistory": 31.9,
    "spark": [
@@ -15239,7 +15022,7 @@
     66.38,
     66.38
    ],
-   "rank": 209
+   "rank": 206
   },
   {
    "name": "CSX Corporation",
@@ -15252,7 +15035,7 @@
    "marketCapUsd": 94713806848,
    "price": 51.38,
    "currency": "USD",
-   "changePct": 45.55,
+   "changePct": 0.43,
    "listingSince": "1980-11-03",
    "yearsHistory": 46.1,
    "spark": [
@@ -15311,7 +15094,7 @@
     51.38,
     51.38
    ],
-   "rank": 210
+   "rank": 207
   },
   {
    "name": "Phillips 66",
@@ -15324,7 +15107,7 @@
    "marketCapUsd": 94444314624,
    "price": 242.12,
    "currency": "USD",
-   "changePct": 79.4,
+   "changePct": 2.56,
    "listingSince": "2012-04-12",
    "yearsHistory": 14.6,
    "spark": [
@@ -15383,7 +15166,7 @@
     242.12,
     242.12
    ],
-   "rank": 211
+   "rank": 208
   },
   {
    "name": "Canadian Imperial Bank of Commerce",
@@ -15396,7 +15179,7 @@
    "marketCapUsd": 94132616241,
    "price": 147.71,
    "currency": "CAD",
-   "changePct": 23.15,
+   "changePct": -0.95,
    "listingSince": "1995-01-12",
    "yearsHistory": 31.9,
    "spark": [
@@ -15455,7 +15238,7 @@
     147.71,
     147.71
    ],
-   "rank": 212
+   "rank": 209
   },
   {
    "name": "Hon Hai Precision Industry Co., Ltd.",
@@ -15468,7 +15251,7 @@
    "marketCapUsd": 93392590838,
    "price": 219,
    "currency": "TWD",
-   "changePct": -5.19,
+   "changePct": 1.16,
    "listingSince": "1993-01-05",
    "yearsHistory": 33.9,
    "spark": [
@@ -15527,7 +15310,7 @@
     219,
     219
    ],
-   "rank": 213
+   "rank": 210
   },
   {
    "name": "Oversea-Chinese Banking Corporation Limited",
@@ -15537,10 +15320,10 @@
    "country": "Singapore",
    "sector": "Financial Services",
    "industry": "Banks - Regional",
-   "marketCapUsd": 93374747443,
+   "marketCapUsd": 93374779187,
    "price": 26.8,
    "currency": "SGD",
-   "changePct": 46.69,
+   "changePct": 0.71,
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -15599,7 +15382,7 @@
     26.8,
     26.8
    ],
-   "rank": 214
+   "rank": 211
   },
   {
    "name": "Comcast Corporation",
@@ -15612,7 +15395,7 @@
    "marketCapUsd": 92610240512,
    "price": 26.08,
    "currency": "USD",
-   "changePct": 4.73,
+   "changePct": 1.36,
    "listingSince": "1980-03-17",
    "yearsHistory": 46.7,
    "spark": [
@@ -15671,7 +15454,7 @@
     26.08,
     26.08
    ],
-   "rank": 215
+   "rank": 212
   },
   {
    "name": "U.S. Bancorp",
@@ -15684,7 +15467,7 @@
    "marketCapUsd": 92386197504,
    "price": 59.29,
    "currency": "USD",
-   "changePct": 21.12,
+   "changePct": 1.26,
    "listingSince": "1973-05-03",
    "yearsHistory": 53.6,
    "spark": [
@@ -15743,7 +15526,7 @@
     59.29,
     59.29
    ],
-   "rank": 216
+   "rank": 213
   },
   {
    "name": "Itaú Unibanco Holding S.A.",
@@ -15756,7 +15539,7 @@
    "marketCapUsd": 92282418456,
    "price": 46.54,
    "currency": "BRL",
-   "changePct": 30.51,
+   "changePct": 0.76,
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -15812,10 +15595,10 @@
     44.78,
     46.22,
     44.42,
-    46.19,
+    46.54,
     46.54
    ],
-   "rank": 217
+   "rank": 214
   },
   {
    "name": "Valero Energy Corporation",
@@ -15828,7 +15611,7 @@
    "marketCapUsd": 91861745664,
    "price": 329.39,
    "currency": "USD",
-   "changePct": 88.79,
+   "changePct": 1.98,
    "listingSince": "1982-01-04",
    "yearsHistory": 44.9,
    "spark": [
@@ -15887,7 +15670,7 @@
     329.39,
     329.39
    ],
-   "rank": 218
+   "rank": 215
   },
   {
    "name": "Brookfield Corporation",
@@ -15900,7 +15683,7 @@
    "marketCapUsd": 91743149369,
    "price": 58.72,
    "currency": "CAD",
-   "changePct": -10.43,
+   "changePct": 2.02,
    "listingSince": "1995-01-12",
    "yearsHistory": 31.9,
    "spark": [
@@ -15959,7 +15742,7 @@
     58.72,
     58.72
    ],
-   "rank": 219
+   "rank": 216
   },
   {
    "name": "Equinor ASA",
@@ -15972,7 +15755,7 @@
    "marketCapUsd": 91538324567,
    "price": 379.9,
    "currency": "NOK",
-   "changePct": 63.89,
+   "changePct": -0.99,
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -16028,10 +15811,10 @@
     394.9,
     407.6,
     383.3,
-    383.7,
+    379.9,
     379.9
    ],
-   "rank": 220
+   "rank": 217
   },
   {
    "name": "Adobe Inc.",
@@ -16044,7 +15827,7 @@
    "marketCapUsd": 91380269056,
    "price": 234.79,
    "currency": "USD",
-   "changePct": -26.06,
+   "changePct": 0.84,
    "listingSince": "1986-08-13",
    "yearsHistory": 40.3,
    "spark": [
@@ -16103,7 +15886,7 @@
     234.79,
     234.79
    ],
-   "rank": 221
+   "rank": 218
   },
   {
    "name": "Zhongji Innolight Co., Ltd.",
@@ -16116,7 +15899,7 @@
    "marketCapUsd": 91379102692,
    "price": 516.15,
    "currency": "CNY",
-   "changePct": -1.5,
+   "changePct": 19.98,
    "listingSince": "2012-04-10",
    "yearsHistory": 14.6,
    "spark": [
@@ -16175,7 +15958,7 @@
     516.15,
     516.15
    ],
-   "rank": 222
+   "rank": 219
   },
   {
    "name": "Cintas Corporation",
@@ -16188,7 +15971,7 @@
    "marketCapUsd": 90763427840,
    "price": 228.58,
    "currency": "USD",
-   "changePct": 23.82,
+   "changePct": 0.41,
    "listingSince": "1983-08-19",
    "yearsHistory": 43.3,
    "spark": [
@@ -16247,7 +16030,7 @@
     228.58,
     228.58
    ],
-   "rank": 223
+   "rank": 220
   },
   {
    "name": "Waters Corporation",
@@ -16260,7 +16043,7 @@
    "marketCapUsd": 90578468864,
    "price": 460.88,
    "currency": "USD",
-   "changePct": 13.2,
+   "changePct": 1.31,
    "listingSince": "1995-11-17",
    "yearsHistory": 31,
    "spark": [
@@ -16319,7 +16102,7 @@
     460.88,
     460.88
    ],
-   "rank": 224
+   "rank": 221
   },
   {
    "name": "Corning Incorporated",
@@ -16332,7 +16115,7 @@
    "marketCapUsd": 90516029440,
    "price": 105.08,
    "currency": "USD",
-   "changePct": 25.69,
+   "changePct": 4.83,
    "listingSince": "1981-12-31",
    "yearsHistory": 44.9,
    "spark": [
@@ -16391,7 +16174,7 @@
     105.08,
     105.08
    ],
-   "rank": 225
+   "rank": 222
   },
   {
    "name": "Motorola Solutions, Inc.",
@@ -16404,7 +16187,7 @@
    "marketCapUsd": 90078887936,
    "price": 544.83,
    "currency": "USD",
-   "changePct": 47.45,
+   "changePct": 0.71,
    "listingSince": "1962-01-02",
    "yearsHistory": 64.9,
    "spark": [
@@ -16463,7 +16246,7 @@
     544.83,
     544.83
    ],
-   "rank": 226
+   "rank": 223
   },
   {
    "name": "Simon Property Group, Inc.",
@@ -16476,7 +16259,7 @@
    "marketCapUsd": 89057738752,
    "price": 235.27,
    "currency": "USD",
-   "changePct": 26.79,
+   "changePct": 0.55,
    "listingSince": "1993-12-14",
    "yearsHistory": 33,
    "spark": [
@@ -16535,7 +16318,7 @@
     235.27,
     235.27
    ],
-   "rank": 227
+   "rank": 224
   },
   {
    "name": "Emerson Electric Co.",
@@ -16548,7 +16331,7 @@
    "marketCapUsd": 89032294400,
    "price": 162.29,
    "currency": "USD",
-   "changePct": 23.47,
+   "changePct": 3.22,
    "listingSince": "1972-06-01",
    "yearsHistory": 54.5,
    "spark": [
@@ -16607,7 +16390,7 @@
     162.29,
     162.29
    ],
-   "rank": 228
+   "rank": 225
   },
   {
    "name": "Trane Technologies plc",
@@ -16620,7 +16403,7 @@
    "marketCapUsd": 88899969024,
    "price": 406.13,
    "currency": "USD",
-   "changePct": -3.22,
+   "changePct": 0.66,
    "listingSince": "1980-03-17",
    "yearsHistory": 46.7,
    "spark": [
@@ -16679,7 +16462,7 @@
     406.13,
     406.13
    ],
-   "rank": 229
+   "rank": 226
   },
   {
    "name": "Delta Electronics, Inc.",
@@ -16692,7 +16475,7 @@
    "marketCapUsd": 88543761295,
    "price": 1125,
    "currency": "TWD",
-   "changePct": 19.43,
+   "changePct": 0.45,
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -16751,7 +16534,7 @@
     1125,
     1125
    ],
-   "rank": 230
+   "rank": 227
   },
   {
    "name": "Atlas Copco AB (publ)",
@@ -16764,7 +16547,7 @@
    "marketCapUsd": 88416108950,
    "price": 186,
    "currency": "SEK",
-   "changePct": 17.24,
+   "changePct": 1.75,
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -16820,10 +16603,10 @@
     184.1,
     192.25,
     181.95,
-    182.8,
+    186,
     186
    ],
-   "rank": 231
+   "rank": 228
   },
   {
    "name": "The PNC Financial Services Group, Inc.",
@@ -16836,7 +16619,7 @@
    "marketCapUsd": 88362459136,
    "price": 222.7,
    "currency": "USD",
-   "changePct": 16.06,
+   "changePct": 1.08,
    "listingSince": "1975-11-17",
    "yearsHistory": 51,
    "spark": [
@@ -16895,7 +16678,7 @@
     222.7,
     222.7
    ],
-   "rank": 232
+   "rank": 229
   },
   {
    "name": "KKR & Co. Inc.",
@@ -16908,7 +16691,7 @@
    "marketCapUsd": 87935090688,
    "price": 95.78,
    "currency": "USD",
-   "changePct": -20.73,
+   "changePct": 1.78,
    "listingSince": "2010-07-15",
    "yearsHistory": 16.4,
    "spark": [
@@ -16967,7 +16750,7 @@
     95.78,
     95.78
    ],
-   "rank": 233
+   "rank": 230
   },
   {
    "name": "The Sherwin-Williams Company",
@@ -16980,7 +16763,7 @@
    "marketCapUsd": 87754448896,
    "price": 363.24,
    "currency": "USD",
-   "changePct": 5.78,
+   "changePct": 0.61,
    "listingSince": "1980-03-17",
    "yearsHistory": 46.7,
    "spark": [
@@ -17039,7 +16822,7 @@
     363.24,
     363.24
    ],
-   "rank": 234
+   "rank": 231
   },
   {
    "name": "Quanta Services, Inc.",
@@ -17052,7 +16835,7 @@
    "marketCapUsd": 87483154432,
    "price": 580.6,
    "currency": "USD",
-   "changePct": 26.1,
+   "changePct": 2.68,
    "listingSince": "1998-02-12",
    "yearsHistory": 28.8,
    "spark": [
@@ -17111,7 +16894,7 @@
     580.6,
     580.6
    ],
-   "rank": 235
+   "rank": 232
   },
   {
    "name": "CaixaBank, S.A.",
@@ -17121,10 +16904,10 @@
    "country": "Spain",
    "sector": "Financial Services",
    "industry": "Banks - Regional",
-   "marketCapUsd": 87432720009,
+   "marketCapUsd": 87420317668,
    "price": 11.52,
    "currency": "EUR",
-   "changePct": 20.91,
+   "changePct": 2.04,
    "listingSince": "2007-10-10",
    "yearsHistory": 19.1,
    "spark": [
@@ -17180,10 +16963,10 @@
     11.76,
     12.23,
     11.45,
-    11.29,
+    11.52,
     11.52
    ],
-   "rank": 236
+   "rank": 233
   },
   {
    "name": "Ecolab Inc.",
@@ -17196,7 +16979,7 @@
    "marketCapUsd": 87413399552,
    "price": 311.67,
    "currency": "USD",
-   "changePct": 13.34,
+   "changePct": 0.9,
    "listingSince": "1973-02-21",
    "yearsHistory": 53.8,
    "spark": [
@@ -17255,7 +17038,7 @@
     311.67,
     311.67
    ],
-   "rank": 237
+   "rank": 234
   },
   {
    "name": "Agnico Eagle Mines Limited",
@@ -17268,7 +17051,7 @@
    "marketCapUsd": 87238172697,
    "price": 245.85,
    "currency": "CAD",
-   "changePct": 1.55,
+   "changePct": 5.15,
    "listingSince": "1995-01-12",
    "yearsHistory": 31.9,
    "spark": [
@@ -17327,7 +17110,7 @@
     245.85,
     245.85
    ],
-   "rank": 238
+   "rank": 235
   },
   {
    "name": "EssilorLuxottica Société anonyme",
@@ -17340,7 +17123,7 @@
    "marketCapUsd": 86795397417,
    "price": 173.1,
    "currency": "EUR",
-   "changePct": -44.71,
+   "changePct": 0.26,
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -17396,10 +17179,10 @@
     193.8,
     182.35,
     174.6,
-    172.65,
+    173.1,
     173.1
    ],
-   "rank": 239
+   "rank": 236
   },
   {
    "name": "Howmet Aerospace Inc.",
@@ -17412,7 +17195,7 @@
    "marketCapUsd": 86455369728,
    "price": 217.41,
    "currency": "USD",
-   "changePct": 6.25,
+   "changePct": 3,
    "listingSince": "2016-11-01",
    "yearsHistory": 10.1,
    "spark": [
@@ -17471,7 +17254,7 @@
     217.41,
     217.41
    ],
-   "rank": 240
+   "rank": 237
   },
   {
    "name": "NTT, Inc.",
@@ -17484,7 +17267,7 @@
    "marketCapUsd": 85804367059,
    "price": 168.7,
    "currency": "JPY",
-   "changePct": 9.26,
+   "changePct": -0.35,
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -17543,7 +17326,7 @@
     168.7,
     168.7
    ],
-   "rank": 241
+   "rank": 238
   },
   {
    "name": "Mondelez International, Inc.",
@@ -17556,7 +17339,7 @@
    "marketCapUsd": 85785862144,
    "price": 67.77,
    "currency": "USD",
-   "changePct": 18.46,
+   "changePct": -0.06,
    "listingSince": "2001-06-13",
    "yearsHistory": 25.5,
    "spark": [
@@ -17615,7 +17398,7 @@
     67.77,
     67.77
    ],
-   "rank": 242
+   "rank": 239
   },
   {
    "name": "American Tower Corporation",
@@ -17628,9 +17411,9 @@
    "marketCapUsd": 85763792896,
    "price": 184.93,
    "currency": "USD",
-   "changePct": 2.04,
+   "changePct": 0.18,
    "listingSince": "1998-02-27",
-   "yearsHistory": 28.7,
+   "yearsHistory": 28.8,
    "spark": [
     181.27,
     178.86,
@@ -17687,79 +17470,7 @@
     184.93,
     184.93
    ],
-   "rank": 243
-  },
-  {
-   "name": "Christian Dior SE",
-   "symbol": "CDI.PA",
-   "exchangeCode": "PAR",
-   "exchange": "Euronext Paris",
-   "country": "France",
-   "sector": "Consumer Cyclical",
-   "industry": "Luxury Goods",
-   "marketCapUsd": 85058334904,
-   "price": 431,
-   "currency": "EUR",
-   "changePct": -26.07,
-   "listingSince": "1992-01-27",
-   "yearsHistory": 34.8,
-   "spark": [
-    589.5,
-    587,
-    580.5,
-    587,
-    581.5,
-    601.5,
-    607.5,
-    566,
-    549.5,
-    512,
-    505,
-    492,
-    526,
-    517,
-    478.4,
-    458.4,
-    432,
-    433.8,
-    446.6,
-    462.2,
-    473,
-    443.8,
-    425.2,
-    445.2,
-    427.4,
-    445,
-    447.6,
-    447.8,
-    474.8,
-    463.2,
-    458,
-    455.4,
-    451.6,
-    454.8,
-    423,
-    433.6,
-    435.8,
-    418,
-    409.6,
-    411,
-    393.8,
-    378.4,
-    369.2,
-    416,
-    412,
-    413,
-    433.2,
-    417.8,
-    420.6,
-    441.4,
-    435.6,
-    415,
-    432.8,
-    431
-   ],
-   "rank": 244
+   "rank": 240
   },
   {
    "name": "Elevance Health, Inc.",
@@ -17772,7 +17483,7 @@
    "marketCapUsd": 84957495296,
    "price": 393.22,
    "currency": "USD",
-   "changePct": 16.16,
+   "changePct": 0.9,
    "listingSince": "2001-10-30",
    "yearsHistory": 25.1,
    "spark": [
@@ -17831,7 +17542,7 @@
     393.22,
     393.22
    ],
-   "rank": 245
+   "rank": 241
   },
   {
    "name": "ING Groep N.V.",
@@ -17844,7 +17555,7 @@
    "marketCapUsd": 84675224450,
    "price": 27.355,
    "currency": "EUR",
-   "changePct": 21.66,
+   "changePct": 1.94,
    "listingSince": "1995-03-27",
    "yearsHistory": 31.7,
    "spark": [
@@ -17900,10 +17611,10 @@
     28.72,
     30.13,
     27.19,
-    26.83,
+    27.35,
     27.35
    ],
-   "rank": 246
+   "rank": 242
   },
   {
    "name": "Royal Caribbean Cruises Ltd.",
@@ -17916,7 +17627,7 @@
    "marketCapUsd": 84346961920,
    "price": 315.35,
    "currency": "USD",
-   "changePct": 18.68,
+   "changePct": 0.4,
    "listingSince": "1993-04-28",
    "yearsHistory": 33.6,
    "spark": [
@@ -17975,7 +17686,7 @@
     315.35,
     315.35
    ],
-   "rank": 247
+   "rank": 243
   },
   {
    "name": "Moody's Corporation",
@@ -17988,7 +17699,7 @@
    "marketCapUsd": 84132610048,
    "price": 487.94,
    "currency": "USD",
-   "changePct": 0.17,
+   "changePct": 0.46,
    "listingSince": "1994-10-31",
    "yearsHistory": 32.1,
    "spark": [
@@ -18047,7 +17758,7 @@
     487.94,
     487.94
    ],
-   "rank": 248
+   "rank": 244
   },
   {
    "name": "The Williams Companies, Inc.",
@@ -18060,7 +17771,7 @@
    "marketCapUsd": 83926089728,
    "price": 67.13,
    "currency": "USD",
-   "changePct": 11.47,
+   "changePct": 1.02,
    "listingSince": "1981-12-31",
    "yearsHistory": 44.9,
    "spark": [
@@ -18119,7 +17830,7 @@
     67.13,
     67.13
    ],
-   "rank": 249
+   "rank": 245
   },
   {
    "name": "The Travelers Companies, Inc.",
@@ -18132,7 +17843,7 @@
    "marketCapUsd": 83472605184,
    "price": 407.29,
    "currency": "USD",
-   "changePct": 38.29,
+   "changePct": 0.11,
    "listingSince": "1975-11-17",
    "yearsHistory": 51,
    "spark": [
@@ -18191,7 +17902,7 @@
     407.29,
     407.29
    ],
-   "rank": 250
+   "rank": 246
   },
   {
    "name": "Cadence Design Systems, Inc.",
@@ -18204,7 +17915,7 @@
    "marketCapUsd": 83386523648,
    "price": 303.91,
    "currency": "USD",
-   "changePct": -0.8,
+   "changePct": 3.06,
    "listingSince": "1987-06-10",
    "yearsHistory": 39.5,
    "spark": [
@@ -18263,7 +17974,7 @@
     303.91,
     303.91
    ],
-   "rank": 251
+   "rank": 247
   },
   {
    "name": "Monster Beverage Corporation",
@@ -18276,7 +17987,7 @@
    "marketCapUsd": 83370434560,
    "price": 42.59,
    "currency": "USD",
-   "changePct": 13.51,
+   "changePct": -0.02,
    "listingSince": "1985-12-09",
    "yearsHistory": 41,
    "spark": [
@@ -18335,7 +18046,7 @@
     42.59,
     42.59
    ],
-   "rank": 252
+   "rank": 248
   },
   {
    "name": "Mitsui & Co., Ltd.",
@@ -18348,7 +18059,7 @@
    "marketCapUsd": 83243394662,
    "price": 4688,
    "currency": "JPY",
-   "changePct": 13.48,
+   "changePct": 2.02,
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -18407,7 +18118,7 @@
     4688,
     4688
    ],
-   "rank": 253
+   "rank": 249
   },
   {
    "name": "National Grid plc",
@@ -18420,7 +18131,7 @@
    "marketCapUsd": 82804144853,
    "price": 1257.5,
    "currency": "GBp",
-   "changePct": 9.92,
+   "changePct": -0.08,
    "listingSince": "1995-12-11",
    "yearsHistory": 31,
    "spark": [
@@ -18476,10 +18187,10 @@
     1249.5,
     1279,
     1227.5,
-    1258.5,
+    1257.5,
     1257.5
    ],
-   "rank": 254
+   "rank": 250
   },
   {
    "name": "Johnson Controls International plc",
@@ -18492,7 +18203,7 @@
    "marketCapUsd": 82323398656,
    "price": 137.16,
    "currency": "USD",
-   "changePct": 17.95,
+   "changePct": 0.48,
    "listingSince": "1987-09-28",
    "yearsHistory": 39.2,
    "spark": [
@@ -18551,7 +18262,7 @@
     137.16,
     137.16
    ],
-   "rank": 255
+   "rank": 251
   },
   {
    "name": "Hilton Worldwide Holdings Inc.",
@@ -18564,7 +18275,7 @@
    "marketCapUsd": 82313256960,
    "price": 369.94,
    "currency": "USD",
-   "changePct": 29.45,
+   "changePct": 1.02,
    "listingSince": "2013-12-12",
    "yearsHistory": 13,
    "spark": [
@@ -18623,7 +18334,7 @@
     369.94,
     369.94
    ],
-   "rank": 256
+   "rank": 252
   },
   {
    "name": "Canadian Pacific Kansas City Limited",
@@ -18636,7 +18347,7 @@
    "marketCapUsd": 81718488238,
    "price": 133.89,
    "currency": "CAD",
-   "changePct": 32.47,
+   "changePct": 0.64,
    "listingSince": "2001-08-23",
    "yearsHistory": 25.3,
    "spark": [
@@ -18695,7 +18406,7 @@
     133.89,
     133.89
    ],
-   "rank": 257
+   "rank": 253
   },
   {
    "name": "Grupo México, S.A.B. de C.V.",
@@ -18708,7 +18419,7 @@
    "marketCapUsd": 81436584837,
    "price": 204.06,
    "currency": "MXN",
-   "changePct": 30.98,
+   "changePct": 5.39,
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -18764,10 +18475,10 @@
     216.01,
     218.51,
     192.9,
-    194.69,
+    203.6,
     204.06
    ],
-   "rank": 258
+   "rank": 254
   },
   {
    "name": "Westpac Banking Corporation",
@@ -18780,7 +18491,7 @@
    "marketCapUsd": 81185498542,
    "price": 35.74,
    "currency": "AUD",
-   "changePct": -5.67,
+   "changePct": 0.06,
    "listingSince": "1988-01-28",
    "yearsHistory": 38.8,
    "spark": [
@@ -18839,7 +18550,7 @@
     35.74,
     35.74
    ],
-   "rank": 259
+   "rank": 255
   },
   {
    "name": "Compass Group PLC",
@@ -18852,7 +18563,7 @@
    "marketCapUsd": 80826905924,
    "price": 36.29,
    "currency": "USD",
-   "changePct": 15.37,
+   "changePct": 0.11,
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -18908,10 +18619,10 @@
     33.23,
     33.72,
     33.55,
-    36.25,
+    36.29,
     36.29
    ],
-   "rank": 260
+   "rank": 256
   },
   {
    "name": "Illinois Tool Works Inc.",
@@ -18924,7 +18635,7 @@
    "marketCapUsd": 80752590848,
    "price": 284.14,
    "currency": "USD",
-   "changePct": 14.12,
+   "changePct": -0.33,
    "listingSince": "1973-03-13",
    "yearsHistory": 53.7,
    "spark": [
@@ -18983,7 +18694,7 @@
     284.14,
     284.14
    ],
-   "rank": 261
+   "rank": 257
   },
   {
    "name": "Münchener Rückversicherungs-Gesellschaft Aktiengesellschaft in München",
@@ -18996,7 +18707,7 @@
    "marketCapUsd": 80567692888,
    "price": 585.4,
    "currency": "EUR",
-   "changePct": 7.61,
+   "changePct": -0.65,
    "listingSince": "1998-06-24",
    "yearsHistory": 28.4,
    "spark": [
@@ -19052,10 +18763,10 @@
     569.2,
     591.2,
     580,
-    589.2,
+    585.4,
     585.4
    ],
-   "rank": 262
+   "rank": 258
   },
   {
    "name": "Synopsys, Inc.",
@@ -19068,7 +18779,7 @@
    "marketCapUsd": 80500801536,
    "price": 420.07,
    "currency": "USD",
-   "changePct": 2.54,
+   "changePct": 3.7,
    "listingSince": "1992-02-26",
    "yearsHistory": 34.8,
    "spark": [
@@ -19127,7 +18838,7 @@
     420.07,
     420.07
    ],
-   "rank": 263
+   "rank": 259
   },
   {
    "name": "Northrop Grumman Corporation",
@@ -19140,7 +18851,7 @@
    "marketCapUsd": 79764946944,
    "price": 561.47,
    "currency": "USD",
-   "changePct": -0.99,
+   "changePct": 1.02,
    "listingSince": "1981-12-31",
    "yearsHistory": 44.9,
    "spark": [
@@ -19199,7 +18910,7 @@
     561.47,
     561.47
    ],
-   "rank": 264
+   "rank": 260
   },
   {
    "name": "China CITIC Bank Corporation Limited",
@@ -19212,7 +18923,7 @@
    "marketCapUsd": 79452944577,
    "price": 9.5,
    "currency": "CNY",
-   "changePct": 21.17,
+   "changePct": -2.06,
    "listingSince": "2007-04-27",
    "yearsHistory": 19.6,
    "spark": [
@@ -19271,7 +18982,7 @@
     9.5,
     9.5
    ],
-   "rank": 265
+   "rank": 261
   },
   {
    "name": "Colgate-Palmolive Company",
@@ -19284,7 +18995,7 @@
    "marketCapUsd": 79301271552,
    "price": 99.76,
    "currency": "USD",
-   "changePct": 24.64,
+   "changePct": 0.1,
    "listingSince": "1973-05-02",
    "yearsHistory": 53.6,
    "spark": [
@@ -19343,7 +19054,7 @@
     99.76,
     99.76
    ],
-   "rank": 266
+   "rank": 262
   },
   {
    "name": "Enterprise Products Partners L.P.",
@@ -19356,7 +19067,7 @@
    "marketCapUsd": 78241628160,
    "price": 36.28,
    "currency": "USD",
-   "changePct": 11.53,
+   "changePct": 0.61,
    "listingSince": "1998-07-28",
    "yearsHistory": 28.3,
    "spark": [
@@ -19415,79 +19126,7 @@
     36.28,
     36.28
    ],
-   "rank": 267
-  },
-  {
-   "name": "ANZ Group Holdings Limited",
-   "symbol": "ANZ.AX",
-   "exchangeCode": "ASX",
-   "exchange": "Australian Securities Exchange",
-   "country": "Australia",
-   "sector": "Financial Services",
-   "industry": "Banks - Diversified",
-   "marketCapUsd": 78062762056,
-   "price": 38.98,
-   "currency": "AUD",
-   "changePct": 11.12,
-   "listingSince": "1988-01-28",
-   "yearsHistory": 38.8,
-   "spark": [
-    34.64,
-    35.33,
-    35.81,
-    36.03,
-    36.3,
-    36.42,
-    35.45,
-    37.52,
-    36.21,
-    36.7,
-    37.01,
-    40.89,
-    40.7,
-    40.04,
-    37.64,
-    37.2,
-    36.6,
-    36.49,
-    36.63,
-    38.84,
-    37.92,
-    36.23,
-    35.61,
-    36.79,
-    35.21,
-    35.5,
-    35.2,
-    34.12,
-    34.17,
-    35.03,
-    35.04,
-    35.26,
-    36.05,
-    36.06,
-    36.47,
-    37.31,
-    37.73,
-    38.89,
-    37.13,
-    36.73,
-    37.95,
-    37.27,
-    37.68,
-    37.84,
-    37.37,
-    37.18,
-    38.89,
-    40.04,
-    40.81,
-    40.34,
-    39.59,
-    38.58,
-    38.98,
-    38.98
-   ],
-   "rank": 268
+   "rank": 263
   },
   {
    "name": "Target Corporation",
@@ -19500,7 +19139,7 @@
    "marketCapUsd": 77858070528,
    "price": 171.97,
    "currency": "USD",
-   "changePct": 91.5,
+   "changePct": -0.14,
    "listingSince": "1973-02-21",
    "yearsHistory": 53.8,
    "spark": [
@@ -19559,7 +19198,7 @@
     171.97,
     171.97
    ],
-   "rank": 269
+   "rank": 264
   },
   {
    "name": "O'Reilly Automotive, Inc.",
@@ -19572,7 +19211,7 @@
    "marketCapUsd": 77221249024,
    "price": 96.28,
    "currency": "USD",
-   "changePct": -5.15,
+   "changePct": -0.42,
    "listingSince": "1993-04-23",
    "yearsHistory": 33.6,
    "spark": [
@@ -19631,7 +19270,7 @@
     96.28,
     96.28
    ],
-   "rank": 270
+   "rank": 265
   },
   {
    "name": "Republic Services, Inc.",
@@ -19644,7 +19283,7 @@
    "marketCapUsd": 77153034240,
    "price": 253.26,
    "currency": "USD",
-   "changePct": 16.51,
+   "changePct": -0.35,
    "listingSince": "1998-07-01",
    "yearsHistory": 28.4,
    "spark": [
@@ -19703,7 +19342,7 @@
     253.26,
     253.26
    ],
-   "rank": 271
+   "rank": 266
   },
   {
    "name": "EOG Resources, Inc.",
@@ -19716,9 +19355,9 @@
    "marketCapUsd": 77098606592,
    "price": 148.7,
    "currency": "USD",
-   "changePct": 40.02,
+   "changePct": 0.26,
    "listingSince": "1989-10-04",
-   "yearsHistory": 37.1,
+   "yearsHistory": 37.2,
    "spark": [
     107.85,
     112.17,
@@ -19775,7 +19414,7 @@
     148.7,
     148.7
    ],
-   "rank": 272
+   "rank": 267
   },
   {
    "name": "Chugai Pharmaceutical Co., Ltd.",
@@ -19788,7 +19427,7 @@
    "marketCapUsd": 76424790462,
    "price": 7371,
    "currency": "JPY",
-   "changePct": -12.52,
+   "changePct": -0.14,
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -19847,7 +19486,7 @@
     7371,
     7371
    ],
-   "rank": 273
+   "rank": 268
   },
   {
    "name": "Eni S.p.A.",
@@ -19857,10 +19496,10 @@
    "country": "Italy",
    "sector": "Energy",
    "industry": "Oil & Gas Integrated",
-   "marketCapUsd": 76011822089,
+   "marketCapUsd": 76067005336,
    "price": 24.485,
    "currency": "EUR",
-   "changePct": 53.7,
+   "changePct": 1.28,
    "listingSince": "1995-11-29",
    "yearsHistory": 31,
    "spark": [
@@ -19916,10 +19555,10 @@
     25.05,
     25.98,
     24.16,
-    24.17,
+    24.49,
     24.49
    ],
-   "rank": 274
+   "rank": 269
   },
   {
    "name": "Canadian National Railway Company",
@@ -19932,7 +19571,7 @@
    "marketCapUsd": 75742038074,
    "price": 179.94,
    "currency": "CAD",
-   "changePct": 36.5,
+   "changePct": -0.01,
    "listingSince": "1996-11-22",
    "yearsHistory": 30,
    "spark": [
@@ -19991,7 +19630,7 @@
     179.94,
     179.94
    ],
-   "rank": 275
+   "rank": 270
   },
   {
    "name": "Suncor Energy Inc.",
@@ -20004,7 +19643,7 @@
    "marketCapUsd": 75592544739,
    "price": 93.55,
    "currency": "CAD",
-   "changePct": 49.68,
+   "changePct": -0.18,
    "listingSince": "1995-01-12",
    "yearsHistory": 31.9,
    "spark": [
@@ -20063,7 +19702,7 @@
     93.55,
     93.55
    ],
-   "rank": 276
+   "rank": 271
   },
   {
    "name": "National Australia Bank Limited",
@@ -20076,7 +19715,7 @@
    "marketCapUsd": 75177155152,
    "price": 36.33,
    "currency": "AUD",
-   "changePct": -10.3,
+   "changePct": 0.25,
    "listingSince": "1988-01-28",
    "yearsHistory": 38.8,
    "spark": [
@@ -20135,7 +19774,7 @@
     36.33,
     36.33
    ],
-   "rank": 277
+   "rank": 272
   },
   {
    "name": "Arthur J. Gallagher & Co.",
@@ -20148,7 +19787,7 @@
    "marketCapUsd": 75001389056,
    "price": 292.5,
    "currency": "USD",
-   "changePct": 17.7,
+   "changePct": 0.04,
    "listingSince": "1984-06-20",
    "yearsHistory": 42.4,
    "spark": [
@@ -20207,7 +19846,7 @@
     292.5,
     292.5
    ],
-   "rank": 278
+   "rank": 273
   },
   {
    "name": "Diageo plc",
@@ -20220,7 +19859,7 @@
    "marketCapUsd": 74166290188,
    "price": 101.67,
    "currency": "USD",
-   "changePct": 11.85,
+   "changePct": -0.31,
    "listingSince": "2001-01-02",
    "yearsHistory": 25.9,
    "spark": [
@@ -20276,10 +19915,10 @@
     100.35,
     101.39,
     97.91,
-    101.99,
+    101.67,
     101.67
    ],
-   "rank": 279
+   "rank": 274
   },
   {
    "name": "Bajaj Finance Limited",
@@ -20292,7 +19931,7 @@
    "marketCapUsd": 73927016999,
    "price": 1080,
    "currency": "INR",
-   "changePct": 4.47,
+   "changePct": -1.63,
    "listingSince": "2002-07-01",
    "yearsHistory": 24.4,
    "spark": [
@@ -20351,7 +19990,7 @@
     1080,
     1080
    ],
-   "rank": 280
+   "rank": 275
   },
   {
    "name": "Aon plc",
@@ -20364,7 +20003,7 @@
    "marketCapUsd": 73921929216,
    "price": 348.43,
    "currency": "USD",
-   "changePct": -1.19,
+   "changePct": 0.27,
    "listingSince": "1980-06-02",
    "yearsHistory": 46.5,
    "spark": [
@@ -20423,7 +20062,7 @@
     348.43,
     348.43
    ],
-   "rank": 281
+   "rank": 276
   },
   {
    "name": "Takeda Pharmaceutical Company Limited",
@@ -20436,7 +20075,7 @@
    "marketCapUsd": 73879295990,
    "price": 7341,
    "currency": "JPY",
-   "changePct": 63.79,
+   "changePct": 1.25,
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -20495,7 +20134,7 @@
     7341,
     7341
    ],
-   "rank": 282
+   "rank": 277
   },
   {
    "name": "América Móvil, S.A.B. de C.V.",
@@ -20505,10 +20144,10 @@
    "country": "Mexico",
    "sector": "Communication Services",
    "industry": "Telecom Services",
-   "marketCapUsd": 73866902372,
+   "marketCapUsd": 73860832690,
    "price": 24.26,
    "currency": "MXN",
-   "changePct": 16.92,
+   "changePct": -0.12,
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -20564,10 +20203,10 @@
     23.93,
     23.55,
     23.87,
-    24.34,
+    24.3,
     24.26
    ],
-   "rank": 283
+   "rank": 278
   },
   {
    "name": "BAE Systems plc",
@@ -20580,7 +20219,7 @@
    "marketCapUsd": 73840667072,
    "price": 1929,
    "currency": "GBp",
-   "changePct": 16.63,
+   "changePct": 1.74,
    "listingSince": "1988-07-01",
    "yearsHistory": 38.4,
    "spark": [
@@ -20636,10 +20275,10 @@
     1846,
     1886,
     1814,
-    1896,
+    1929,
     1929
    ],
-   "rank": 284
+   "rank": 279
   },
   {
    "name": "PT Bank Central Asia Tbk",
@@ -20652,7 +20291,7 @@
    "marketCapUsd": 73725744303,
    "price": 6000,
    "currency": "IDR",
-   "changePct": -27.93,
+   "changePct": 1.7,
    "listingSince": "2004-06-08",
    "yearsHistory": 22.5,
    "spark": [
@@ -20711,7 +20350,7 @@
     6000,
     6000
    ],
-   "rank": 285
+   "rank": 280
   },
   {
    "name": "Norfolk Southern Corporation",
@@ -20724,7 +20363,7 @@
    "marketCapUsd": 73539502080,
    "price": 327.4,
    "currency": "USD",
-   "changePct": 12.88,
+   "changePct": 0.27,
    "listingSince": "1982-06-02",
    "yearsHistory": 44.5,
    "spark": [
@@ -20783,7 +20422,7 @@
     327.4,
     327.4
    ],
-   "rank": 286
+   "rank": 281
   },
   {
    "name": "SLB N.V.",
@@ -20796,7 +20435,7 @@
    "marketCapUsd": 73240584192,
    "price": 49.62,
    "currency": "USD",
-   "changePct": 39.15,
+   "changePct": 2.27,
    "listingSince": "1981-12-31",
    "yearsHistory": 44.9,
    "spark": [
@@ -20855,7 +20494,7 @@
     49.62,
     49.62
    ],
-   "rank": 287
+   "rank": 282
   },
   {
    "name": "FedEx Corporation",
@@ -20868,7 +20507,7 @@
    "marketCapUsd": 72976523264,
    "price": 311.6,
    "currency": "USD",
-   "changePct": 40.19,
+   "changePct": 0.88,
    "listingSince": "1978-04-12",
    "yearsHistory": 48.6,
    "spark": [
@@ -20927,7 +20566,7 @@
     311.6,
     311.6
    ],
-   "rank": 288
+   "rank": 283
   },
   {
    "name": "Freeport-McMoRan Inc.",
@@ -20940,7 +20579,7 @@
    "marketCapUsd": 72851701760,
    "price": 50.77,
    "currency": "USD",
-   "changePct": 20.45,
+   "changePct": 4.57,
    "listingSince": "1995-07-10",
    "yearsHistory": 31.4,
    "spark": [
@@ -20999,7 +20638,7 @@
     50.77,
     50.77
    ],
-   "rank": 289
+   "rank": 284
   },
   {
    "name": "Apollo Global Management, Inc.",
@@ -21012,7 +20651,7 @@
    "marketCapUsd": 72605491200,
    "price": 122.97,
    "currency": "USD",
-   "changePct": -5.6,
+   "changePct": 2.07,
    "listingSince": "2011-03-30",
    "yearsHistory": 15.7,
    "spark": [
@@ -21071,7 +20710,7 @@
     122.97,
     122.97
    ],
-   "rank": 290
+   "rank": 285
   },
   {
    "name": "Assicurazioni Generali S.p.A.",
@@ -21084,7 +20723,7 @@
    "marketCapUsd": 72525971295,
    "price": 44.19,
    "currency": "EUR",
-   "changePct": 29.89,
+   "changePct": 1.45,
    "listingSince": "1986-07-25",
    "yearsHistory": 40.3,
    "spark": [
@@ -21140,10 +20779,10 @@
     43.73,
     44.47,
     43.34,
-    43.56,
+    44.19,
     44.19
    ],
-   "rank": 291
+   "rank": 286
   },
   {
    "name": "Honeywell International Inc.",
@@ -21156,7 +20795,7 @@
    "marketCapUsd": 72510078976,
    "price": 228.48,
    "currency": "USD",
-   "changePct": 14.67,
+   "changePct": 1.5,
    "listingSince": "1962-01-02",
    "yearsHistory": 64.9,
    "spark": [
@@ -21215,7 +20854,7 @@
     228.48,
     228.48
    ],
-   "rank": 292
+   "rank": 287
   },
   {
    "name": "Lloyds Banking Group plc",
@@ -21228,7 +20867,7 @@
    "marketCapUsd": 72313784925,
    "price": 97.1,
    "currency": "GBp",
-   "changePct": 0.52,
+   "changePct": 0.96,
    "listingSince": "1995-12-28",
    "yearsHistory": 30.9,
    "spark": [
@@ -21284,10 +20923,10 @@
     95.88,
     98.6,
     94.74,
-    96.18,
+    97.1,
     97.1
    ],
-   "rank": 293
+   "rank": 288
   },
   {
    "name": "Ferrari N.V.",
@@ -21300,7 +20939,7 @@
    "marketCapUsd": 72160621997,
    "price": 376.65,
    "currency": "EUR",
-   "changePct": 11.53,
+   "changePct": 0.98,
    "listingSince": "2016-01-04",
    "yearsHistory": 10.9,
    "spark": [
@@ -21356,10 +20995,10 @@
     373.85,
     371.8,
     363.1,
-    373,
+    376.65,
     376.65
    ],
-   "rank": 294
+   "rank": 289
   },
   {
    "name": "General Motors Company",
@@ -21372,7 +21011,7 @@
    "marketCapUsd": 71870406656,
    "price": 85.2,
    "currency": "USD",
-   "changePct": 17.02,
+   "changePct": 1.44,
    "listingSince": "2010-11-18",
    "yearsHistory": 16,
    "spark": [
@@ -21431,7 +21070,7 @@
     85.2,
     85.2
    ],
-   "rank": 295
+   "rank": 290
   },
   {
    "name": "The Cigna Group",
@@ -21444,7 +21083,7 @@
    "marketCapUsd": 71704313856,
    "price": 272.12,
    "currency": "USD",
-   "changePct": -2.24,
+   "changePct": 0.26,
    "listingSince": "1982-03-31",
    "yearsHistory": 44.7,
    "spark": [
@@ -21503,7 +21142,7 @@
     272.12,
     272.12
    ],
-   "rank": 296
+   "rank": 291
   },
   {
    "name": "Merck KGaA",
@@ -21516,7 +21155,7 @@
    "marketCapUsd": 71697232375,
    "price": 150.75,
    "currency": "EUR",
-   "changePct": 30.18,
+   "changePct": 1.04,
    "listingSince": "1998-06-26",
    "yearsHistory": 28.4,
    "spark": [
@@ -21572,10 +21211,10 @@
     148.75,
     149.6,
     146.45,
-    149.2,
+    150.75,
     150.75
    ],
-   "rank": 297
+   "rank": 292
   },
   {
    "name": "Intuit Inc.",
@@ -21588,7 +21227,7 @@
    "marketCapUsd": 71647854592,
    "price": 271.94,
    "currency": "USD",
-   "changePct": -56.78,
+   "changePct": 0.08,
    "listingSince": "1993-03-12",
    "yearsHistory": 33.7,
    "spark": [
@@ -21647,7 +21286,7 @@
     271.94,
     271.94
    ],
-   "rank": 298
+   "rank": 293
   },
   {
    "name": "Ross Stores, Inc.",
@@ -21660,7 +21299,7 @@
    "marketCapUsd": 71624589312,
    "price": 224.21,
    "currency": "USD",
-   "changePct": 26.18,
+   "changePct": 0.43,
    "listingSince": "1985-08-08",
    "yearsHistory": 41.3,
    "spark": [
@@ -21719,7 +21358,7 @@
     224.21,
     224.21
    ],
-   "rank": 299
+   "rank": 294
   },
   {
    "name": "Kinder Morgan, Inc.",
@@ -21732,7 +21371,7 @@
    "marketCapUsd": 71442833408,
    "price": 32.07,
    "currency": "USD",
-   "changePct": 19,
+   "changePct": 1.2,
    "listingSince": "2011-02-11",
    "yearsHistory": 15.8,
    "spark": [
@@ -21791,7 +21430,7 @@
     32.07,
     32.07
    ],
-   "rank": 300
+   "rank": 295
   },
   {
    "name": "Barclays PLC",
@@ -21804,7 +21443,7 @@
    "marketCapUsd": 71408092316,
    "price": 411.05,
    "currency": "GBp",
-   "changePct": -4.4,
+   "changePct": 2.38,
    "listingSince": "1988-07-01",
    "yearsHistory": 38.4,
    "spark": [
@@ -21860,10 +21499,10 @@
     420.25,
     431.35,
     397.25,
-    401.5,
+    411.05,
     411.05
    ],
-   "rank": 301
+   "rank": 296
   },
   {
    "name": "Air Products and Chemicals, Inc.",
@@ -21876,7 +21515,7 @@
    "marketCapUsd": 71059234816,
    "price": 319.09,
    "currency": "USD",
-   "changePct": 23.22,
+   "changePct": 1.54,
    "listingSince": "1980-03-17",
    "yearsHistory": 46.7,
    "spark": [
@@ -21935,7 +21574,7 @@
     319.09,
     319.09
    ],
-   "rank": 302
+   "rank": 297
   },
   {
    "name": "DHL AG",
@@ -21948,7 +21587,7 @@
    "marketCapUsd": 70399561313,
    "price": 57.5,
    "currency": "EUR",
-   "changePct": 27.78,
+   "changePct": 0.98,
    "listingSince": "2000-11-20",
    "yearsHistory": 26,
    "spark": [
@@ -22004,10 +21643,10 @@
     58.02,
     60.9,
     57.1,
-    56.94,
+    57.5,
     57.5
    ],
-   "rank": 303
+   "rank": 298
   },
   {
    "name": "RELX PLC",
@@ -22020,7 +21659,7 @@
    "marketCapUsd": 70386722752,
    "price": 3100,
    "currency": "GBp",
-   "changePct": 2.14,
+   "changePct": -0.1,
    "listingSince": "1988-07-01",
    "yearsHistory": 38.4,
    "spark": [
@@ -22076,10 +21715,10 @@
     3016,
     3069,
     2976,
-    3103,
+    3100,
     3100
    ],
-   "rank": 304
+   "rank": 299
   },
   {
    "name": "Manulife Financial Corporation",
@@ -22092,7 +21731,7 @@
    "marketCapUsd": 70104007839,
    "price": 60.46,
    "currency": "CAD",
-   "changePct": 23.34,
+   "changePct": 0.63,
    "listingSince": "1999-09-30",
    "yearsHistory": 27.2,
    "spark": [
@@ -22151,7 +21790,7 @@
     60.46,
     60.46
    ],
-   "rank": 305
+   "rank": 300
   },
   {
    "name": "Engie SA",
@@ -22164,7 +21803,7 @@
    "marketCapUsd": 69534860982,
    "price": 25.02,
    "currency": "EUR",
-   "changePct": 15.03,
+   "changePct": 0.77,
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -22220,10 +21859,10 @@
     24.2,
     25.28,
     24.26,
-    24.83,
+    25.02,
     25.02
    ],
-   "rank": 306
+   "rank": 301
   },
   {
    "name": "American Electric Power Company, Inc.",
@@ -22236,7 +21875,7 @@
    "marketCapUsd": 69519679488,
    "price": 127.67,
    "currency": "USD",
-   "changePct": 4.03,
+   "changePct": 0.06,
    "listingSince": "1962-01-02",
    "yearsHistory": 64.9,
    "spark": [
@@ -22295,7 +21934,7 @@
     127.67,
     127.67
    ],
-   "rank": 307
+   "rank": 302
   },
   {
    "name": "Vinci SA",
@@ -22308,7 +21947,7 @@
    "marketCapUsd": 69442139147,
    "price": 115.4,
    "currency": "EUR",
-   "changePct": -5.64,
+   "changePct": 0.79,
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -22364,10 +22003,10 @@
     111.6,
     115.5,
     111,
-    114.5,
+    115.4,
     115.4
    ],
-   "rank": 308
+   "rank": 303
   },
   {
    "name": "ASE Technology Holding Co., Ltd.",
@@ -22380,7 +22019,7 @@
    "marketCapUsd": 68762391282,
    "price": 514,
    "currency": "TWD",
-   "changePct": 122.99,
+   "changePct": 0.59,
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -22439,7 +22078,7 @@
     514,
     514
    ],
-   "rank": 309
+   "rank": 304
   },
   {
    "name": "JAPAN POST BANK Co., Ltd.",
@@ -22452,7 +22091,7 @@
    "marketCapUsd": 67523543197,
    "price": 3009,
    "currency": "JPY",
-   "changePct": 60.05,
+   "changePct": 0.75,
    "listingSince": "2015-11-04",
    "yearsHistory": 11.1,
    "spark": [
@@ -22511,7 +22150,7 @@
     3009,
     3009
    ],
-   "rank": 310
+   "rank": 305
   },
   {
    "name": "Cencora, Inc.",
@@ -22524,7 +22163,7 @@
    "marketCapUsd": 67459170304,
    "price": 354.34,
    "currency": "USD",
-   "changePct": -3.85,
+   "changePct": 0.08,
    "listingSince": "1995-04-04",
    "yearsHistory": 31.7,
    "spark": [
@@ -22583,7 +22222,7 @@
     354.34,
     354.34
    ],
-   "rank": 311
+   "rank": 306
   },
   {
    "name": "The Allstate Corporation",
@@ -22596,7 +22235,7 @@
    "marketCapUsd": 67432468480,
    "price": 272.51,
    "currency": "USD",
-   "changePct": 27.42,
+   "changePct": 0.41,
    "listingSince": "1993-06-03",
    "yearsHistory": 33.5,
    "spark": [
@@ -22655,7 +22294,7 @@
     272.51,
     272.51
    ],
-   "rank": 312
+   "rank": 307
   },
   {
    "name": "W.W. Grainger, Inc.",
@@ -22668,7 +22307,7 @@
    "marketCapUsd": 67031773184,
    "price": 1431.87,
    "currency": "USD",
-   "changePct": 51.5,
+   "changePct": 1.13,
    "listingSince": "1973-02-21",
    "yearsHistory": 53.8,
    "spark": [
@@ -22727,7 +22366,7 @@
     1431.87,
     1431.87
    ],
-   "rank": 313
+   "rank": 308
   },
   {
    "name": "Kimberly-Clark Corporation",
@@ -22740,7 +22379,7 @@
    "marketCapUsd": 66958114816,
    "price": 109.11,
    "currency": "USD",
-   "changePct": 0.76,
+   "changePct": -0.31,
    "listingSince": "1980-03-17",
    "yearsHistory": 46.7,
    "spark": [
@@ -22799,7 +22438,7 @@
     109.11,
     109.11
    ],
-   "rank": 314
+   "rank": 309
   },
   {
    "name": "AB Volvo (publ)",
@@ -22812,7 +22451,7 @@
    "marketCapUsd": 66072224753,
    "price": 333.6,
    "currency": "SEK",
-   "changePct": 17.05,
+   "changePct": 2.39,
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -22868,10 +22507,10 @@
     314.8,
     324.2,
     314,
-    325.8,
+    333.6,
     333.6
    ],
-   "rank": 315
+   "rank": 310
   },
   {
    "name": "CSL Limited",
@@ -22884,7 +22523,7 @@
    "marketCapUsd": 66030105725,
    "price": 206.88,
    "currency": "AUD",
-   "changePct": 11.12,
+   "changePct": -0.93,
    "listingSince": "1994-05-31",
    "yearsHistory": 32.5,
    "spark": [
@@ -22943,7 +22582,7 @@
     206.88,
     206.88
    ],
-   "rank": 316
+   "rank": 311
   },
   {
    "name": "TC Energy Corporation",
@@ -22956,7 +22595,7 @@
    "marketCapUsd": 65692462345,
    "price": 89.84,
    "currency": "CAD",
-   "changePct": 18.49,
+   "changePct": 0.19,
    "listingSince": "1995-01-12",
    "yearsHistory": 31.9,
    "spark": [
@@ -23015,7 +22654,7 @@
     89.84,
     89.84
    ],
-   "rank": 317
+   "rank": 312
   },
   {
    "name": "Nintendo Co., Ltd.",
@@ -23028,7 +22667,7 @@
    "marketCapUsd": 65617459465,
    "price": 9034,
    "currency": "JPY",
-   "changePct": -31.4,
+   "changePct": -0.53,
    "listingSince": "2001-01-04",
    "yearsHistory": 25.9,
    "spark": [
@@ -23087,7 +22726,7 @@
     9034,
     9034
    ],
-   "rank": 318
+   "rank": 313
   },
   {
    "name": "Boston Scientific Corporation",
@@ -23100,7 +22739,7 @@
    "marketCapUsd": 65588666368,
    "price": 45.25,
    "currency": "USD",
-   "changePct": -55.18,
+   "changePct": 0.29,
    "listingSince": "1992-05-19",
    "yearsHistory": 34.5,
    "spark": [
@@ -23159,7 +22798,7 @@
     45.25,
     45.25
    ],
-   "rank": 319
+   "rank": 314
   },
   {
    "name": "London Stock Exchange Group plc",
@@ -23172,7 +22811,7 @@
    "marketCapUsd": 65458739621,
    "price": 10470,
    "currency": "GBp",
-   "changePct": 18.14,
+   "changePct": 1.5,
    "listingSince": "2001-07-20",
    "yearsHistory": 25.4,
    "spark": [
@@ -23228,10 +22867,10 @@
     9462,
     9756,
     9662,
-    10315,
+    10470,
     10470
    ],
-   "rank": 320
+   "rank": 315
   },
   {
    "name": "Cardinal Health, Inc.",
@@ -23244,7 +22883,7 @@
    "marketCapUsd": 65379311616,
    "price": 282.86,
    "currency": "USD",
-   "changePct": 32.71,
+   "changePct": -0.02,
    "listingSince": "1983-08-04",
    "yearsHistory": 43.3,
    "spark": [
@@ -23303,7 +22942,7 @@
     282.86,
     282.86
    ],
-   "rank": 321
+   "rank": 316
   },
   {
    "name": "CRH plc",
@@ -23316,7 +22955,7 @@
    "marketCapUsd": 65265786880,
    "price": 98.11,
    "currency": "USD",
-   "changePct": -18.01,
+   "changePct": 0.83,
    "listingSince": "1989-07-13",
    "yearsHistory": 37.4,
    "spark": [
@@ -23375,7 +23014,7 @@
     98.11,
     98.11
    ],
-   "rank": 322
+   "rank": 317
   },
   {
    "name": "KDDI Corporation",
@@ -23388,7 +23027,7 @@
    "marketCapUsd": 64701612845,
    "price": 2786.5,
    "currency": "JPY",
-   "changePct": 3.28,
+   "changePct": -0.64,
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -23447,7 +23086,7 @@
     2786.5,
     2786.5
    ],
-   "rank": 323
+   "rank": 318
   },
   {
    "name": "Japan Tobacco Inc.",
@@ -23460,7 +23099,7 @@
    "marketCapUsd": 64583384747,
    "price": 5774,
    "currency": "JPY",
-   "changePct": -1.85,
+   "changePct": 4.47,
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -23519,7 +23158,7 @@
     5774,
     5774
    ],
-   "rank": 324
+   "rank": 319
   },
   {
    "name": "United Rentals, Inc.",
@@ -23532,7 +23171,7 @@
    "marketCapUsd": 64538755072,
    "price": 1042.35,
    "currency": "USD",
-   "changePct": 27.9,
+   "changePct": 2.62,
    "listingSince": "1997-12-18",
    "yearsHistory": 28.9,
    "spark": [
@@ -23591,7 +23230,7 @@
     1042.35,
     1042.35
    ],
-   "rank": 325
+   "rank": 320
   },
   {
    "name": "Shin-Etsu Chemical Co., Ltd.",
@@ -23604,7 +23243,7 @@
    "marketCapUsd": 64517324459,
    "price": 5640,
    "currency": "JPY",
-   "changePct": 21.45,
+   "changePct": 2.25,
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -23663,7 +23302,7 @@
     5640,
     5640
    ],
-   "rank": 326
+   "rank": 321
   },
   {
    "name": "Digital Realty Trust, Inc.",
@@ -23676,7 +23315,7 @@
    "marketCapUsd": 64355078144,
    "price": 167.16,
    "currency": "USD",
-   "changePct": 5.19,
+   "changePct": 0.44,
    "listingSince": "2004-10-29",
    "yearsHistory": 22.1,
    "spark": [
@@ -23735,7 +23374,7 @@
     167.16,
     167.16
    ],
-   "rank": 327
+   "rank": 322
   },
   {
    "name": "TransDigm Group Incorporated",
@@ -23748,7 +23387,7 @@
    "marketCapUsd": 64160522240,
    "price": 1175.32,
    "currency": "USD",
-   "changePct": -13.26,
+   "changePct": 2.14,
    "listingSince": "2006-03-15",
    "yearsHistory": 20.7,
    "spark": [
@@ -23807,7 +23446,7 @@
     1175.32,
     1175.32
    ],
-   "rank": 328
+   "rank": 323
   },
   {
    "name": "Industrial Bank Co., Ltd.",
@@ -23820,7 +23459,7 @@
    "marketCapUsd": 64029069273,
    "price": 20.13,
    "currency": "CNY",
-   "changePct": -5.89,
+   "changePct": -2,
    "listingSince": "2007-02-05",
    "yearsHistory": 19.8,
    "spark": [
@@ -23879,7 +23518,7 @@
     20.13,
     20.13
    ],
-   "rank": 329
+   "rank": 324
   },
   {
    "name": "MetLife, Inc.",
@@ -23892,7 +23531,7 @@
    "marketCapUsd": 63516643328,
    "price": 101.07,
    "currency": "USD",
-   "changePct": 32.41,
+   "changePct": 1.29,
    "listingSince": "2000-04-05",
    "yearsHistory": 26.6,
    "spark": [
@@ -23951,7 +23590,7 @@
     101.07,
     101.07
    ],
-   "rank": 330
+   "rank": 325
   },
   {
    "name": "Public Storage",
@@ -23964,7 +23603,7 @@
    "marketCapUsd": 63190458368,
    "price": 338.2,
    "currency": "USD",
-   "changePct": 23.34,
+   "changePct": 0.07,
    "listingSince": "1980-11-18",
    "yearsHistory": 46,
    "spark": [
@@ -24023,7 +23662,7 @@
     338.2,
     338.2
    ],
-   "rank": 331
+   "rank": 326
   },
   {
    "name": "Aflac Incorporated",
@@ -24036,7 +23675,7 @@
    "marketCapUsd": 63032725504,
    "price": 127.44,
    "currency": "USD",
-   "changePct": 15.28,
+   "changePct": -0.06,
    "listingSince": "1980-03-17",
    "yearsHistory": 46.7,
    "spark": [
@@ -24095,7 +23734,7 @@
     127.44,
     127.44
    ],
-   "rank": 332
+   "rank": 327
   },
   {
    "name": "TE Connectivity plc",
@@ -24108,7 +23747,7 @@
    "marketCapUsd": 62447931392,
    "price": 217.82,
    "currency": "USD",
-   "changePct": -3.07,
+   "changePct": 3,
    "listingSince": "2007-06-14",
    "yearsHistory": 19.5,
    "spark": [
@@ -24167,7 +23806,7 @@
     217.82,
     217.82
    ],
-   "rank": 333
+   "rank": 328
   },
   {
    "name": "Deutsche Börse AG",
@@ -24180,7 +23819,7 @@
    "marketCapUsd": 62335248462,
    "price": 319.8,
    "currency": "EUR",
-   "changePct": 41.82,
+   "changePct": 0.82,
    "listingSince": "2001-02-05",
    "yearsHistory": 25.8,
    "spark": [
@@ -24236,10 +23875,10 @@
     320,
     330.4,
     315.1,
-    317.2,
+    319.8,
     319.8
    ],
-   "rank": 334
+   "rank": 329
   },
   {
    "name": "Cheniere Energy, Inc.",
@@ -24252,7 +23891,7 @@
    "marketCapUsd": 62290366464,
    "price": 305.04,
    "currency": "USD",
-   "changePct": 48.23,
+   "changePct": 1.01,
    "listingSince": "1994-04-04",
    "yearsHistory": 32.7,
    "spark": [
@@ -24311,7 +23950,7 @@
     305.04,
     305.04
    ],
-   "rank": 335
+   "rank": 330
   },
   {
    "name": "NatWest Group plc",
@@ -24324,7 +23963,7 @@
    "marketCapUsd": 62012398002,
    "price": 600,
    "currency": "GBp",
-   "changePct": -5.12,
+   "changePct": 1.49,
    "listingSince": "1988-07-01",
    "yearsHistory": 38.4,
    "spark": [
@@ -24380,10 +24019,10 @@
     587.4,
     600,
     575.2,
-    591.2,
+    600,
     600
    ],
-   "rank": 336
+   "rank": 331
   },
   {
    "name": "Infineon Technologies AG",
@@ -24396,7 +24035,7 @@
    "marketCapUsd": 61877002585,
    "price": 43.49,
    "currency": "EUR",
-   "changePct": 21.79,
+   "changePct": 2.68,
    "listingSince": "2000-03-13",
    "yearsHistory": 26.7,
    "spark": [
@@ -24452,10 +24091,10 @@
     45.76,
     49.88,
     45.44,
-    42.35,
+    43.49,
     43.49
    ],
-   "rank": 337
+   "rank": 332
   },
   {
    "name": "Monolithic Power Systems, Inc.",
@@ -24468,7 +24107,7 @@
    "marketCapUsd": 61692497920,
    "price": 1265.02,
    "currency": "USD",
-   "changePct": 36.77,
+   "changePct": 5.89,
    "listingSince": "2004-11-19",
    "yearsHistory": 22,
    "spark": [
@@ -24527,7 +24166,7 @@
     1265.02,
     1265.02
    ],
-   "rank": 338
+   "rank": 333
   },
   {
    "name": "Deutsche Bank Aktiengesellschaft",
@@ -24540,7 +24179,7 @@
    "marketCapUsd": 61616714734,
    "price": 30.38,
    "currency": "EUR",
-   "changePct": -0.54,
+   "changePct": 1.9,
    "listingSince": "1996-11-18",
    "yearsHistory": 30,
    "spark": [
@@ -24596,10 +24235,10 @@
     31.56,
     33.19,
     29.13,
-    29.82,
+    30.38,
     30.38
    ],
-   "rank": 339
+   "rank": 334
   },
   {
    "name": "BOC Hong Kong (Holdings) Limited",
@@ -24612,7 +24251,7 @@
    "marketCapUsd": 61566565971,
    "price": 45.6,
    "currency": "HKD",
-   "changePct": 21.54,
+   "changePct": -0.17,
    "listingSince": "2002-07-25",
    "yearsHistory": 24.3,
    "spark": [
@@ -24671,7 +24310,7 @@
     45.6,
     45.6
    ],
-   "rank": 340
+   "rank": 335
   },
   {
    "name": "CITIC Securities Company Limited",
@@ -24684,7 +24323,7 @@
    "marketCapUsd": 61502710904,
    "price": 26.19,
    "currency": "CNY",
-   "changePct": -5.04,
+   "changePct": 5.95,
    "listingSince": "2003-01-06",
    "yearsHistory": 23.9,
    "spark": [
@@ -24743,7 +24382,7 @@
     26.19,
     26.19
    ],
-   "rank": 341
+   "rank": 336
   },
   {
    "name": "Fastenal Company",
@@ -24756,7 +24395,7 @@
    "marketCapUsd": 61277372416,
    "price": 53.41,
    "currency": "USD",
-   "changePct": 32.53,
+   "changePct": 0.91,
    "listingSince": "1987-08-20",
    "yearsHistory": 39.3,
    "spark": [
@@ -24815,7 +24454,7 @@
     53.41,
     53.41
    ],
-   "rank": 342
+   "rank": 337
   },
   {
    "name": "Larsen & Toubro Limited",
@@ -24828,7 +24467,7 @@
    "marketCapUsd": 61050594735,
    "price": 4108.5,
    "currency": "INR",
-   "changePct": 0.67,
+   "changePct": -0.57,
    "listingSince": "2002-07-01",
    "yearsHistory": 24.4,
    "spark": [
@@ -24887,7 +24526,7 @@
     4108.5,
     4108.5
    ],
-   "rank": 343
+   "rank": 338
   },
   {
    "name": "Edwards Lifesciences Corporation",
@@ -24900,7 +24539,7 @@
    "marketCapUsd": 60949999616,
    "price": 106,
    "currency": "USD",
-   "changePct": 22.19,
+   "changePct": -0.34,
    "listingSince": "2000-03-27",
    "yearsHistory": 26.7,
    "spark": [
@@ -24959,7 +24598,7 @@
     106,
     106
    ],
-   "rank": 344
+   "rank": 339
   },
   {
    "name": "Nasdaq, Inc.",
@@ -24972,7 +24611,7 @@
    "marketCapUsd": 60568633344,
    "price": 109.14,
    "currency": "USD",
-   "changePct": 21.29,
+   "changePct": 1.93,
    "listingSince": "2002-07-01",
    "yearsHistory": 24.4,
    "spark": [
@@ -25031,7 +24670,7 @@
     109.14,
     109.14
    ],
-   "rank": 345
+   "rank": 340
   },
   {
    "name": "UCB SA",
@@ -25044,7 +24683,7 @@
    "marketCapUsd": 60379796322,
    "price": 289.5,
    "currency": "EUR",
-   "changePct": 21.38,
+   "changePct": 0.8,
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -25100,10 +24739,10 @@
     290.9,
     296.5,
     279.6,
-    287.2,
+    289.5,
     289.5
    ],
-   "rank": 346
+   "rank": 341
   },
   {
    "name": "Mitsubishi Electric Corporation",
@@ -25116,7 +24755,7 @@
    "marketCapUsd": 60324425132,
    "price": 4678,
    "currency": "JPY",
-   "changePct": 10.67,
+   "changePct": 4.96,
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -25175,7 +24814,7 @@
     4678,
     4678
    ],
-   "rank": 347
+   "rank": 342
   },
   {
    "name": "Nordea Bank Abp",
@@ -25188,7 +24827,7 @@
    "marketCapUsd": 60197005177,
    "price": 16.215,
    "currency": "EUR",
-   "changePct": 6.08,
+   "changePct": 0.87,
    "listingSince": "2000-01-25",
    "yearsHistory": 26.8,
    "spark": [
@@ -25244,10 +24883,10 @@
     16.36,
     17.14,
     16.22,
-    16.08,
+    16.22,
     16.22
    ],
-   "rank": 348
+   "rank": 343
   },
   {
    "name": "Targa Resources Corp.",
@@ -25260,7 +24899,7 @@
    "marketCapUsd": 60193128448,
    "price": 280.55,
    "currency": "USD",
-   "changePct": 62.05,
+   "changePct": -1.74,
    "listingSince": "2010-12-07",
    "yearsHistory": 16,
    "spark": [
@@ -25319,7 +24958,7 @@
     280.55,
     280.55
    ],
-   "rank": 349
+   "rank": 344
   },
   {
    "name": "Dominion Energy, Inc.",
@@ -25332,7 +24971,7 @@
    "marketCapUsd": 59757723648,
    "price": 67.94,
    "currency": "USD",
-   "changePct": 8.63,
+   "changePct": -0.07,
    "listingSince": "1980-03-17",
    "yearsHistory": 46.7,
    "spark": [
@@ -25391,7 +25030,7 @@
     67.94,
     67.94
    ],
-   "rank": 350
+   "rank": 345
   },
   {
    "name": "Becton, Dickinson and Company",
@@ -25404,7 +25043,7 @@
    "marketCapUsd": 59469119488,
    "price": 219.36,
    "currency": "USD",
-   "changePct": 43.9,
+   "changePct": -0.85,
    "listingSince": "1973-02-21",
    "yearsHistory": 53.8,
    "spark": [
@@ -25463,7 +25102,7 @@
     219.36,
     219.36
    ],
-   "rank": 351
+   "rank": 346
   },
   {
    "name": "Barrick Mining Corporation",
@@ -25476,7 +25115,7 @@
    "marketCapUsd": 59420285742,
    "price": 51.98,
    "currency": "CAD",
-   "changePct": -9.6,
+   "changePct": 4.29,
    "listingSince": "1995-01-12",
    "yearsHistory": 31.9,
    "spark": [
@@ -25535,7 +25174,79 @@
     51.98,
     51.98
    ],
-   "rank": 352
+   "rank": 347
+  },
+  {
+   "name": "Saudi Arabian Mining Company (Maaden)",
+   "symbol": "1211.SR",
+   "exchangeCode": "SAU",
+   "exchange": "Saudi Exchange (Tadawul)",
+   "country": "Saudi Arabia",
+   "sector": "Basic Materials",
+   "industry": "Other Industrial Metals & Mining",
+   "marketCapUsd": 59350826218,
+   "price": 57.35,
+   "currency": "SAR",
+   "changePct": 2.96,
+   "listingSince": "2010-03-03",
+   "yearsHistory": 16.7,
+   "spark": [
+    59.65,
+    58.95,
+    58.3,
+    60.4,
+    62.3,
+    59.6,
+    64.45,
+    72.35,
+    77.65,
+    69.95,
+    73.6,
+    73,
+    70.8,
+    69,
+    71.7,
+    69.5,
+    69.55,
+    63.7,
+    65.7,
+    69.85,
+    70.3,
+    68,
+    67.25,
+    66.5,
+    62.7,
+    62.15,
+    63.15,
+    61.15,
+    62.05,
+    63.5,
+    60.45,
+    58.9,
+    58.8,
+    57.3,
+    58.2,
+    58.8,
+    61.6,
+    64.45,
+    69.5,
+    67.4,
+    66.8,
+    63.9,
+    62.9,
+    62.1,
+    62.95,
+    62,
+    60.3,
+    52.1,
+    54.9,
+    58.25,
+    58.55,
+    54.2,
+    55.7,
+    57.35
+   ],
+   "rank": 348
   },
   {
    "name": "Wheaton Precious Metals Corp.",
@@ -25548,7 +25259,7 @@
    "marketCapUsd": 59203466070,
    "price": 185.71,
    "currency": "CAD",
-   "changePct": 24.28,
+   "changePct": 4.31,
    "listingSince": "2004-12-01",
    "yearsHistory": 22,
    "spark": [
@@ -25607,7 +25318,7 @@
     185.71,
     185.71
    ],
-   "rank": 353
+   "rank": 349
   },
   {
    "name": "Cummins Inc.",
@@ -25620,7 +25331,7 @@
    "marketCapUsd": 59068919808,
    "price": 431.16,
    "currency": "USD",
-   "changePct": -13.27,
+   "changePct": 2.48,
    "listingSince": "1973-02-21",
    "yearsHistory": 53.8,
    "spark": [
@@ -25679,7 +25390,7 @@
     431.16,
     431.16
    ],
-   "rank": 354
+   "rank": 350
   },
   {
    "name": "Wesfarmers Limited",
@@ -25692,7 +25403,7 @@
    "marketCapUsd": 59000751725,
    "price": 78.12,
    "currency": "AUD",
-   "changePct": -4.03,
+   "changePct": 0.62,
    "listingSince": "1988-01-28",
    "yearsHistory": 38.8,
    "spark": [
@@ -25751,7 +25462,7 @@
     78.12,
     78.12
    ],
-   "rank": 355
+   "rank": 351
   },
   {
    "name": "Luxshare Precision Industry Co., Ltd.",
@@ -25761,10 +25472,10 @@
    "country": "China",
    "sector": "Technology",
    "industry": "Electronic Components",
-   "marketCapUsd": 58904939594,
+   "marketCapUsd": 58907653285,
    "price": 50.6,
    "currency": "CNY",
-   "changePct": -11.17,
+   "changePct": 9.05,
    "listingSince": "2010-09-15",
    "yearsHistory": 16.2,
    "spark": [
@@ -25823,7 +25534,7 @@
     50.6,
     50.6
    ],
-   "rank": 356
+   "rank": 352
   },
   {
    "name": "Great-West Lifeco Inc.",
@@ -25836,7 +25547,7 @@
    "marketCapUsd": 58878627558,
    "price": 94.02,
    "currency": "CAD",
-   "changePct": 44.49,
+   "changePct": 0.22,
    "listingSince": "2002-07-08",
    "yearsHistory": 24.4,
    "spark": [
@@ -25895,7 +25606,7 @@
     94.02,
     94.02
    ],
-   "rank": 357
+   "rank": 353
   },
   {
    "name": "Hong Kong Exchanges and Clearing Limited",
@@ -25908,7 +25619,7 @@
    "marketCapUsd": 58657352545,
    "price": 363.4,
    "currency": "HKD",
-   "changePct": -11.75,
+   "changePct": 3.42,
    "listingSince": "2000-06-27",
    "yearsHistory": 26.4,
    "spark": [
@@ -25967,79 +25678,7 @@
     363.4,
     363.4
    ],
-   "rank": 358
-  },
-  {
-   "name": "Macquarie Group Limited",
-   "symbol": "MQG.AX",
-   "exchangeCode": "ASX",
-   "exchange": "Australian Securities Exchange",
-   "country": "Australia",
-   "sector": "Financial Services",
-   "industry": "Capital Markets",
-   "marketCapUsd": 58499075713,
-   "price": 230.77,
-   "currency": "AUD",
-   "changePct": 17.44,
-   "listingSince": "1996-07-31",
-   "yearsHistory": 30.3,
-   "spark": [
-    197.04,
-    195.79,
-    201.57,
-    200.58,
-    205.03,
-    203.73,
-    206.08,
-    211.86,
-    210.41,
-    212.18,
-    207.83,
-    216.17,
-    219.39,
-    213.48,
-    200.3,
-    195.33,
-    194.99,
-    201.42,
-    205.59,
-    225,
-    239.88,
-    232.28,
-    238.19,
-    239.23,
-    242.96,
-    240.2,
-    238.55,
-    236.42,
-    242.44,
-    249.82,
-    249.36,
-    251.65,
-    254.49,
-    258.41,
-    255.04,
-    253.09,
-    264.45,
-    261.9,
-    248.43,
-    251.78,
-    251.87,
-    245.25,
-    238.62,
-    239.53,
-    245.63,
-    248.37,
-    249.35,
-    247.04,
-    252.44,
-    248.86,
-    244.17,
-    220.03,
-    230.77,
-    230.77
-   ],
-   "rank": 359
+   "rank": 354
   },
   {
    "name": "Truist Financial Corporation",
@@ -26052,7 +25691,7 @@
    "marketCapUsd": 58126688256,
    "price": 48.5,
    "currency": "USD",
-   "changePct": 4.89,
+   "changePct": 1.27,
    "listingSince": "1980-03-18",
    "yearsHistory": 46.7,
    "spark": [
@@ -26111,7 +25750,7 @@
     48.5,
     48.5
    ],
-   "rank": 360
+   "rank": 355
   },
   {
    "name": "Mitsubishi Heavy Industries, Ltd.",
@@ -26124,7 +25763,7 @@
    "marketCapUsd": 58089473468,
    "price": 2743,
    "currency": "JPY",
-   "changePct": -29.34,
+   "changePct": 4.62,
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -26183,7 +25822,7 @@
     2743,
     2743
    ],
-   "rank": 361
+   "rank": 356
   },
   {
    "name": "Fubon Financial Holding Co., Ltd.",
@@ -26196,7 +25835,7 @@
    "marketCapUsd": 57969993292,
    "price": 140,
    "currency": "TWD",
-   "changePct": 49.09,
+   "changePct": 1.08,
    "listingSince": "2001-12-20",
    "yearsHistory": 24.9,
    "spark": [
@@ -26255,7 +25894,7 @@
     140,
     140
    ],
-   "rank": 362
+   "rank": 357
   },
   {
    "name": "Nan Ya Plastics Corporation",
@@ -26268,7 +25907,7 @@
    "marketCapUsd": 57913240820,
    "price": 241,
    "currency": "TWD",
-   "changePct": 328.83,
+   "changePct": -1.23,
    "listingSince": "2000-01-04",
    "yearsHistory": 26.9,
    "spark": [
@@ -26327,79 +25966,7 @@
     241,
     241
    ],
-   "rank": 363
-  },
-  {
-   "name": "The Saudi National Bank",
-   "symbol": "1180.SR",
-   "exchangeCode": "SAU",
-   "exchange": "Saudi Exchange (Tadawul)",
-   "country": "Saudi Arabia",
-   "sector": "Financial Services",
-   "industry": "Banks - Regional",
-   "marketCapUsd": 57911115648,
-   "price": 36.6,
-   "currency": "SAR",
-   "changePct": -0.11,
-   "listingSince": "2014-11-12",
-   "yearsHistory": 12,
-   "spark": [
-    36.74,
-    37.28,
-    37.58,
-    36.7,
-    37.7,
-    37.18,
-    40.34,
-    42,
-    43,
-    44.2,
-    44,
-    43.14,
-    41.9,
-    39.9,
-    40.84,
-    39.9,
-    40.32,
-    41.68,
-    42.18,
-    42.8,
-    41.88,
-    39.94,
-    39.76,
-    40.08,
-    38.5,
-    39.4,
-    39.5,
-    38.84,
-    40.76,
-    41.34,
-    39.5,
-    39,
-    38.36,
-    38.16,
-    39.92,
-    39.2,
-    41.1,
-    41.3,
-    42.4,
-    42.88,
-    42.28,
-    41.22,
-    40.2,
-    41.14,
-    39.7,
-    37.46,
-    37.58,
-    34.1,
-    36.06,
-    37.6,
-    39,
-    36.8,
-    36.6,
-    36.6
-   ],
-   "rank": 364
+   "rank": 358
   },
   {
    "name": "Murata Manufacturing Co., Ltd.",
@@ -26412,7 +25979,7 @@
    "marketCapUsd": 57900111652,
    "price": 5087,
    "currency": "JPY",
-   "changePct": 57.54,
+   "changePct": 5.47,
    "listingSince": "2001-01-04",
    "yearsHistory": 25.9,
    "spark": [
@@ -26471,7 +26038,7 @@
     5087,
     5087
    ],
-   "rank": 365
+   "rank": 359
   },
   {
    "name": "PACCAR Inc",
@@ -26484,7 +26051,7 @@
    "marketCapUsd": 57899794432,
    "price": 109.97,
    "currency": "USD",
-   "changePct": 4.78,
+   "changePct": 1.87,
    "listingSince": "1980-03-17",
    "yearsHistory": 46.7,
    "spark": [
@@ -26543,7 +26110,79 @@
     109.97,
     109.97
    ],
-   "rank": 366
+   "rank": 360
+  },
+  {
+   "name": "The Saudi National Bank",
+   "symbol": "1180.SR",
+   "exchangeCode": "SAU",
+   "exchange": "Saudi Exchange (Tadawul)",
+   "country": "Saudi Arabia",
+   "sector": "Financial Services",
+   "industry": "Banks - Regional",
+   "marketCapUsd": 57847832435,
+   "price": 36.56,
+   "currency": "SAR",
+   "changePct": -0.11,
+   "listingSince": "2014-11-12",
+   "yearsHistory": 12,
+   "spark": [
+    36.74,
+    37.28,
+    37.58,
+    36.7,
+    37.7,
+    37.18,
+    40.34,
+    42,
+    43,
+    44.2,
+    44,
+    43.14,
+    41.9,
+    39.9,
+    40.84,
+    39.9,
+    40.32,
+    41.68,
+    42.18,
+    42.8,
+    41.88,
+    39.94,
+    39.76,
+    40.08,
+    38.5,
+    39.4,
+    39.5,
+    38.84,
+    40.76,
+    41.34,
+    39.5,
+    39,
+    38.36,
+    38.16,
+    39.92,
+    39.2,
+    41.1,
+    41.3,
+    42.4,
+    42.88,
+    42.28,
+    41.22,
+    40.2,
+    41.14,
+    39.7,
+    37.46,
+    37.58,
+    34.1,
+    36.06,
+    37.6,
+    39,
+    36.8,
+    36.6,
+    36.56
+   ],
+   "rank": 361
   },
   {
    "name": "Loblaw Companies Limited",
@@ -26556,7 +26195,7 @@
    "marketCapUsd": 57833249458,
    "price": 71.74,
    "currency": "CAD",
-   "changePct": 14.42,
+   "changePct": -1.17,
    "listingSince": "1995-01-12",
    "yearsHistory": 31.9,
    "spark": [
@@ -26615,7 +26254,7 @@
     71.74,
     71.74
    ],
-   "rank": 367
+   "rank": 362
   },
   {
    "name": "Nucor Corporation",
@@ -26628,7 +26267,7 @@
    "marketCapUsd": 57754419200,
    "price": 256.75,
    "currency": "USD",
-   "changePct": 61.35,
+   "changePct": 3.39,
    "listingSince": "1980-03-17",
    "yearsHistory": 46.7,
    "spark": [
@@ -26687,7 +26326,7 @@
     256.75,
     256.75
    ],
-   "rank": 368
+   "rank": 363
   },
   {
    "name": "Realty Income Corporation",
@@ -26700,7 +26339,7 @@
    "marketCapUsd": 57707106304,
    "price": 60.51,
    "currency": "USD",
-   "changePct": 5.9,
+   "changePct": 0.43,
    "listingSince": "1994-10-18",
    "yearsHistory": 32.1,
    "spark": [
@@ -26759,7 +26398,7 @@
     60.51,
     60.51
    ],
-   "rank": 369
+   "rank": 364
   },
   {
    "name": "NAURA Technology Group Co., Ltd.",
@@ -26772,7 +26411,7 @@
    "marketCapUsd": 57701414840,
    "price": 527.38,
    "currency": "CNY",
-   "changePct": 24.97,
+   "changePct": 10,
    "listingSince": "2010-03-16",
    "yearsHistory": 16.7,
    "spark": [
@@ -26831,79 +26470,7 @@
     527.38,
     527.38
    ],
-   "rank": 370
-  },
-  {
-   "name": "Saudi Arabian Mining Company (Maaden)",
-   "symbol": "1211.SR",
-   "exchangeCode": "SAU",
-   "exchange": "Saudi Exchange (Tadawul)",
-   "country": "Saudi Arabia",
-   "sector": "Basic Materials",
-   "industry": "Other Industrial Metals & Mining",
-   "marketCapUsd": 57643262722,
-   "price": 55.7,
-   "currency": "SAR",
-   "changePct": -9.94,
-   "listingSince": "2010-03-03",
-   "yearsHistory": 16.7,
-   "spark": [
-    59.65,
-    58.95,
-    58.3,
-    60.4,
-    62.3,
-    59.6,
-    64.45,
-    72.35,
-    77.65,
-    69.95,
-    73.6,
-    73,
-    70.8,
-    69,
-    71.7,
-    69.5,
-    69.55,
-    63.7,
-    65.7,
-    69.85,
-    70.3,
-    68,
-    67.25,
-    66.5,
-    62.7,
-    62.15,
-    63.15,
-    61.15,
-    62.05,
-    63.5,
-    60.45,
-    58.9,
-    58.8,
-    57.3,
-    58.2,
-    58.8,
-    61.6,
-    64.45,
-    69.5,
-    67.4,
-    66.8,
-    63.9,
-    62.9,
-    62.1,
-    62.95,
-    62,
-    60.3,
-    52.1,
-    54.9,
-    58.25,
-    58.55,
-    54.2,
-    55.7,
-    55.7
-   ],
-   "rank": 371
+   "rank": 365
   },
   {
    "name": "MPLX LP",
@@ -26916,7 +26483,7 @@
    "marketCapUsd": 57317068800,
    "price": 56.58,
    "currency": "USD",
-   "changePct": 5.48,
+   "changePct": 0.53,
    "listingSince": "2012-10-26",
    "yearsHistory": 14.1,
    "spark": [
@@ -26975,7 +26542,7 @@
     56.58,
     56.58
    ],
-   "rank": 372
+   "rank": 366
   },
   {
    "name": "Bayer Aktiengesellschaft",
@@ -26988,9 +26555,9 @@
    "marketCapUsd": 56807250120,
    "price": 52.86,
    "currency": "EUR",
-   "changePct": 72.63,
+   "changePct": 0.08,
    "listingSince": "1996-12-16",
-   "yearsHistory": 29.9,
+   "yearsHistory": 30,
    "spark": [
     30.49,
     33.31,
@@ -27044,10 +26611,10 @@
     55.58,
     56.52,
     53.36,
-    52.82,
+    52.86,
     52.86
    ],
-   "rank": 373
+   "rank": 367
   },
   {
    "name": "IDEXX Laboratories, Inc.",
@@ -27060,7 +26627,7 @@
    "marketCapUsd": 56665444352,
    "price": 719.23,
    "currency": "USD",
-   "changePct": -4.86,
+   "changePct": 1.38,
    "listingSince": "1991-06-21",
    "yearsHistory": 35.4,
    "spark": [
@@ -27119,7 +26686,7 @@
     719.23,
     719.23
    ],
-   "rank": 374
+   "rank": 368
   },
   {
    "name": "Imperial Oil Limited",
@@ -27132,7 +26699,7 @@
    "marketCapUsd": 56421259352,
    "price": 170.3,
    "currency": "CAD",
-   "changePct": 22.06,
+   "changePct": 0.59,
    "listingSince": "1995-01-12",
    "yearsHistory": 31.9,
    "spark": [
@@ -27191,7 +26758,7 @@
     170.3,
     170.3
    ],
-   "rank": 375
+   "rank": 369
   },
   {
    "name": "Hewlett Packard Enterprise Company",
@@ -27204,7 +26771,7 @@
    "marketCapUsd": 56272158720,
    "price": 42.76,
    "currency": "USD",
-   "changePct": 98.61,
+   "changePct": 4.75,
    "listingSince": "2015-10-19",
    "yearsHistory": 11.1,
    "spark": [
@@ -27263,7 +26830,7 @@
     42.76,
     42.76
    ],
-   "rank": 376
+   "rank": 370
   },
   {
    "name": "Lonza Group AG",
@@ -27276,7 +26843,7 @@
    "marketCapUsd": 56129375465,
    "price": 671.6,
    "currency": "CHF",
-   "changePct": 22.82,
+   "changePct": 0.57,
    "listingSince": "1999-11-01",
    "yearsHistory": 27.1,
    "spark": [
@@ -27332,10 +26899,10 @@
     663.4,
     666,
     651.2,
-    667.8,
+    671.6,
     671.6
    ],
-   "rank": 377
+   "rank": 371
   },
   {
    "name": "Delta Air Lines, Inc.",
@@ -27348,7 +26915,7 @@
    "marketCapUsd": 55804129280,
    "price": 84.82,
    "currency": "USD",
-   "changePct": 31.97,
+   "changePct": 2.25,
    "listingSince": "2007-05-03",
    "yearsHistory": 19.6,
    "spark": [
@@ -27407,7 +26974,7 @@
     84.82,
     84.82
    ],
-   "rank": 378
+   "rank": 372
   },
   {
    "name": "NIKE, Inc.",
@@ -27420,7 +26987,7 @@
    "marketCapUsd": 55431725056,
    "price": 37.32,
    "currency": "USD",
-   "changePct": -41.99,
+   "changePct": 1.8,
    "listingSince": "1980-12-02",
    "yearsHistory": 46,
    "spark": [
@@ -27479,7 +27046,7 @@
     37.32,
     37.32
    ],
-   "rank": 379
+   "rank": 373
   },
   {
    "name": "ONEOK, Inc.",
@@ -27492,7 +27059,7 @@
    "marketCapUsd": 55315718144,
    "price": 87.74,
    "currency": "USD",
-   "changePct": 22.7,
+   "changePct": 1.49,
    "listingSince": "1980-10-01",
    "yearsHistory": 46.2,
    "spark": [
@@ -27551,7 +27118,7 @@
     87.74,
     87.74
    ],
-   "rank": 380
+   "rank": 374
   },
   {
    "name": "Singapore Telecommunications Limited",
@@ -27564,7 +27131,7 @@
    "marketCapUsd": 55284944077,
    "price": 4.32,
    "currency": "SGD",
-   "changePct": -9.05,
+   "changePct": 1.65,
    "listingSince": "2004-11-05",
    "yearsHistory": 22.1,
    "spark": [
@@ -27623,7 +27190,7 @@
     4.32,
     4.32
    ],
-   "rank": 381
+   "rank": 375
   },
   {
    "name": "Standard Chartered PLC",
@@ -27636,7 +27203,7 @@
    "marketCapUsd": 55170073944,
    "price": 1951,
    "currency": "GBp",
-   "changePct": 17.11,
+   "changePct": 3.5,
    "listingSince": "1988-07-01",
    "yearsHistory": 38.4,
    "spark": [
@@ -27692,10 +27259,10 @@
     2093,
     2213,
     1915.5,
-    1885,
+    1951,
     1951
    ],
-   "rank": 382
+   "rank": 376
   },
   {
    "name": "Alimentation Couche-Tard Inc.",
@@ -27708,7 +27275,7 @@
    "marketCapUsd": 55076589833,
    "price": 85.48,
    "currency": "CAD",
-   "changePct": 11.88,
+   "changePct": -1.68,
    "listingSince": "1996-08-06",
    "yearsHistory": 30.3,
    "spark": [
@@ -27767,7 +27334,7 @@
     85.48,
     85.48
    ],
-   "rank": 383
+   "rank": 377
   },
   {
    "name": "AutoZone, Inc.",
@@ -27780,7 +27347,7 @@
    "marketCapUsd": 54708043776,
    "price": 3399.21,
    "currency": "USD",
-   "changePct": -14.33,
+   "changePct": -0.15,
    "listingSince": "1991-04-02",
    "yearsHistory": 35.7,
    "spark": [
@@ -27839,7 +27406,7 @@
     3399.21,
     3399.21
    ],
-   "rank": 384
+   "rank": 378
   },
   {
    "name": "Swiss Re AG",
@@ -27852,7 +27419,7 @@
    "marketCapUsd": 54434946366,
    "price": 154.25,
    "currency": "CHF",
-   "changePct": 8.59,
+   "changePct": -0.61,
    "listingSince": "1995-04-03",
    "yearsHistory": 31.7,
    "spark": [
@@ -27908,10 +27475,10 @@
     151.95,
     153.05,
     150,
-    155.2,
+    154.25,
     154.25
    ],
-   "rank": 385
+   "rank": 379
   },
   {
    "name": "Occidental Petroleum Corporation",
@@ -27924,7 +27491,7 @@
    "marketCapUsd": 54164295680,
    "price": 54.17,
    "currency": "USD",
-   "changePct": 30.78,
+   "changePct": 0.41,
    "listingSince": "1981-12-31",
    "yearsHistory": 44.9,
    "spark": [
@@ -27983,79 +27550,7 @@
     54.17,
     54.17
    ],
-   "rank": 386
-  },
-  {
-   "name": "E.ON SE",
-   "symbol": "EOAN.DE",
-   "exchangeCode": "GER",
-   "exchange": "XETRA",
-   "country": "Germany",
-   "sector": "Utilities",
-   "industry": "Utilities - Diversified",
-   "marketCapUsd": 53992375813,
-   "price": 18.88,
-   "currency": "EUR",
-   "changePct": 23.16,
-   "listingSince": "2000-01-03",
-   "yearsHistory": 26.9,
-   "spark": [
-    15.35,
-    15.42,
-    15.25,
-    15.94,
-    15.98,
-    16.45,
-    16.83,
-    17.42,
-    16.95,
-    17.86,
-    17.69,
-    18.57,
-    18.63,
-    19.68,
-    18.66,
-    19.9,
-    18.48,
-    18.55,
-    19.7,
-    19.59,
-    18.8,
-    18.64,
-    18.89,
-    17.92,
-    17.86,
-    18.3,
-    18.2,
-    18.27,
-    18.41,
-    18.02,
-    18.02,
-    19.17,
-    18.96,
-    19.24,
-    19.59,
-    18.72,
-    19.02,
-    17.45,
-    17.41,
-    17.83,
-    17.5,
-    17.64,
-    17.37,
-    17.18,
-    17.02,
-    17.15,
-    17.85,
-    18.55,
-    18.91,
-    19.08,
-    19.47,
-    18.61,
-    18.86,
-    18.88
-   ],
-   "rank": 387
+   "rank": 380
   },
   {
    "name": "Saudi Telecom Company",
@@ -28065,10 +27560,10 @@
    "country": "Saudi Arabia",
    "sector": "Communication Services",
    "industry": "Telecom Services",
-   "marketCapUsd": 53925321536,
-   "price": 40.58,
+   "marketCapUsd": 54005050173,
+   "price": 40.64,
    "currency": "SAR",
-   "changePct": -4.79,
+   "changePct": 0.15,
    "listingSince": "2010-03-04",
    "yearsHistory": 16.7,
    "spark": [
@@ -28125,9 +27620,81 @@
     41.58,
     40.92,
     40.58,
-    40.58
+    40.64
    ],
-   "rank": 388
+   "rank": 381
+  },
+  {
+   "name": "E.ON SE",
+   "symbol": "EOAN.DE",
+   "exchangeCode": "GER",
+   "exchange": "XETRA",
+   "country": "Germany",
+   "sector": "Utilities",
+   "industry": "Utilities - Diversified",
+   "marketCapUsd": 53992375813,
+   "price": 18.88,
+   "currency": "EUR",
+   "changePct": 0.11,
+   "listingSince": "2000-01-03",
+   "yearsHistory": 26.9,
+   "spark": [
+    15.35,
+    15.42,
+    15.25,
+    15.94,
+    15.98,
+    16.45,
+    16.83,
+    17.42,
+    16.95,
+    17.86,
+    17.69,
+    18.57,
+    18.63,
+    19.68,
+    18.66,
+    19.9,
+    18.48,
+    18.55,
+    19.7,
+    19.59,
+    18.8,
+    18.64,
+    18.89,
+    17.92,
+    17.86,
+    18.3,
+    18.2,
+    18.27,
+    18.41,
+    18.02,
+    18.02,
+    19.17,
+    18.96,
+    19.24,
+    19.59,
+    18.72,
+    19.02,
+    17.45,
+    17.41,
+    17.83,
+    17.5,
+    17.64,
+    17.37,
+    17.18,
+    17.02,
+    17.15,
+    17.85,
+    18.55,
+    18.91,
+    19.08,
+    19.47,
+    18.61,
+    18.88,
+    18.88
+   ],
+   "rank": 382
   },
   {
    "name": "National Bank of Canada",
@@ -28140,7 +27707,7 @@
    "marketCapUsd": 53850248841,
    "price": 200.4,
    "currency": "CAD",
-   "changePct": 19.1,
+   "changePct": -0.61,
    "listingSince": "1995-01-12",
    "yearsHistory": 31.9,
    "spark": [
@@ -28199,7 +27766,7 @@
     200.4,
     200.4
    ],
-   "rank": 389
+   "rank": 383
   },
   {
    "name": "Thales S.A.",
@@ -28212,7 +27779,7 @@
    "marketCapUsd": 53783408919,
    "price": 239.2,
    "currency": "EUR",
-   "changePct": 5.61,
+   "changePct": 2.31,
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -28268,10 +27835,10 @@
     221.7,
     227.1,
     223.4,
-    233.8,
+    239.2,
     239.2
    ],
-   "rank": 390
+   "rank": 384
   },
   {
    "name": "Hindustan Unilever Limited",
@@ -28284,7 +27851,7 @@
    "marketCapUsd": 53725190160,
    "price": 2117.2,
    "currency": "INR",
-   "changePct": -13.64,
+   "changePct": -0.64,
    "listingSince": "1996-01-01",
    "yearsHistory": 30.9,
    "spark": [
@@ -28343,7 +27910,7 @@
     2117.2,
     2117.2
    ],
-   "rank": 391
+   "rank": 385
   },
   {
    "name": "Kotak Mahindra Bank Limited",
@@ -28356,7 +27923,7 @@
    "marketCapUsd": 53724091672,
    "price": 500,
    "currency": "INR",
-   "changePct": 18.47,
+   "changePct": -1.95,
    "listingSince": "2001-07-02",
    "yearsHistory": 25.4,
    "spark": [
@@ -28415,7 +27982,7 @@
     500,
     500
    ],
-   "rank": 392
+   "rank": 386
   },
   {
    "name": "AMETEK, Inc.",
@@ -28428,7 +27995,7 @@
    "marketCapUsd": 52823404544,
    "price": 230.35,
    "currency": "USD",
-   "changePct": 17.36,
+   "changePct": 1.26,
    "listingSince": "1984-07-19",
    "yearsHistory": 42.4,
    "spark": [
@@ -28487,7 +28054,7 @@
     230.35,
     230.35
    ],
-   "rank": 393
+   "rank": 387
   },
   {
    "name": "Shanghai Pudong Development Bank Co., Ltd.",
@@ -28500,7 +28067,7 @@
    "marketCapUsd": 52811903759,
    "price": 10.55,
    "currency": "CNY",
-   "changePct": -9.21,
+   "changePct": -1.59,
    "listingSince": "1999-11-10",
    "yearsHistory": 27.1,
    "spark": [
@@ -28559,7 +28126,7 @@
     10.55,
     10.55
    ],
-   "rank": 394
+   "rank": 388
   },
   {
    "name": "Autodesk, Inc.",
@@ -28572,7 +28139,7 @@
    "marketCapUsd": 52391038976,
    "price": 251.88,
    "currency": "USD",
-   "changePct": -16.42,
+   "changePct": 2.06,
    "listingSince": "1985-06-28",
    "yearsHistory": 41.4,
    "spark": [
@@ -28631,7 +28198,7 @@
     251.88,
     251.88
    ],
-   "rank": 395
+   "rank": 389
   },
   {
    "name": "Fomento Económico Mexicano, S.A.B. de C.V.",
@@ -28644,7 +28211,7 @@
    "marketCapUsd": 52295154991,
    "price": 248.75,
    "currency": "MXN",
-   "changePct": 43.74,
+   "changePct": 1.78,
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -28700,10 +28267,10 @@
     241.99,
     243.76,
     241.89,
-    244.59,
+    249.21,
     248.75
    ],
-   "rank": 396
+   "rank": 390
   },
   {
    "name": "Xcel Energy Inc.",
@@ -28716,7 +28283,7 @@
    "marketCapUsd": 52293509120,
    "price": 81.47,
    "currency": "USD",
-   "changePct": 0.27,
+   "changePct": 0.44,
    "listingSince": "1973-02-21",
    "yearsHistory": 53.8,
    "spark": [
@@ -28775,7 +28342,7 @@
     81.47,
     81.47
    ],
-   "rank": 397
+   "rank": 391
   },
   {
    "name": "Heineken N.V.",
@@ -28788,7 +28355,7 @@
    "marketCapUsd": 51933170567,
    "price": 85.1,
    "currency": "EUR",
-   "changePct": 22.2,
+   "changePct": -0.38,
    "listingSince": "1995-03-27",
    "yearsHistory": 31.7,
    "spark": [
@@ -28844,10 +28411,10 @@
     83.58,
     84.72,
     82.48,
-    85.42,
+    85.1,
     85.1
    ],
-   "rank": 398
+   "rank": 392
   },
   {
    "name": "Sempra",
@@ -28860,7 +28427,7 @@
    "marketCapUsd": 51708157952,
    "price": 79.05,
    "currency": "USD",
-   "changePct": -15.72,
+   "changePct": -0.05,
    "listingSince": "1998-06-29",
    "yearsHistory": 28.4,
    "spark": [
@@ -28919,7 +28486,7 @@
     79.05,
     79.05
    ],
-   "rank": 399
+   "rank": 393
   },
   {
    "name": "Crédit Agricole S.A.",
@@ -28932,7 +28499,7 @@
    "marketCapUsd": 51676144602,
    "price": 15.62,
    "currency": "EUR",
-   "changePct": -5.33,
+   "changePct": 1.23,
    "listingSince": "2001-12-14",
    "yearsHistory": 25,
    "spark": [
@@ -28988,10 +28555,10 @@
     15.84,
     15.84,
     15.31,
-    15.43,
+    15.62,
     15.62
    ],
-   "rank": 400
+   "rank": 394
   },
   {
    "name": "Entergy Corporation",
@@ -29004,7 +28571,7 @@
    "marketCapUsd": 51581435904,
    "price": 107.95,
    "currency": "USD",
-   "changePct": 11.81,
+   "changePct": 0.59,
    "listingSince": "1972-06-01",
    "yearsHistory": 54.5,
    "spark": [
@@ -29063,7 +28630,7 @@
     107.95,
     107.95
    ],
-   "rank": 401
+   "rank": 395
   },
   {
    "name": "Diamondback Energy, Inc.",
@@ -29076,7 +28643,7 @@
    "marketCapUsd": 50881130496,
    "price": 182.26,
    "currency": "USD",
-   "changePct": 22.07,
+   "changePct": 1.17,
    "listingSince": "2012-10-12",
    "yearsHistory": 14.1,
    "spark": [
@@ -29135,7 +28702,7 @@
     182.26,
     182.26
    ],
-   "rank": 402
+   "rank": 396
   },
   {
    "name": "HOYA Corporation",
@@ -29148,7 +28715,7 @@
    "marketCapUsd": 50821778217,
    "price": 24325,
    "currency": "JPY",
-   "changePct": 3.91,
+   "changePct": 3.75,
    "listingSince": "2001-01-01",
    "yearsHistory": 25.9,
    "spark": [
@@ -29207,7 +28774,7 @@
     24325,
     24325
    ],
-   "rank": 403
+   "rank": 397
   },
   {
    "name": "Vivmark Residential",
@@ -29220,7 +28787,7 @@
    "marketCapUsd": 50795790336,
    "price": 65.56,
    "currency": "USD",
-   "changePct": 6.46,
+   "changePct": 0.35,
    "listingSince": "1993-08-12",
    "yearsHistory": 33.3,
    "spark": [
@@ -29279,7 +28846,7 @@
     65.56,
     65.56
    ],
-   "rank": 404
+   "rank": 398
   },
   {
    "name": "Agilent Technologies, Inc.",
@@ -29292,7 +28859,7 @@
    "marketCapUsd": 50746986496,
    "price": 180.05,
    "currency": "USD",
-   "changePct": 16.64,
+   "changePct": 0.9,
    "listingSince": "1999-11-18",
    "yearsHistory": 27,
    "spark": [
@@ -29351,7 +28918,7 @@
     180.05,
     180.05
    ],
-   "rank": 405
+   "rank": 399
   },
   {
    "name": "Ferguson Enterprises Inc.",
@@ -29364,7 +28931,7 @@
    "marketCapUsd": 50718507008,
    "price": 261.91,
    "currency": "USD",
-   "changePct": 3.71,
+   "changePct": 1.91,
    "listingSince": "2010-01-05",
    "yearsHistory": 16.9,
    "spark": [
@@ -29423,7 +28990,7 @@
     261.91,
     261.91
    ],
-   "rank": 406
+   "rank": 400
   },
   {
    "name": "Keurig Dr Pepper Inc.",
@@ -29436,7 +29003,7 @@
    "marketCapUsd": 50608951296,
    "price": 35.45,
    "currency": "USD",
-   "changePct": 28.07,
+   "changePct": -0.51,
    "listingSince": "2008-05-07",
    "yearsHistory": 18.6,
    "spark": [
@@ -29495,7 +29062,7 @@
     35.45,
     35.45
    ],
-   "rank": 407
+   "rank": 401
   },
   {
    "name": "Société Générale Société anonyme",
@@ -29508,7 +29075,7 @@
    "marketCapUsd": 50463851648,
    "price": 64.37,
    "currency": "EUR",
-   "changePct": 7.46,
+   "changePct": 2.08,
    "listingSince": "2000-01-03",
    "yearsHistory": 26.9,
    "spark": [
@@ -29564,10 +29131,10 @@
     64.41,
     67.09,
     61.74,
-    63.06,
+    64.37,
     64.37
    ],
-   "rank": 408
+   "rank": 402
   },
   {
    "name": "Infosys Limited",
@@ -29580,7 +29147,7 @@
    "marketCapUsd": 50362542195,
    "price": 1151.3,
    "currency": "INR",
-   "changePct": -26.5,
+   "changePct": -2.68,
    "listingSince": "1996-01-01",
    "yearsHistory": 30.9,
    "spark": [
@@ -29639,7 +29206,7 @@
     1151.3,
     1151.3
    ],
-   "rank": 409
+   "rank": 403
   },
   {
    "name": "Holcim AG",
@@ -29652,7 +29219,7 @@
    "marketCapUsd": 50341794757,
    "price": 76.06,
    "currency": "CHF",
-   "changePct": 1.33,
+   "changePct": 0.45,
    "listingSince": "2001-05-23",
    "yearsHistory": 25.5,
    "spark": [
@@ -29708,10 +29275,10 @@
     73.26,
     74.56,
     73.08,
-    75.72,
+    76.06,
     76.06
    ],
-   "rank": 410
+   "rank": 404
   },
   {
    "name": "Franco-Nevada Corporation",
@@ -29724,7 +29291,7 @@
    "marketCapUsd": 50103433778,
    "price": 370.02,
    "currency": "CAD",
-   "changePct": 27.23,
+   "changePct": 4.62,
    "listingSince": "2007-12-03",
    "yearsHistory": 19,
    "spark": [
@@ -29783,7 +29350,7 @@
     370.02,
     370.02
    ],
-   "rank": 411
+   "rank": 405
   }
  ]
 }

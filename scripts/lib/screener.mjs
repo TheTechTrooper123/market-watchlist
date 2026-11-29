@@ -34,7 +34,6 @@ const DROP_REASONS = {
   implausible: "unplausible Kursdaten",
   notCommonStock: "keine Stammaktie (Fonds, Vorzüge, Anleihe, ADR)",
   noName: "ohne Firmennamen",
-  unknownDomicile: "Sitz unbekannt, einzige Notierung",
   foreignListingOnly: "nur Zweitnotierung / Hinterlegungsschein",
   noHistory: "keine Kurshistorie",
   shortHistory: `unter ${MIN_HISTORY_YEARS} Jahren Historie`,
@@ -218,7 +217,6 @@ function pickHomeListings(groups, profiles, drops) {
       // Domicile unknown (profile unavailable) and no rival listing to compare
       // against: the venue we see is the only home this company has in scope.
       picked.push(largest);
-      drops.add(DROP_REASONS.unknownDomicile);
       continue;
     }
     if (isForeignOnlyMarket(largest.country)) {
@@ -292,10 +290,12 @@ function buildCompany(listing, history, now, drops) {
   }
 
   const price = meta.regularMarketPrice ?? closes[closes.length - 1];
-  const previousClose = meta.chartPreviousClose ?? meta.previousClose ?? null;
+  // Yahoo reports the daily change directly. `chartPreviousClose` is the close
+  // before the chart's range starts — a year ago for the 1y chart — so it must
+  // not be used for a one-day figure.
   const changePct =
-    previousClose && price
-      ? Number((((price - previousClose) / previousClose) * 100).toFixed(2))
+    typeof meta.regularMarketChangePercent === "number"
+      ? Number(meta.regularMarketChangePercent.toFixed(2))
       : listing.changePct ?? null;
 
   return {
@@ -316,14 +316,21 @@ function buildCompany(listing, history, now, drops) {
       spark: closes.slice(-60).map((value) => Number(value.toFixed(2))),
     },
     series: buildMonthlySeries(history.decade),
+    quoteTime: meta.regularMarketTime ?? null,
   };
 }
 
-function buildSnapshot(companies, stats) {
+function buildSnapshot(companies, stats, lastQuoteTime) {
   const generatedAt = new Date().toISOString();
+  // The snapshot stands as of the last session that actually traded, not the
+  // moment the screener ran: a weekend or pre-market run must not date today's
+  // prices as if they were today's.
+  const asOf = lastQuoteTime
+    ? new Date(lastQuoteTime * 1000).toISOString().slice(0, 10)
+    : generatedAt.slice(0, 10);
   return {
     generatedAt,
-    asOf: generatedAt.slice(0, 10),
+    asOf,
     venues: VENUES.map(({ code, name, country }) => ({ code, name, country })),
     criteria: {
       minMarketCapUsd: MIN_MARKET_CAP_USD,
@@ -372,11 +379,13 @@ export async function runScreener({ client, log = (...args) => console.log(...ar
   const now = Date.now();
   const series = {};
   const companies = [];
+  let lastQuoteTime = 0;
 
   picked.forEach((listing, index) => {
     const built = buildCompany(listing, histories[index], now, drops);
     if (!built) return;
     if (built.series) series[listing.symbol] = built.series;
+    if (built.quoteTime) lastQuoteTime = Math.max(lastQuoteTime, built.quoteTime);
     companies.push(built.company);
   });
 
@@ -385,12 +394,16 @@ export async function runScreener({ client, log = (...args) => console.log(...ar
     company.rank = index + 1;
   });
 
-  const snapshot = buildSnapshot(companies, {
-    companies: companies.length,
-    listingsScanned: listings.length,
-    companiesBeforeHistoryFilter: picked.length,
-    dropped: drops.counts,
-  });
+  const snapshot = buildSnapshot(
+    companies,
+    {
+      companies: companies.length,
+      listingsScanned: listings.length,
+      companiesBeforeHistoryFilter: picked.length,
+      dropped: drops.counts,
+    },
+    lastQuoteTime,
+  );
 
   const historyFile = await writeJson(OUTPUT_PATHS.history, {
     generatedAt: snapshot.generatedAt,

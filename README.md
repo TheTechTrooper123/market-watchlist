@@ -250,8 +250,9 @@ Stellschrauben in `scripts/screen.mjs`:
 | `HOME_MARKETS` | Zuordnung von Sitzländern ohne eigene Börse zum Heimatmarkt |
 | `VENUE_MCAP_CURRENCY` | Börsen, die Marktkapitalisierung in Haupt- und Kurse in Nebeneinheiten melden |
 
-In `lib/data.ts` legt `RAW_BASE` fest, woher die Laufzeitdaten kommen, und
-`revalidate: 900` das Aktualisierungsintervall.
+In `lib/site.ts` legt `RAW_DATA_BASE` fest, woher die Laufzeitdaten kommen;
+`revalidate: 900` in `app/page.tsx` und `app/u/[symbol]/page.tsx` bestimmt das
+Aktualisierungsintervall.
 
 ## Datenformat
 
@@ -259,11 +260,11 @@ In `lib/data.ts` legt `RAW_BASE` fest, woher die Laufzeitdaten kommen, und
 
 ```jsonc
 {
-  "generatedAt": "2026-11-26T20:38:11.052Z",
-  "asOf": "2026-11-26",
+  "generatedAt": "2026-11-29T10:16:58.390Z",
+  "asOf": "2026-11-29",
   "venues": [{ "code": "NMS", "name": "Nasdaq Global Select", "country": "United States" }],
   "criteria": { "minMarketCapUsd": 50000000000, "minHistoryYears": 10, "venues": 34 },
-  "stats": { "companies": 401, "listingsScanned": 7428, "companiesBeforeHistoryFilter": 454, "dropped": {} },
+  "stats": { "companies": 405, "listingsScanned": 7400, "companiesBeforeHistoryFilter": 458, "dropped": {} },
   "companies": [
     {
       "rank": 1, "name": "…", "symbol": "AAPL", "exchangeCode": "NMS",
@@ -289,21 +290,23 @@ In `lib/data.ts` legt `RAW_BASE` fest, woher die Laufzeitdaten kommen, und
 
 ## Aktueller Datenstand
 
-Letzter Screener-Lauf: **26. November 2026, 21:17 UTC**
+Letzter Screener-Lauf: **29. November 2026, 10:16 UTC** (Stand der Kurse: 29. November
+2026 — der jüngste Handelstag im Scan, an dem die saudi-arabische Börse bereits wieder
+geöffnet hatte).
 
 | Kennzahl | Wert |
 | --- | --- |
-| Geprüfte Notierungen | 7.421 |
-| Über 50 Mrd. USD | 454 Unternehmen |
-| Nach Historien- und Heimatbörsenfilter | **401 Unternehmen** |
+| Geprüfte Notierungen | 7.400 |
+| Über 50 Mrd. USD | 458 Unternehmen |
+| Nach Historien- und Heimatbörsenfilter | **405 Unternehmen** |
 | Börsen im Scan | 34 (28 Börsenplätze in der Liste vertreten) |
 | Länder | 27 |
 
-Aussortiert im letzten Lauf: 5.321 unter 50 Mrd. USD, 335 ohne Kursdaten oder
-Marktwert, 256 keine Stammaktie (Fonds, Vorzüge, Anleihen, ADR), 53 unter zehn Jahren
-Historie, 25 nur Zweitnotierung oder Hinterlegungsschein, 2 unplausible Kursdaten,
-1 unbekannter Sitz. Die Zahlen schwanken mit jedem Lauf um einige Unternehmen; die
-tagesaktuellen Werte stehen auf der Startseite.
+Aussortiert im letzten Lauf: 5.319 unter 50 Mrd. USD, 336 ohne Kursdaten oder
+Marktwert, 255 keine Stammaktie (Fonds, Vorzüge, Anleihen, ADR), 53 unter zehn Jahren
+Historie, 25 nur Zweitnotierung oder Hinterlegungsschein, 2 unplausible Kursdaten.
+Die Zahlen schwanken mit jedem Lauf um einige Unternehmen; die tagesaktuellen Werte
+stehen auf der Startseite.
 
 ## Datenquelle, Grenzen, Rechtliches
 
