@@ -6,7 +6,6 @@ import {
   CandlestickSeries,
   ColorType,
   createChart,
-  type IChartApi,
   type ISeriesApi,
   type UTCTimestamp,
 } from "lightweight-charts";
@@ -29,7 +28,6 @@ function withAlpha(color: string, alpha: string) {
 /** Client-side interactive chart; the page itself stays server-rendered. */
 export default function PriceChart({ series, currency }: Props) {
   const containerRef = useRef<HTMLDivElement>(null);
-  const chartRef = useRef<IChartApi | null>(null);
   const areaRef = useRef<ISeriesApi<"Area"> | null>(null);
   const candleRef = useRef<ISeriesApi<"Candlestick"> | null>(null);
   const [mode, setMode] = useState<Mode>("candles");
@@ -71,7 +69,6 @@ export default function PriceChart({ series, currency }: Props) {
         priceFormatter: (price: number) => formatPrice(price, currency),
       },
     });
-    chartRef.current = chart;
 
     const candles = chart.addSeries(CandlestickSeries, {
       upColor: up,
@@ -113,7 +110,6 @@ export default function PriceChart({ series, currency }: Props) {
 
     return () => {
       chart.remove();
-      chartRef.current = null;
       candleRef.current = null;
       areaRef.current = null;
     };
