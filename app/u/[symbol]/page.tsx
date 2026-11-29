@@ -88,10 +88,11 @@ export default async function CompanyPage({
       <section className="panel">
         <div className="panel-head">
           <h2>Kursverlauf</h2>
-          <span>{series ? "10 Jahre" : "keine Reihe verfügbar"}</span>
+          {series ? null : <span>keine Reihe verfügbar</span>}
         </div>
         {series ? (
           <PriceChart
+            key={company.symbol}
             symbol={company.symbol}
             series={series}
             currency={company.currency}

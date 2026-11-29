@@ -30,6 +30,9 @@ jobs:
       - name: Börsen auslesen
         run: node scripts/screen.mjs
 
+      - name: Daten prüfen
+        run: node scripts/check-data.mjs
+
       - name: Daten plausibilisieren
         run: |
           set -euo pipefail

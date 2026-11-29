@@ -1,0 +1,106 @@
+#!/usr/bin/env node
+/**
+ * Plausibilitätsprüfung der erzeugten Daten. Läuft in der CI vor dem Commit
+ * und bricht ab, wenn Zählungen, Zeitstempel oder OHLC-Grenzen nicht stimmen.
+ */
+import { readFileSync } from "node:fs";
+
+const MIN_COMPANIES = 300;
+const MIN_SERIES = 300;
+const MIN_CANDLES = 60;
+const MAX_REPORTED_ERRORS = 15;
+
+const errors = [];
+const fail = (message) => {
+  if (errors.length < MAX_REPORTED_ERRORS) errors.push(message);
+};
+
+function readData(file) {
+  return JSON.parse(
+    readFileSync(new URL(`../data/${file}`, import.meta.url), "utf8"),
+  );
+}
+
+const snapshot = readData("watchlist.json");
+const history = readData("history.json");
+const companies = snapshot.companies ?? [];
+const series = history.series ?? {};
+
+if (!snapshot.generatedAt) fail("watchlist.json: generatedAt fehlt");
+if (!snapshot.asOf) fail("watchlist.json: asOf fehlt");
+if (companies.length < MIN_COMPANIES) {
+  fail(`watchlist.json: nur ${companies.length} Unternehmen (min. ${MIN_COMPANIES})`);
+}
+if (Object.keys(series).length < MIN_SERIES) {
+  fail(`history.json: nur ${Object.keys(series).length} Reihen (min. ${MIN_SERIES})`);
+}
+
+const symbols = new Set();
+for (const company of companies) {
+  if (!company.symbol || typeof company.symbol !== "string") {
+    fail("watchlist.json: Unternehmen ohne Symbol");
+    continue;
+  }
+  if (symbols.has(company.symbol)) {
+    fail(`watchlist.json: Symbol ${company.symbol} doppelt`);
+  }
+  symbols.add(company.symbol);
+  if (!Number.isFinite(company.price) || company.price <= 0) {
+    fail(`${company.symbol}: ungültiger Kurs`);
+  }
+  if (!Number.isFinite(company.marketCapUsd) || company.marketCapUsd <= 0) {
+    fail(`${company.symbol}: ungültige Marktkapitalisierung`);
+  }
+}
+
+let candleCount = 0;
+for (const [symbol, values] of Object.entries(series)) {
+  if (!symbols.has(symbol)) {
+    fail(`${symbol}: Kursreihe ohne Unternehmen`);
+    continue;
+  }
+  const { t, o, h, l, c } = values ?? {};
+  if (![t, o, h, l, c].every(Array.isArray)) {
+    fail(`${symbol}: unvollständige Kursreihe`);
+    continue;
+  }
+  const length = t.length;
+  if (length < MIN_CANDLES || [o, h, l, c].some((array) => array.length !== length)) {
+    fail(`${symbol}: ${length} Kerzen, Arrays unterschiedlich lang`);
+    continue;
+  }
+  candleCount += length;
+
+  for (let index = 0; index < length; index++) {
+    if (!Number.isInteger(t[index]) || t[index] <= 0) {
+      fail(`${symbol}: ungültiger Zeitstempel an Position ${index}`);
+      break;
+    }
+    if (new Date(t[index] * 1000).getUTCDate() !== 1) {
+      fail(`${symbol}: Zeitstempel ${t[index]} ist kein Monatsanfang`);
+      break;
+    }
+    if (index > 0 && !(t[index] > t[index - 1])) {
+      fail(`${symbol}: Zeitstempel nicht aufsteigend an Position ${index}`);
+      break;
+    }
+    if (![o[index], h[index], l[index], c[index]].every(Number.isFinite)) {
+      fail(`${symbol}: ungültiger OHLC-Wert an Position ${index}`);
+      break;
+    }
+    if (h[index] < Math.max(o[index], c[index]) || l[index] > Math.min(o[index], c[index])) {
+      fail(`${symbol}: Hoch/Tief verletzt an Position ${index}`);
+      break;
+    }
+  }
+}
+
+if (errors.length > 0) {
+  console.error(`Datenprüfung fehlgeschlagen (${errors.length} gemeldete Fehler):`);
+  for (const error of errors) console.error(`- ${error}`);
+  process.exit(1);
+}
+
+console.log(
+  `Datenprüfung ok: ${companies.length} Unternehmen, ${Object.keys(series).length} Reihen, ${candleCount} Monatskerzen.`,
+);

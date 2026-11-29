@@ -34,7 +34,7 @@ Heimatbörse, reine Stammaktien und mindestens zehn Jahre Kurshistorie — das e
 | Ansicht | Inhalt |
 | --- | --- |
 | Startseite `/` | Kennzahlen (Unternehmen, Börsen, Länder), vollständige Tabelle mit Suche, Filter nach Land/Börse/Sektor, Sortierung nach Marktkapitalisierung, Kurs, Tagesänderung, Historie und Rang, Sparkline je Zeile |
-| Detailseite `/u/<symbol>` | Kennzahlen (Marktkapitalisierung, Kurs, erste Notierung, Kurshistorie, Börse, Land, Sektor, Branche, Rang, 10-Jahres-Entwicklung) und Kursverlauf der letzten zehn Jahre als interaktives Chart (Monats-/Wochenkerzen oder Fläche) |
+| Detailseite `/u/<symbol>` | Kennzahlen (Marktkapitalisierung, Kurs, erste Notierung, Kurshistorie, Börse, Land, Sektor, Branche, Rang, 10-Jahres-Entwicklung) und Kursverlauf als interaktives Chart (Monats-, Wochen- oder Tageskerzen, alternativ Fläche) |
 
 Die Oberfläche ist deutsch, Preise erscheinen in der jeweiligen Landeswährung,
 Marktkapitalisierungen immer in USD. Beide Seiten werden statisch vorgerendert und
@@ -82,6 +82,7 @@ automatisch:
 app/
   page.tsx            Startseite: Kennzahlen, Hero, Tabelle
   u/[symbol]/page.tsx Detailseite, statisch vorgerendert für alle Symbole
+  api/series/[symbol]/route.ts Wochenkerzen (10 J.) und Tageskerzen (1 J.) auf Abruf
   not-found.tsx       Deutsche 404-Seite
   layout.tsx, globals.css
 components/
@@ -89,7 +90,7 @@ components/
   WatchlistToolbar.tsx Suche, Filter, Trefferzähler
   WatchlistTable.tsx  Tabelle mit sortierbaren Spalten
   Sparkline.tsx       Trendlinie je Tabellenzeile
-  PriceChart.tsx      Chart: Monats-/Wochenkerzen oder Fläche, Woche auf Abruf
+  PriceChart.tsx      Chart: Monats-/Wochen-/Tageskerzen oder Fläche, feine Reihen auf Abruf
   Hero.tsx, SummaryStats.tsx, StaleNotice.tsx, CompanyFacts.tsx, Topbar.tsx
 lib/
   data.ts             Momentaufnahme und Kursreihen laden (ISR, Fallback: gebündelte JSON)
@@ -101,6 +102,7 @@ lib/
   types.ts            Typen für Snapshot und Kursreihen
 scripts/
   screen.mjs          Einstiegspunkt des Screeners
+  check-data.mjs      Prüft Snapshot und Kursreihen vor dem Commit
   lib/config.mjs      Schwellen, Börsen, Heimatmärkte, Ausgabepfade
   lib/yahoo.mjs       Yahoo-Client: Cookie/Crumb, Retries, vier Endpunkte
   lib/screener.mjs    Pipeline: einlesen, filtern, Heimatbörse, Historie, schreiben
@@ -291,10 +293,11 @@ Aktualisierungsintervall.
 `l` und `c` Eröffnungs-, Höchst-, Tiefst- und Schlusskurs in Börsenwährung. Der
 laufende Monat ist zu einer Kerze zusammengefasst.
 
-Die Wochenansicht liegt bewusst nicht in dieser Datei: Sie würde sie auf rund 16 MB
-aufblähen. Stattdessen liefert `app/api/series/[symbol]/route.ts` die Wochenkerzen
-bei Bedarf von Yahoo (zehn Jahre, eine Stunde gecacht); die Monatsansicht bleibt der
-sofort verfügbare Fallback.
+Wochen- und Tagesansicht liegen bewusst nicht in dieser Datei: Wochenkerzen würden sie
+auf rund 16 MB aufblähen. Stattdessen liefert `app/api/series/[symbol]/route.ts` die
+feineren Reihen bei Bedarf von Yahoo – zehn Jahre wöchentlich (eine Stunde gecacht)
+oder ein Jahr täglich (15 Minuten gecacht). Die Monatsansicht bleibt der sofort
+verfügbare Fallback.
 
 ## Aktueller Datenstand
 
@@ -325,8 +328,9 @@ stehen auf der Startseite.
   Plausibilitätsprüfung, Zeitlimit und Fehlermeldung. Kennzahlen sind Momentaufnahmen
   des letzten Handelstags.
 - **Historie:** Monatskerzen (Open/High/Low/Close) der letzten zehn Jahre, keine
-  Dividenden- oder Splittanpassung über Yahoo hinaus. Die Wochenansicht wird live
-  über die API-Route geladen und ist ohne Verbindung zu Yahoo nicht verfügbar.
+  Dividenden- oder Splittanpassung über Yahoo hinaus. Wochen- (zehn Jahre) und
+  Tagesansicht (ein Jahr) werden live über die API-Route geladen und sind ohne
+  Verbindung zu Yahoo nicht verfügbar.
 - **Keine Anlageberatung.** Alle Angaben ohne Gewähr; Nutzung auf eigene Gefahr.
 
 ## Fehlerbehebung
