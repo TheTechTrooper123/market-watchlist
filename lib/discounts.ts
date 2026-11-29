@@ -31,6 +31,10 @@ export type Discount = {
 
 export type DiscountScan = {
   scanDate: string;
+  /** ISO timestamp when the scan started, when the source reports it. */
+  startedAt: string | null;
+  /** ISO timestamp when the scan finished. */
+  finishedAt: string | null;
   evaluated: number;
   total: number;
 };
@@ -42,7 +46,11 @@ export type DiscountsResult = {
 };
 
 type ScanStatus = {
-  last_successful?: { finished_at?: string | null } | null;
+  last_attempted?: { started_at?: string | null; scan_date_local?: string | null } | null;
+  last_successful?: {
+    finished_at?: string | null;
+    scan_date_local?: string | null;
+  } | null;
   latest_published?: {
     scan_date_local?: string | null;
     coverage?: {
@@ -77,8 +85,16 @@ function buildScan(status: ScanStatus | null): DiscountScan | null {
     "";
 
   if (!scanDate) return null;
+  const finishedAt = status?.last_successful?.finished_at ?? null;
+  const startedAt =
+    status?.last_attempted?.scan_date_local === scanDate
+      ? (status?.last_attempted?.started_at ?? null)
+      : null;
+
   return {
     scanDate,
+    startedAt,
+    finishedAt,
     evaluated: candidates?.processed ?? 0,
     total: candidates?.total ?? 0,
   };

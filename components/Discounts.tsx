@@ -6,7 +6,7 @@ import {
   loadDiscounts,
   type Discount,
 } from "@/lib/discounts";
-import { formatDate } from "@/lib/format";
+import { formatClock, formatDate, formatZone } from "@/lib/format";
 
 function money(value: number, currency: string) {
   return `${value.toLocaleString("de-DE", {
@@ -25,6 +25,20 @@ function conclusionLabel(conclusion: string | null) {
   return /^meets these two fundamental checks/i.test(conclusion)
     ? "Fundamentale Prüfungen bestanden"
     : null;
+}
+
+/** "09:00–09:32 Uhr MEZ", or just the finish time when the start is unknown. */
+function scanTime(scan: { startedAt: string | null; finishedAt: string | null }) {
+  const { startedAt, finishedAt } = scan;
+  if (!finishedAt) {
+    return startedAt ? `${formatClock(startedAt)} Uhr ${formatZone(startedAt)}` : null;
+  }
+
+  const zone = formatZone(finishedAt);
+  const range = startedAt
+    ? `${formatClock(startedAt)}–${formatClock(finishedAt)}`
+    : formatClock(finishedAt);
+  return `${range} Uhr${zone ? ` ${zone}` : ""}`;
 }
 
 function riskLabel(risk: string | null) {
@@ -134,8 +148,12 @@ export default async function Discounts({ symbols = [] }: { symbols?: string[] }
   const watchlist = new Set(symbols);
 
   const { items, total, scan } = discounts;
+  const time = scan ? scanTime(scan) : null;
+  const scanLabel = scan
+    ? `Scan vom ${formatDate(scan.scanDate)}${time ? `, ${time}` : ""}`
+    : null;
   const scanParts = [
-    scan ? `Scan vom ${formatDate(scan.scanDate)}` : null,
+    scanLabel,
     scan && scan.total > 0 ? `${scan.evaluated} von ${scan.total} geprüft` : null,
   ].filter(Boolean);
 

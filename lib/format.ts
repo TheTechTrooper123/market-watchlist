@@ -34,6 +34,33 @@ export function formatDate(iso: string) {
   });
 }
 
+const clockFormat = new Intl.DateTimeFormat("de-DE", {
+  hour: "2-digit",
+  minute: "2-digit",
+  timeZone: "Europe/Berlin",
+});
+
+const zoneFormat = new Intl.DateTimeFormat("de-DE", {
+  timeZone: "Europe/Berlin",
+  timeZoneName: "short",
+});
+
+/** Wall clock in Germany for an ISO timestamp, e.g. "09:32". */
+export function formatClock(iso: string) {
+  if (!iso) return "—";
+  return clockFormat.format(new Date(iso));
+}
+
+/** German zone abbreviation of a timestamp, e.g. "MEZ". */
+export function formatZone(iso: string) {
+  if (!iso) return "";
+  return (
+    zoneFormat
+      .formatToParts(new Date(iso))
+      .find((part) => part.type === "timeZoneName")?.value ?? ""
+  );
+}
+
 /** Direction of a daily change, used as CSS modifier. */
 export function changeTone(changePct: number | null): "up" | "down" | "flat" {
   if (changePct == null) return "flat";
