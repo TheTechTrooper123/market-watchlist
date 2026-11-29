@@ -88,10 +88,14 @@ export default async function CompanyPage({
       <section className="panel">
         <div className="panel-head">
           <h2>Kursverlauf</h2>
-          <span>{series ? "10 Jahre · monatlich" : "keine Reihe verfügbar"}</span>
+          <span>{series ? "10 Jahre" : "keine Reihe verfügbar"}</span>
         </div>
         {series ? (
-          <PriceChart series={series} currency={company.currency} />
+          <PriceChart
+            symbol={company.symbol}
+            series={series}
+            currency={company.currency}
+          />
         ) : (
           <div className="chart-empty">
             Für {company.symbol} liegt derzeit keine Monatsreihe vor.

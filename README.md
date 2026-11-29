@@ -89,7 +89,7 @@ components/
   WatchlistToolbar.tsx Suche, Filter, Trefferzähler
   WatchlistTable.tsx  Tabelle mit sortierbaren Spalten
   Sparkline.tsx       Trendlinie je Tabellenzeile
-  PriceChart.tsx      10-Jahres-Chart: Monatskerzen, umschaltbar auf Fläche
+  PriceChart.tsx      Chart: Monats-/Wochenkerzen oder Fläche, Woche auf Abruf
   Hero.tsx, SummaryStats.tsx, StaleNotice.tsx, CompanyFacts.tsx, Topbar.tsx
 lib/
   data.ts             Momentaufnahme und Kursreihen laden (ISR, Fallback: gebündelte JSON)
@@ -291,6 +291,11 @@ Aktualisierungsintervall.
 `l` und `c` Eröffnungs-, Höchst-, Tiefst- und Schlusskurs in Börsenwährung. Der
 laufende Monat ist zu einer Kerze zusammengefasst.
 
+Die Wochenansicht liegt bewusst nicht in dieser Datei: Sie würde sie auf rund 16 MB
+aufblähen. Stattdessen liefert `app/api/series/[symbol]/route.ts` die Wochenkerzen
+bei Bedarf von Yahoo (zehn Jahre, eine Stunde gecacht); die Monatsansicht bleibt der
+sofort verfügbare Fallback.
+
 ## Aktueller Datenstand
 
 Letzter Screener-Lauf: **29. November 2026, 10:16 UTC** (Stand der Kurse: 29. November
@@ -320,7 +325,8 @@ stehen auf der Startseite.
   Plausibilitätsprüfung, Zeitlimit und Fehlermeldung. Kennzahlen sind Momentaufnahmen
   des letzten Handelstags.
 - **Historie:** Monatskerzen (Open/High/Low/Close) der letzten zehn Jahre, keine
-  Dividenden- oder Splittanpassung über Yahoo hinaus.
+  Dividenden- oder Splittanpassung über Yahoo hinaus. Die Wochenansicht wird live
+  über die API-Route geladen und ist ohne Verbindung zu Yahoo nicht verfügbar.
 - **Keine Anlageberatung.** Alle Angaben ohne Gewähr; Nutzung auf eigene Gefahr.
 
 ## Fehlerbehebung

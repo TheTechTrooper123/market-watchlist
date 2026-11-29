@@ -12,9 +12,11 @@ import {
 import { formatPrice } from "@/lib/format";
 import type { PriceSeries } from "@/lib/types";
 
-type Mode = "candles" | "area";
+type Style = "candles" | "area";
+type Granularity = "monthly" | "weekly";
 
 type Props = {
+  symbol: string;
   /** Monthly OHLC candles with their Unix timestamps. */
   series: PriceSeries;
   currency: string;
@@ -26,15 +28,26 @@ function withAlpha(color: string, alpha: string) {
 }
 
 /** Client-side interactive chart; the page itself stays server-rendered. */
-export default function PriceChart({ series, currency }: Props) {
+export default function PriceChart({ symbol, series, currency }: Props) {
   const containerRef = useRef<HTMLDivElement>(null);
   const areaRef = useRef<ISeriesApi<"Area"> | null>(null);
   const candleRef = useRef<ISeriesApi<"Candlestick"> | null>(null);
-  const [mode, setMode] = useState<Mode>("candles");
+  const styleRef = useRef<Style>("candles");
+  const [style, setStyle] = useState<Style>("candles");
+  const [granularity, setGranularity] = useState<Granularity>("monthly");
+  const [weekly, setWeekly] = useState<PriceSeries | null>(null);
+  const [loading, setLoading] = useState(false);
+  const [error, setError] = useState(false);
+
+  const active = granularity === "weekly" && weekly ? weekly : series;
+
+  useEffect(() => {
+    styleRef.current = style;
+  }, [style]);
 
   useEffect(() => {
     const container = containerRef.current;
-    if (!container || series.c.length < 2) return;
+    if (!container || active.c.length < 2) return;
 
     const styles = getComputedStyle(container);
     const color = (name: string, fallback: string) =>
@@ -43,7 +56,7 @@ export default function PriceChart({ series, currency }: Props) {
     const down = color("--down", "#f2555a");
     const border = color("--border", "#1d2b38");
     const muted = color("--muted", "#8494a4");
-    const rising = series.c[series.c.length - 1] >= series.c[0];
+    const rising = active.c[active.c.length - 1] >= active.c[0];
     const line = rising ? up : down;
 
     const chart = createChart(container, {
@@ -78,14 +91,15 @@ export default function PriceChart({ series, currency }: Props) {
       wickUpColor: up,
       wickDownColor: down,
       priceLineVisible: false,
+      visible: styleRef.current === "candles",
     });
     candles.setData(
-      series.t.map((time, index) => ({
+      active.t.map((time, index) => ({
         time: time as UTCTimestamp,
-        open: series.o[index],
-        high: series.h[index],
-        low: series.l[index],
-        close: series.c[index],
+        open: active.o[index],
+        high: active.h[index],
+        low: active.l[index],
+        close: active.c[index],
       })),
     );
     candleRef.current = candles;
@@ -96,12 +110,12 @@ export default function PriceChart({ series, currency }: Props) {
       bottomColor: withAlpha(line, "00"),
       lineWidth: 2,
       priceLineVisible: false,
-      visible: false,
+      visible: styleRef.current === "area",
     });
     area.setData(
-      series.t.map((time, index) => ({
+      active.t.map((time, index) => ({
         time: time as UTCTimestamp,
-        value: series.c[index],
+        value: active.c[index],
       })),
     );
     areaRef.current = area;
@@ -113,41 +127,106 @@ export default function PriceChart({ series, currency }: Props) {
       candleRef.current = null;
       areaRef.current = null;
     };
-  }, [series, currency]);
+  }, [active, currency]);
 
   useEffect(() => {
-    areaRef.current?.applyOptions({ visible: mode === "area" });
-    candleRef.current?.applyOptions({ visible: mode === "candles" });
-  }, [mode]);
+    areaRef.current?.applyOptions({ visible: style === "area" });
+    candleRef.current?.applyOptions({ visible: style === "candles" });
+  }, [style]);
+
+  async function showWeekly() {
+    if (weekly) {
+      setGranularity("weekly");
+      return;
+    }
+
+    setLoading(true);
+    setError(false);
+    try {
+      const response = await fetch(`/api/series/${encodeURIComponent(symbol)}`);
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      const data = (await response.json()) as PriceSeries;
+      if (
+        !Array.isArray(data.t) ||
+        data.t.length < 2 ||
+        data.c.length !== data.t.length ||
+        data.o.length !== data.t.length ||
+        data.h.length !== data.t.length ||
+        data.l.length !== data.t.length
+      ) {
+        throw new Error("ungültige Reihe");
+      }
+      setWeekly(data);
+      setGranularity("weekly");
+    } catch {
+      setError(true);
+      setGranularity("monthly");
+    } finally {
+      setLoading(false);
+    }
+  }
 
   return (
     <div className="chart">
       <div className="chart-toolbar">
-        <div className="chart-toggle" role="group" aria-label="Darstellung">
-          <button
-            type="button"
-            aria-pressed={mode === "candles"}
-            onClick={() => setMode("candles")}
-          >
-            Kerzen
-          </button>
-          <button
-            type="button"
-            aria-pressed={mode === "area"}
-            onClick={() => setMode("area")}
-          >
-            Fläche
-          </button>
+        <div className="chart-controls">
+          <div className="chart-group">
+            <span className="chart-group-label">Darstellung</span>
+            <div className="chart-toggle" role="group" aria-label="Darstellung">
+              <button
+                type="button"
+                aria-pressed={style === "candles"}
+                onClick={() => setStyle("candles")}
+              >
+                Kerzen
+              </button>
+              <button
+                type="button"
+                aria-pressed={style === "area"}
+                onClick={() => setStyle("area")}
+              >
+                Fläche
+              </button>
+            </div>
+          </div>
+          <div className="chart-group">
+            <span className="chart-group-label">Zeitraum</span>
+            <div className="chart-toggle" role="group" aria-label="Zeitraum">
+              <button
+                type="button"
+                aria-pressed={granularity === "monthly"}
+                onClick={() => {
+                  setGranularity("monthly");
+                  setError(false);
+                }}
+              >
+                Monatlich
+              </button>
+              <button
+                type="button"
+                aria-pressed={granularity === "weekly"}
+                onClick={showWeekly}
+                disabled={loading}
+              >
+                {loading ? "Lädt …" : "Wöchentlich"}
+              </button>
+            </div>
+          </div>
         </div>
+        {error ? (
+          <span className="chart-status is-error">
+            Wochendaten nicht verfügbar – Monatsansicht bleibt.
+          </span>
+        ) : null}
       </div>
       <div
         ref={containerRef}
         className="chart-canvas"
         role="img"
         aria-label={
-          mode === "candles"
-            ? "Monatskerzen der letzten zehn Jahre"
-            : "Kursverlauf der letzten zehn Jahre als Fläche"
+          granularity === "weekly"
+            ? "Wochenkerzen der letzten zehn Jahre"
+            : "Monatskerzen der letzten zehn Jahre"
         }
       />
       <p className="chart-credit">
