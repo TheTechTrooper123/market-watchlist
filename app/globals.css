@@ -211,6 +211,35 @@ body {
   color: var(--muted);
 }
 
+/* Shown when the published scan is not from today. */
+.discounts-alert {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 10px;
+  margin: 12px 0 0;
+  padding: 9px 12px;
+  border: 1px solid rgba(217, 168, 78, 0.42);
+  border-left: 3px solid var(--gold);
+  border-radius: 9px;
+  background: rgba(217, 168, 78, 0.08);
+  font-size: 11.5px;
+  color: var(--muted);
+}
+
+.discounts-alert strong {
+  color: var(--gold);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.discounts-alert span {
+  max-width: 96ch;
+}
+
 .discounts-source {
   font-family: var(--mono);
   font-size: 10.5px;

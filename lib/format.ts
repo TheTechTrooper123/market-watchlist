@@ -36,6 +36,30 @@ export function formatDate(iso: string) {
   });
 }
 
+const isoDayFormat = new Intl.DateTimeFormat("de-DE", {
+  timeZone: "Europe/Berlin",
+  year: "numeric",
+  month: "2-digit",
+  day: "2-digit",
+});
+
+/** Today's calendar date in Germany as ISO `YYYY-MM-DD`. */
+export function todayIso() {
+  const parts = isoDayFormat.formatToParts(new Date());
+  const part = (type: Intl.DateTimeFormatPartTypes) =>
+    parts.find((entry) => entry.type === type)?.value ?? "";
+  return `${part("year")}-${part("month")}-${part("day")}`;
+}
+
+/** Whole days from `iso` to `today`, or 0 for unknown or future dates. */
+export function daysSince(iso: string, today: string) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(iso)) return 0;
+  const days = Math.round(
+    (Date.parse(`${today}T00:00:00Z`) - Date.parse(`${iso}T00:00:00Z`)) / 86_400_000,
+  );
+  return Number.isFinite(days) && days > 0 ? days : 0;
+}
+
 const clockFormat = new Intl.DateTimeFormat("de-DE", {
   hour: "2-digit",
   minute: "2-digit",

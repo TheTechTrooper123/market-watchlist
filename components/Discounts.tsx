@@ -6,7 +6,7 @@ import {
   loadDiscounts,
   type Discount,
 } from "@/lib/discounts";
-import { formatClock, formatDate, formatZone } from "@/lib/format";
+import { daysSince, formatClock, formatDate, formatZone, todayIso } from "@/lib/format";
 
 function money(value: number, currency: string) {
   return `${value.toLocaleString("de-DE", {
@@ -149,6 +149,7 @@ export default async function Discounts({ symbols = [] }: { symbols?: string[] }
 
   const { items, total, scan } = discounts;
   const time = scan ? scanTime(scan) : null;
+  const scanAge = scan ? daysSince(scan.scanDate, todayIso()) : 0;
   const scanLabel = scan
     ? `Scan vom ${formatDate(scan.scanDate)}${time ? `, ${time}` : ""}`
     : null;
@@ -179,6 +180,17 @@ export default async function Discounts({ symbols = [] }: { symbols?: string[] }
           Zur Quelle ↗
         </a>
       </div>
+
+      {scan && scanAge > 0 ? (
+        <p className="discounts-alert" role="status">
+          <strong>Scan nicht von heute</strong>
+          <span>
+            Der veröffentlichte Scan stammt vom {formatDate(scan.scanDate)} —{" "}
+            {scanAge === 1 ? "vor einem Tag" : `vor ${scanAge} Tagen`}. Die Kurse unten
+            sind entsprechend älter.
+          </span>
+        </p>
+      ) : null}
 
       {items.length > 0 ? (
         <div className="discounts-grid">

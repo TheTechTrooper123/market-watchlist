@@ -45,7 +45,9 @@ alle 15 Minuten revalidiert.
 öffentlichen, schreibgeschützten Supabase-Endpunkt. Angezeigt werden Kurs,
 −3-/−4-Linie, Abstand, Einstufung und Link zur Analyse; die Seite revalidiert alle
 15 Minuten. Ist die Quelle nicht erreichbar, wird der Block ausgeblendet, ohne die
-übrige Seite zu stören.
+übrige Seite zu stören. Liegt der veröffentlichte Scan nicht am heutigen Tag (Datum in
+Europe/Berlin), erscheint unter der Blockkopfzeile ein Hinweis mit Scan-Datum und
+Alter des Scans.
 
 **Veraltungshinweis:** Ist der Datenstand älter als zwei Handelstage, zeigt die
 Startseite über dem Hero einen Hinweis mit Datum, Anzahl der Handelstage und einem
