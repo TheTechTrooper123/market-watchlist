@@ -4,8 +4,11 @@ on:
   schedule:
     # Werktags 22:30 UTC — nach Handelsschluss in New York (21:00 UTC).
     # GitHub führt geplante Workflows nur vom Default-Branch aus und kann sie
-    # bei Last um einige Minuten verzögern.
+    # bei Last um Stunden verzögern oder ganz verwerfen.
     - cron: "30 22 * * 1-5"
+    # Reserve: 01:00 UTC am Folgetag (Dienstag–Samstag). Der Lauf prüft zuerst
+    # den Datenstand und scannt nur, wenn der Abendlauf ausgefallen ist.
+    - cron: "0 1 * * 2-6"
   workflow_dispatch:
 
 permissions:
@@ -27,13 +30,52 @@ jobs:
         with:
           node-version: 22
 
+      # Fällt der Abendlauf aus (GitHub verschiebt oder verwirft geplante
+      # Läufe unter Last), ist der Datenstand am Morgen älter als sechs
+      # Stunden; dann scannt das Reservefenster. Nach einem erfolgreichen
+      # Abendlauf bleibt der Stand jünger und der Lauf endet hier, statt
+      # dieselben Kurse ein zweites Mal zu ziehen. Manuelle Läufe scannen immer.
+      - name: Datenstand prüfen
+        id: freshness
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          MAX_AGE_MINUTES: "360"
+        run: |
+          set -euo pipefail
+          if [ "$EVENT_NAME" != "schedule" ]; then
+            echo "Manuell ausgelöst — Aktualitätsprüfung übersprungen."
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          generated=$(jq -r '.generatedAt // ""' data/watchlist.json)
+          age_minutes=999999
+          age_label="unbekannt"
+          if [ -n "$generated" ]; then
+            age_minutes=$(( ($(date -u +%s) - $(date -u -d "$generated" +%s)) / 60 ))
+            age_label="$age_minutes Minuten"
+          fi
+          echo "Letzter Datenstand: ${generated:-unbekannt} (Alter: $age_label)"
+          {
+            echo "| Letzter Datenstand | \`${generated:-unbekannt}\` |"
+            echo "| Alter | $age_label |"
+          } >> "$GITHUB_STEP_SUMMARY"
+          if [ "$age_minutes" -lt "$MAX_AGE_MINUTES" ]; then
+            echo "Datenstand jünger als $MAX_AGE_MINUTES Minuten — Scan wird übersprungen."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Börsen auslesen
+        if: steps.freshness.outputs.skip != 'true'
         run: node scripts/screen.mjs
 
       - name: Daten prüfen
+        if: steps.freshness.outputs.skip != 'true'
         run: node scripts/check-data.mjs
 
       - name: Daten plausibilisieren
+        if: steps.freshness.outputs.skip != 'true'
         run: |
           set -euo pipefail
           companies=$(jq '.companies | length' data/watchlist.json)
@@ -63,6 +105,7 @@ jobs:
           fi
 
       - name: Daten committen
+        if: steps.freshness.outputs.skip != 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

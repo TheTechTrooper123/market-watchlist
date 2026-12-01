@@ -160,7 +160,7 @@ data/
   watchlist.json      Momentaufnahme (Unternehmen, Kennzahlen, Statistik)
   history/            Monatsreihen der letzten zehn Jahre, auf acht Dateien verteilt
 .github/workflows/
-  screen.yml          Cron: werktags 22:30 UTC
+  screen.yml          Cron: werktags 22:30 UTC, Reserve 01:00 UTC
   deploy.yml          Manuelles Fallback-Deployment
 ```
 
@@ -190,8 +190,13 @@ Es gibt keine Datenbank und keinen API-Key für die Kursdaten.
 ### Täglicher Screener — `screen.yml`
 
 - **Zeitplan:** `30 22 * * 1-5` — werktags 22:30 UTC, also nach Handelsschluss in New
-  York (21:00 UTC). GitHub kann geplante Läufe bei hoher Last um einige Minuten
-  verzögern und führt Zeitpläne nur vom Default-Branch `main` aus.
+  York (21:00 UTC). GitHub kann geplante Läufe bei hoher Last um Stunden verzögern
+  oder ganz verwerfen und führt Zeitpläne nur vom Default-Branch `main` aus.
+- **Reservefenster:** `0 1 * * 2-6` — 01:00 UTC am folgenden Morgen. Der Lauf prüft
+  zuerst den Datenstand: Ist `generatedAt` jünger als sechs Stunden, hat der Abendlauf
+  funktioniert und der Reserve-Lauf endet ohne Scan. Andernfalls gilt der Abendlauf
+  als ausgefallen und das Reservefenster holt ihn nach. Beide Läufe teilen sich die
+  Concurrency-Gruppe `screener`; manuelle Läufe scannen immer.
 - **Manuell:** Actions → „Täglicher Screener“ → *Run workflow* oder
   `gh workflow run screen.yml`.
 - **Plausibilitätsprüfung:** Der Lauf schlägt fehl, wenn weniger als 300 Unternehmen
