@@ -1,0 +1,101 @@
+name: Screener-Watchdog
+
+# Schlägt an, wenn der tägliche Screener überfällig ist: GitHub verwirft
+# geplante Läufe unter Last gelegentlich ganz, und Zeitpläne ruhen nach
+# 60 Tagen ohne Repository-Aktivität. Ohne Watchdog fällt das nur über den
+# Veraltungshinweis auf der Startseite auf.
+
+on:
+  schedule:
+    # Zweimal täglich; der Watchdog schweigt, solange der Datenstand frisch ist.
+    - cron: "0 6,18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: watchdog
+  cancel-in-progress: true
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+
+      - name: Datenstand prüfen
+        id: check
+        run: node scripts/watchdog.mjs
+
+      - name: Überfälligkeit melden
+        if: steps.check.outputs.stale == 'true'
+        uses: actions/github-script@v8
+        env:
+          TITLE: Screener-Lauf überfällig
+          GENERATED: ${{ steps.check.outputs.generated }}
+          AGE: ${{ steps.check.outputs.age }}
+          WINDOW: ${{ steps.check.outputs.window }}
+        with:
+          script: |
+            const { TITLE, GENERATED, AGE, WINDOW } = process.env;
+            const repo = `${context.serverUrl}/${context.repo.owner}/${context.repo.repo}`;
+            const reported = new Date().toISOString();
+            const body = [
+              `Der tägliche Screener hat keine neue Momentaufnahme committet (**${reported}**).`,
+              "",
+              `- Datenstand: \`${GENERATED}\` (Alter: ${AGE} Stunden)`,
+              `- Letztes erwartetes Abendfenster: \`${WINDOW}\``,
+              `- Läufe: ${repo}/actions/workflows/screen.yml`,
+              "",
+              "Typische Ursachen: GitHub hat die geplanten Läufe verworfen, der letzte Lauf ist abgebrochen, ohne ein Issue zu hinterlassen, oder die Zeitpläne ruhen (nach 60 Tagen ohne Repository-Aktivität).",
+              "",
+              "Nachholen: `gh workflow run screen.yml`.",
+            ].join("\n");
+            const { data: open } = await github.rest.issues.listForRepo({
+              ...context.repo, state: "open", per_page: 100,
+            });
+            const existing = open.find((issue) => issue.title === TITLE);
+            if (existing) {
+              // Höchstens eine Erinnerung pro Tag, sonst kommentiert jeder Lauf.
+              const quiet = 23 * 60 * 60 * 1000;
+              const lastUpdate = new Date(existing.updated_at).getTime();
+              if (Date.now() - lastUpdate < quiet) {
+                console.log(`Issue #${existing.number} wurde gerade aktualisiert — kein Kommentar.`);
+                return;
+              }
+              await github.rest.issues.createComment({
+                ...context.repo, issue_number: existing.number,
+                body: `Weiterhin überfällig am ${reported}: Datenstand \`${GENERATED}\` (${AGE} Stunden alt).`,
+              });
+            } else {
+              await github.rest.issues.create({ ...context.repo, title: TITLE, body });
+            }
+
+      - name: Meldung schließen
+        if: steps.check.outputs.stale == 'false'
+        uses: actions/github-script@v8
+        env:
+          TITLE: Screener-Lauf überfällig
+          GENERATED: ${{ steps.check.outputs.generated }}
+        with:
+          script: |
+            const { TITLE, GENERATED } = process.env;
+            const { data: open } = await github.rest.issues.listForRepo({
+              ...context.repo, state: "open", per_page: 100,
+            });
+            for (const issue of open.filter((i) => i.title === TITLE)) {
+              await github.rest.issues.createComment({
+                ...context.repo, issue_number: issue.number,
+                body: `Wieder aktuell am ${new Date().toISOString()}: Datenstand \`${GENERATED}\`.`,
+              });
+              await github.rest.issues.update({
+                ...context.repo, issue_number: issue.number, state: "closed",
+              });
+            }

@@ -161,6 +161,7 @@ data/
   history/            Monatsreihen der letzten zehn Jahre, auf acht Dateien verteilt
 .github/workflows/
   screen.yml          Cron: werktags 22:30 UTC, Reserve 01:00 UTC
+  watchdog.yml        Meldet überfällige Screener-Läufe als Issue
   deploy.yml          Manuelles Fallback-Deployment
 ```
 
@@ -208,6 +209,19 @@ Es gibt keine Datenbank und keinen API-Key für die Kursdaten.
 - **Zusammenfassung:** Unternehmen, Kursreihen und Erzeugungszeitpunkt stehen im
   Job-Summary des Laufs.
 
+### Watchdog — `watchdog.yml`
+
+- **Zeitplan:** `0 6,18 * * *` — zweimal täglich, zusätzlich manuell auslösbar.
+- **Regel:** `scripts/watchdog.mjs` meldet, wenn `generatedAt` älter als **36 Stunden**
+  ist **und** in dieser Zeit ein Abendfenster (Mo–Fr 22:30 UTC, mit sechs Stunden
+  Karenz für verzögerte Starts) verstrichen ist. Die zweite Bedingung hält das
+  Wochenende still, an dem kein Lauf erwartet wird; ohne sie schlüge der Watchdog
+  jeden Sonntag an.
+- **Issue:** „Screener-Lauf überfällig“ mit Datenstand, Alter und Link zu den Läufen.
+  Solange die Überfälligkeit anhält, kommt höchstens eine Erinnerung pro Tag als
+  Kommentar; wird wieder committet, schließt der nächste Lauf das Issue selbst.
+- **Lokal prüfen:** `node scripts/watchdog.mjs --now 2026-12-01T05:00:00Z`.
+
 ### Deployment
 
 - **Primär: Vercel-Git-Integration.** Das Projekt `market-watchlist` im Team `till12`
@@ -240,6 +254,7 @@ per E-Mail (Standard-Einstellung „Participating, @mentions and custom“).
 | Workflow | Issue-Titel | Wann |
 | --- | --- | --- |
 | `screen.yml` | `Screener-Lauf fehlgeschlagen` | Screening-Fehler, leere/zu kleine Daten, Push-Fehler, Timeout |
+| `watchdog.yml` | `Screener-Lauf überfällig` | Länger als 36 Stunden kein neuer Datenstand trotz verstrichenem Abendfenster |
 | `deploy.yml` | `Deployment fehlgeschlagen` | Install-, Typecheck-, Build- oder Deploy-Fehler |
 
 Verhalten:
