@@ -106,10 +106,10 @@ export default function PriceChart({ symbol, series, currency }: Props) {
     const styles = getComputedStyle(container);
     const color = (name: string, fallback: string) =>
       styles.getPropertyValue(name).trim() || fallback;
-    const up = color("--up", "#3fb950");
-    const down = color("--down", "#f2555a");
-    const border = color("--border", "#1d2b38");
-    const muted = color("--muted", "#8494a4");
+    const up = color("--up", "#45c07f");
+    const down = color("--down", "#ef6b6b");
+    const border = color("--border", "#242c33");
+    const muted = color("--muted", "#9aa6b2");
     const rising = active.c[active.c.length - 1] >= active.c[0];
     const line = rising ? up : down;
 

@@ -9,6 +9,7 @@ type Props = {
 export default function Hero({ companyCount, venueCount, minHistoryYears }: Props) {
   return (
     <div>
+      <p className="hero-kicker">Weltweite Large Caps · täglich gescannt</p>
       <h1>
         Die <em>{formatInteger(companyCount)}</em> Schwergewichte
         <br />

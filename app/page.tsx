@@ -19,8 +19,6 @@ export default async function Page() {
     <main className="wrap">
       <Topbar asOf={asOf} generatedAt={generatedAt} />
 
-      <Discounts symbols={companies.map((company) => company.symbol)} />
-
       {isStale && <StaleNotice date={formatDate(asOf)} tradingDays={tradingDays} />}
 
       <section className="hero">
@@ -36,6 +34,8 @@ export default async function Page() {
           minMarketCapUsd={criteria.minMarketCapUsd}
         />
       </section>
+
+      <Discounts symbols={companies.map((company) => company.symbol)} />
 
       <Watchlist companies={companies} />
 

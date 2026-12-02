@@ -3,6 +3,7 @@
 import { useMemo, useState } from "react";
 import WatchlistTable from "@/components/WatchlistTable";
 import WatchlistToolbar from "@/components/WatchlistToolbar";
+import { formatInteger } from "@/lib/format";
 import type { Company } from "@/lib/types";
 import {
   DEFAULT_FILTERS,
@@ -40,6 +41,10 @@ export default function Watchlist({ companies }: { companies: Company[] }) {
 
   return (
     <>
+      <div className="section-head">
+        <span className="section-kicker">Watchlist</span>
+        <span className="section-count">{formatInteger(companies.length)} Unternehmen</span>
+      </div>
       <WatchlistToolbar
         filters={filters}
         options={options}
