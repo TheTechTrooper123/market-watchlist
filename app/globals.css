@@ -10,11 +10,9 @@
   --muted-2: #6f7c89;
   --accent: #4ed3a2;
   --accent-dim: #2c6f58;
-  --accent-wash: rgba(78, 211, 162, 0.07);
   --down: #ef6b6b;
   --up: #45c07f;
   --gold: #d7b26b;
-  --radius: 14px;
   --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Palladio, Georgia, ui-serif, serif;
   --mono: ui-monospace, "SF Mono", "JetBrains Mono", "Roboto Mono", Menlo, Consolas, monospace;
 }
@@ -34,9 +32,7 @@ body {
 }
 
 body {
-  background-color: var(--bg);
-  background-image: linear-gradient(180deg, #0d1215 0, var(--bg) 460px);
-  background-repeat: no-repeat;
+  background: var(--bg);
   color: var(--text);
   font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif;
   font-size: 14px;
@@ -74,8 +70,7 @@ body {
   min-height: 60px;
   padding: 0;
   border-bottom: 1px solid var(--border-soft);
-  background: rgba(11, 13, 15, 0.78);
-  backdrop-filter: blur(14px) saturate(140%);
+  background: var(--bg);
 }
 
 .brand {
@@ -90,19 +85,6 @@ body {
   text-decoration: none;
 }
 
-.brand-mark {
-  width: 20px;
-  height: 20px;
-  display: grid;
-  place-items: center;
-  border-radius: 5px;
-  background: linear-gradient(150deg, var(--accent), var(--accent-dim));
-  color: #04140e;
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 0;
-}
-
 .topbar-meta {
   display: flex;
   align-items: center;
@@ -114,30 +96,7 @@ body {
 }
 
 .live {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  padding: 4px 10px;
-  border: 1px solid var(--border);
-  border-radius: 999px;
   color: var(--muted);
-  font-size: 10.5px;
-  letter-spacing: 0.02em;
-}
-
-.live-dot {
-  width: 5px;
-  height: 5px;
-  border-radius: 50%;
-  background: var(--accent);
-  box-shadow: 0 0 0 3px rgba(78, 211, 162, 0.14);
-  animation: pulse 2.8s ease-in-out infinite;
-}
-
-@keyframes pulse {
-  50% {
-    opacity: 0.4;
-  }
 }
 
 /* -------------------------------------------------------------- stale note */
@@ -198,54 +157,25 @@ body {
 /* ------------------------------------------------------------------- hero */
 
 .hero {
-  margin: 54px 0 0;
-}
-
-.hero-kicker {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin-bottom: 20px;
-  font-family: var(--mono);
-  font-size: 10px;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--muted-2);
-}
-
-.hero-kicker::before {
-  content: "";
-  width: 22px;
-  height: 1px;
-  background: var(--accent);
+  margin: 52px 0 0;
 }
 
 h1 {
   font-family: var(--serif);
-  font-size: clamp(36px, 5.6vw, 62px);
+  font-size: clamp(34px, 4.6vw, 54px);
   font-weight: 500;
-  line-height: 1.02;
+  line-height: 1.05;
   letter-spacing: -0.022em;
-  margin: 0 0 22px;
-  max-width: 22ch;
-}
-
-h1 em {
-  font-style: italic;
-  color: var(--accent);
+  margin: 0 0 20px;
+  max-width: 20ch;
 }
 
 .lede {
   color: var(--muted);
   font-size: 15px;
-  line-height: 1.72;
+  line-height: 1.7;
   margin: 0;
-  max-width: 68ch;
-}
-
-.lede strong {
-  color: var(--text);
-  font-weight: 560;
+  max-width: 72ch;
 }
 
 /* ------------------------------------------------------------------- stats */
@@ -253,13 +183,12 @@ h1 em {
 .stats {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  margin: 34px 0 0;
+  margin: 32px 0 0;
   border-top: 1px solid var(--border);
-  border-bottom: 1px solid var(--border);
 }
 
 .stat {
-  padding: 18px 22px 17px;
+  padding: 16px 24px 0;
 }
 
 .stat:first-child {
@@ -272,7 +201,7 @@ h1 em {
 
 .stat-value {
   font-family: var(--mono);
-  font-size: 26px;
+  font-size: 24px;
   font-weight: 500;
   letter-spacing: -0.03em;
   line-height: 1.1;
@@ -280,46 +209,21 @@ h1 em {
 }
 
 .stat-label {
-  margin-top: 9px;
-  font-family: var(--mono);
-  font-size: 9.5px;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  margin-top: 6px;
+  font-size: 11.5px;
   color: var(--muted-2);
 }
 
 /* --------------------------------------------------------------- discounts */
 
 .discounts {
-  margin: 44px 0 0;
-  padding: 20px 22px 18px;
-  border: 1px solid var(--border-soft);
-  border-radius: var(--radius);
-  background:
-    linear-gradient(180deg, rgba(215, 178, 107, 0.05), transparent 150px),
-    var(--bg-soft);
-}
-
-.discounts-head {
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 12px 24px;
-  flex-wrap: wrap;
-}
-
-.discounts-kicker {
-  font-family: var(--mono);
-  font-size: 9.5px;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--gold);
+  margin: 40px 0 0;
 }
 
 .discounts h2 {
-  margin: 5px 0 4px;
+  margin: 0 0 4px;
   font-family: var(--serif);
-  font-size: 24px;
+  font-size: 22px;
   font-weight: 500;
   letter-spacing: -0.015em;
   line-height: 1.15;
@@ -362,21 +266,6 @@ h1 em {
   max-width: 94ch;
 }
 
-.discounts-source {
-  font-family: var(--mono);
-  font-size: 10.5px;
-  color: var(--muted);
-  text-decoration: none;
-  border-bottom: 1px solid var(--border);
-  padding-bottom: 2px;
-  white-space: nowrap;
-}
-
-.discounts-source:hover {
-  color: var(--text);
-  border-bottom-color: var(--muted-2);
-}
-
 .discounts-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -392,14 +281,6 @@ h1 em {
   border: 1px solid var(--border-soft);
   border-radius: 10px;
   background: var(--panel);
-  transition:
-    border-color 0.16s ease,
-    background 0.16s ease;
-}
-
-.discount-card:hover {
-  border-color: var(--border);
-  background: var(--panel-2);
 }
 
 .discount-card-top {
@@ -409,21 +290,10 @@ h1 em {
   gap: 8px;
 }
 
-.discount-rank {
-  font-family: var(--mono);
-  font-size: 9.5px;
-  letter-spacing: 0.04em;
-  color: var(--muted-2);
-}
-
 .discount-percent {
-  padding: 2px 8px;
-  border: 1px solid rgba(215, 178, 107, 0.28);
-  border-radius: 999px;
-  background: rgba(215, 178, 107, 0.08);
   font-family: var(--mono);
-  font-size: 10px;
-  color: var(--gold);
+  font-size: 11.5px;
+  color: var(--text);
   white-space: nowrap;
 }
 
@@ -536,34 +406,13 @@ h1 em {
 /* --------------------------------------------------------- section divider */
 
 .section-head {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  margin: 46px 0 16px;
-}
-
-.section-kicker {
+  margin: 44px 0 12px;
   font-family: var(--mono);
   font-size: 10.5px;
   font-weight: 600;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--text);
-  white-space: nowrap;
-}
-
-.section-head::after {
-  content: "";
-  flex: 1;
-  height: 1px;
-  background: var(--border-soft);
-}
-
-.section-count {
-  font-family: var(--mono);
-  font-size: 10.5px;
-  color: var(--muted-2);
-  white-space: nowrap;
 }
 
 /* ----------------------------------------------------------------- toolbar */
@@ -969,11 +818,7 @@ a.company-name:hover {
 }
 
 .panel {
-  border: 1px solid var(--border-soft);
-  border-radius: var(--radius);
-  background: var(--bg-soft);
-  padding: 20px 22px 16px;
-  margin-bottom: 24px;
+  margin: 0 0 28px;
 }
 
 .panel-head {
@@ -1146,11 +991,8 @@ a.company-name:hover {
 .facts {
   display: flex;
   flex-wrap: wrap;
-  background: var(--bg-soft);
-  border: 1px solid var(--border-soft);
-  border-radius: 12px;
-  overflow: hidden;
   margin: 0;
+  border-bottom: 1px solid var(--border-soft);
 }
 
 /* Dividers drawn on the cells themselves: a 1px gap grid would leave a stray
@@ -1212,7 +1054,7 @@ a.company-name:hover {
   }
 
   .stat {
-    padding: 16px 18px;
+    padding: 14px 18px 0;
   }
 
   .stat:nth-child(3) {
@@ -1225,13 +1067,8 @@ a.company-name:hover {
     border-top: 1px solid var(--border-soft);
   }
 
-  .stat:nth-child(4),
-  .stat:nth-child(2) {
-    padding-top: 16px;
-  }
-
   .stat-value {
-    font-size: 22px;
+    font-size: 21px;
   }
 }
 
@@ -1253,11 +1090,7 @@ a.company-name:hover {
   }
 
   .stats {
-    margin-top: 28px;
-  }
-
-  .hero-kicker {
-    margin-bottom: 16px;
+    margin-top: 26px;
   }
 
   .topbar {
@@ -1270,10 +1103,6 @@ a.company-name:hover {
 
   .count {
     margin-left: 0;
-  }
-
-  .discounts {
-    padding: 16px 15px;
   }
 
   .section-head {
@@ -1292,9 +1121,6 @@ a.company-name:hover {
     text-align: left;
   }
 
-  .panel {
-    padding: 16px 15px 14px;
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {

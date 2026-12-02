@@ -9,7 +9,6 @@ export default function NotFound() {
     <main className="wrap">
       <header className="topbar">
         <Link href="/" className="brand">
-          <span className="brand-mark">M</span>
           Market Watchlist
         </Link>
       </header>

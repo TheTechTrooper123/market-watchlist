@@ -9,19 +9,13 @@ type Props = {
 export default function Hero({ companyCount, venueCount, minHistoryYears }: Props) {
   return (
     <div>
-      <p className="hero-kicker">Weltweite Large Caps · täglich gescannt</p>
-      <h1>
-        Die <em>{formatInteger(companyCount)}</em> Schwergewichte
-        <br />
-        der Weltbörsen
-      </h1>
+      <h1>Die {formatInteger(companyCount)} Schwergewichte der Weltbörsen</h1>
       <p className="lede">
-        Jeden Handelstag liest der Screener <strong>{venueCount} Börsen</strong> aus und
-        behält alle Unternehmen ab <strong>50 Mrd. USD</strong> Marktkapitalisierung. Jedes
-        Unternehmen wird nur einmal geführt — an seiner <strong>primären Börse</strong> und nur
-        mit seinen <strong>Stammaktien</strong>: Hinterlegungsscheine, Zweitnotierungen,
-        Anleihen, Fonds und Zertifikate fallen weg. Voraussetzung sind zudem mindestens{" "}
-        <strong>{minHistoryYears} Jahre Kursgeschichte</strong>.
+        Jeden Handelstag liest der Screener {venueCount} Börsen aus und behält alle
+        Unternehmen ab 50 Mrd. USD Marktkapitalisierung. Jedes Unternehmen wird einmal
+        geführt — an seiner primären Börse, nur mit Stammaktien; Hinterlegungsscheine,
+        Zweitnotierungen, Anleihen, Fonds und Zertifikate fallen weg. Voraussetzung sind
+        mindestens {minHistoryYears} Jahre Kursgeschichte.
       </p>
     </div>
   );

@@ -65,19 +65,6 @@ function DiscountCard({ item, inWatchlist }: { item: Discount; inWatchlist: bool
   return (
     <article className="discount-card">
       <div className="discount-card-top">
-        <span className="discount-rank">Rang #{item.rank}</span>
-        {below != null ? (
-          <span className="discount-percent">
-            {below.toLocaleString("de-DE", {
-              minimumFractionDigits: 1,
-              maximumFractionDigits: 1,
-            })}{" "}
-            % unter −3
-          </span>
-        ) : null}
-      </div>
-
-      <div>
         <a
           className="discount-symbol"
           href={quoteUrl}
@@ -87,6 +74,18 @@ function DiscountCard({ item, inWatchlist }: { item: Discount; inWatchlist: bool
         >
           {item.yahoo_symbol}
         </a>
+        {below != null ? (
+          <span className="discount-percent">
+            {below.toLocaleString("de-DE", {
+              minimumFractionDigits: 1,
+              maximumFractionDigits: 1,
+            })}{" "}
+            %
+          </span>
+        ) : null}
+      </div>
+
+      <div>
         <h3 className="discount-name">
           {inWatchlist ? (
             <Link href={companyPath(item.yahoo_symbol)} title="In der Watchlist öffnen">
@@ -160,26 +159,13 @@ export default async function Discounts({ symbols = [] }: { symbols?: string[] }
 
   return (
     <section className="discounts" aria-labelledby="discounts-heading">
-      <div className="discounts-head">
-        <div>
-          <div className="discounts-kicker">Stock Screener</div>
-          <h2 id="discounts-heading">Today&apos;s Discounts</h2>
-          <p className="discounts-sub">
-            {items.length > 0
-              ? `${items.length}${total > items.length ? ` von ${total}` : ""} unter der −3-Linie`
-              : "Heute kein Unternehmen unter der −3-Linie"}
-            {scanParts.length > 0 ? ` · ${scanParts.join(" · ")}` : ""}
-          </p>
-        </div>
-        <a
-          className="discounts-source"
-          href={DISCOUNTS_SITE}
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Zur Quelle ↗
-        </a>
-      </div>
+      <h2 id="discounts-heading">Today&apos;s Discounts</h2>
+      <p className="discounts-sub">
+        {items.length > 0
+          ? `${items.length}${total > items.length ? ` von ${total}` : ""} unter der −3-Linie`
+          : "Heute kein Unternehmen unter der −3-Linie"}
+        {scanParts.length > 0 ? ` · ${scanParts.join(" · ")}` : ""}
+      </p>
 
       {scan && scanAge > 0 ? (
         <p className="discounts-alert" role="status">

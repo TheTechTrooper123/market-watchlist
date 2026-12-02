@@ -41,14 +41,9 @@ export default async function Page() {
 
       <footer className="foot">
         <p>
-          Kriterien: Marktkapitalisierung ≥ 50 Mrd. USD (in USD umgerechnet), Stammaktien only,
-          eine Notierung pro Unternehmen, ≥ {criteria.minHistoryYears} Jahre
-          Kurshistorie. Im letzten Lauf wurden{" "}
-          <code>{formatInteger(stats.listingsScanned)}</code> Notierungen geprüft.
-        </p>
-        <p>
-          Daten: Yahoo Finance · Aktualisierung werktäglich nach US-Börsenschluss · keine
-          Anlageberatung.
+          Daten: Yahoo Finance · Aktualisierung werktäglich nach US-Börsenschluss · im letzten
+          Lauf wurden <code>{formatInteger(stats.listingsScanned)}</code> Notierungen geprüft ·
+          keine Anlageberatung.
         </p>
       </footer>
     </main>
